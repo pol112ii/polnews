@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "generated_at": "2026-12-14T17:57:10.806815+09:00",
+  "generated_at": "2026-12-14T19:39:24.639945+09:00",
   "topic": {
     "id": "realestate",
     "label": "부동산",
@@ -60,20 +60,20 @@
       "source": "머니투데이",
       "published": "2026-12-14T10:33:22+09:00",
       "latest": "2026-12-14T17:07:10+09:00",
-      "mention_count": 21,
+      "mention_count": 23,
       "sources": [
         "머니투데이",
         "서울경제",
         "국민일보",
         "티제이비",
+        "뉴스웍스",
         "뉴데일리",
         "연합뉴스",
         "아이뉴스24",
         "KBS 뉴스",
         "중앙일보",
-        "파이낸셜신문",
-        "KBC광주방송",
-        "한국NGO신문"
+        "전국매일신문",
+        "파이낸셜신문"
       ]
     },
     {
@@ -82,7 +82,7 @@
       "source": "문화저널21",
       "published": "2026-12-14T08:05:11+09:00",
       "latest": "2026-12-14T15:40:00+09:00",
-      "mention_count": 16,
+      "mention_count": 18,
       "sources": [
         "문화저널21",
         "연합인포맥스",
@@ -91,11 +91,11 @@
         "뉴스1",
         "연합뉴스",
         "조선일보",
+        "재경일보",
+        "매일경제",
         "Chosunbiz",
         "헤럴드경제",
-        "미디어스",
-        "서울파이낸스",
-        "Queen 이코노미퀸"
+        "미디어스"
       ],
       "summary": "서울 아파트 매매시장에서 6억~9억 원대 아파트의 강세가 두드러지는 반면 20억 원 이상 고가 아파트는 약세를 보이는 등 가격대별 양극화가 뚜렷해지고 있다.직방이"
     },
@@ -105,7 +105,7 @@
       "source": "글로벌이코노믹",
       "published": "2026-12-14T14:19:59+09:00",
       "latest": "2026-12-14T17:31:03+09:00",
-      "mention_count": 15,
+      "mention_count": 16,
       "sources": [
         "글로벌이코노믹",
         "더팩트",
@@ -127,7 +127,7 @@
       "source": "데일리한국",
       "published": "2026-12-13T14:34:44+09:00",
       "latest": "2026-12-14T16:19:53+09:00",
-      "mention_count": 15,
+      "mention_count": 16,
       "sources": [
         "데일리한국",
         "LG헬로비전",
@@ -136,11 +136,11 @@
         "오피니언뉴스",
         "더트래커",
         "중소기업신문",
+        "연합뉴스",
         "뉴스핌",
         "동아일보",
         "파이낸셜뉴스",
-        "뉴스웨이브",
-        "뉴스투데이"
+        "뉴스웨이브"
       ],
       "summary": "대우건설이 서울 양천구 목동신시가지 8단지 재건축 사업의 시공권을 확보했다.13일 정비업계에 따르면 목동8단지 재건축 정비사업조합은 전날 서울 양천구 양정고등학교에서 시공사 선정 총회를 열고 약 92%의 찬성률로 대우건설을 시공사로 선정했다.이번 사업은 기존 최고 15…"
     }
@@ -245,6 +245,17 @@
           "summary": "이재명 대통령은 13일 \"서울 주요지역의 내년도 종부세(종합부동산세)는 줄어들 것이며 내후년 종부세는 훨씬 더 줄어들 것으로 예상된다\"고 했다.이 대통령은 이날 낮 X(옛 트위터)에 종부세 관련 이용자 글을 공유한 뒤 \"부동산 관련 세금은 집값을 잡기 위해서가 아니라…"
         },
         {
+          "title": "[유혜미 칼럼] 양극화 해소 정책에도 고착화되는 자산 격차",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1qRFhGY0ZYdS1GZzBSTEUxUEM4d0FfMThjZkp4YUJ5aG4za3NLczJ2ZmdlLUZJSS1OejRWQk1UT2J1bFZzbnYyUTZySzlWVDRtZUHSAVNBVV95cUxPLXlyd1NxU3g1bkQzZWVSaEhlRzZSLVlKd21LVml0ZnYwZmlzN1phZ294eGZ6NmN2Q0xpQkR0S0NCbnphczg2M0dVSEg0Q19CR1dWVQ?oc=5",
+          "source": "서울경제",
+          "published": "2026-12-14T18:03:38+09:00",
+          "latest": "2026-12-14T18:03:38+09:00",
+          "mention_count": 1,
+          "sources": [
+            "서울경제"
+          ]
+        },
+        {
           "title": "[달라지는 것] 출산하면 청약 기회 한 번 더…정부, 결혼 페널티 2차 대책 발표",
           "link": "https://www.ibabynews.com/news/articleView.html?idxno=158241",
           "source": "베이비뉴스",
@@ -327,18 +338,6 @@
             "뉴스클레임"
           ],
           "summary": "목포의 새로운 관광거점으로 기대를 모았던 장좌도 개발사업이 착공 5년여 만에 공식적인 공사 중지 상태에 놓였다.시행사와 목포시가 사업 지연 원인을 놓고 상반된 입장을 보이는 가운데, 총 288억 원 규모의 우선수익권(대출원금 약 240억 원)을 설정한 목포농협(60억…"
-        },
-        {
-          "title": "[기획] 입주 절벽·대출 규제·정비사업 이주…전세 대란 키울 변수로 부상",
-          "link": "https://www.m-i.kr/news/articleView.html?idxno=2030794",
-          "source": "매일일보",
-          "published": "2026-12-14T15:32:42+09:00",
-          "latest": "2026-12-14T15:32:42+09:00",
-          "mention_count": 1,
-          "sources": [
-            "매일일보"
-          ],
-          "summary": "매일일보 = 홍주석 기자 | 내년 서울 아파트 전세 시장에 ‘대란’이 닥칠 수 있다는 경고가 나온다. 수요는 몰리는데 공급은 줄어드는 구조가 동시에 굳어지고 있어"
         }
       ]
     },
@@ -381,6 +380,20 @@
           "summary": "정부가 올해 말 종료되는 서울 전역과 경기 12개 지역의 토지거래허가구역 지정 기간을 1년가량 연장하는 방안을 유력하게 검토하고 있다.최근 서울 아파트값이 하락세로 돌아섰지만 규제 완화에 따른 투기 수요 재유입과 집값 반등 가능성을 차단하려는 조치로 풀이된"
         },
         {
+          "title": "위장전입·미혼에 자격매매까지…부정청약 117건 4개월 집중수사",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hbHY1R1J2QXM3eFgyR2RHRFF2TTVvTUVPWG5OcWwzek56YTYxbEtDRE00Wjcxd1Z6RXIwaGpJMlJqRk1qQ1BjeVFHUDBsRzhQNGtzSkZiX2VrSGFtLVJlNWRzREw5UQ?oc=5",
+          "source": "데일리메이커",
+          "published": "2026-12-14T14:01:35+09:00",
+          "latest": "2026-12-14T18:20:43+09:00",
+          "mention_count": 4,
+          "sources": [
+            "데일리메이커",
+            "한국일보",
+            "연합뉴스TV",
+            "OBS경인TV"
+          ]
+        },
+        {
           "title": "강남 아니어도 월세 400만원…전세 밀어내는 '월세 대세론'[2027 부동산 전망④]",
           "link": "https://www.newsis.com/view/NISX20261211_0003905957",
           "source": "뉴시스",
@@ -394,19 +407,6 @@
             "Investing.com 한국어"
           ],
           "summary": "서울 아파트 임대차 시장의 중심축이 전세에서 월세로 빠르게 옮겨가고 있다. 평균 월세는 170만원 선에 바짝 다가섰고 한 달에 400만원이 넘는 고가 계약이 외곽까지 번지고 있다. 내년에도 월세화가 가파르게 진행되면서 임대료 부담은 가중될 것으로 전망된다. 13일 한국…"
-        },
-        {
-          "title": "위장전입·미혼에 자격매매까지…부정청약 117건 4개월 집중수사",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hbHY1R1J2QXM3eFgyR2RHRFF2TTVvTUVPWG5OcWwzek56YTYxbEtDRE00Wjcxd1Z6RXIwaGpJMlJqRk1qQ1BjeVFHUDBsRzhQNGtzSkZiX2VrSGFtLVJlNWRzREw5UQ?oc=5",
-          "source": "데일리메이커",
-          "published": "2026-12-14T14:01:35+09:00",
-          "latest": "2026-12-14T17:07:00+09:00",
-          "mention_count": 3,
-          "sources": [
-            "데일리메이커",
-            "한국일보",
-            "연합뉴스TV"
-          ]
         },
         {
           "title": "부천서 논산훈련소까지 편하게…군입대 전세버스 운영",
@@ -437,6 +437,19 @@
           "summary": "서울 아파트 매매가격이 하락세를 보이는 가운데 전세가격은 96주 연속 상승하며 매매시장과 임대차시장의 탈동조화 현상이 뚜렷해지고 있다."
         },
         {
+          "title": "집값 띄우기·부정청약 직접 조사·수사…부동산감독원 권한은",
+          "link": "https://www.yna.co.kr/view/AKR20261214156300003",
+          "source": "연합뉴스",
+          "published": "2026-12-14T17:34:09+09:00",
+          "latest": "2026-12-14T17:34:09+09:00",
+          "mention_count": 2,
+          "sources": [
+            "연합뉴스",
+            "매일경제 마켓"
+          ],
+          "summary": "이재명 대통령이 부동산 불법 투기 엄벌을 예고한 가운데 정부가 부동산 불법행위를 직접 조사·수사할 부동산감독원..."
+        },
+        {
           "title": "강남 주춤한 사이 중저가 아파트 '껑충' 서울 집값 판도 바뀌나",
           "link": "https://m.newsprime.co.kr/section_view.html?no=759039&menu=1",
           "source": "프라임경제",
@@ -461,6 +474,19 @@
             "자유일보"
           ],
           "summary": "▲(사진=AI 생성) (자료제공=호갱노노)부동산 플랫폼 호갱노노에 따르면 12·13일 신고일 기준 전국 아파트 가운데 실거래가 상승 폭이 가장 컸던 단지"
+        },
+        {
+          "title": "전남광주 아파트 매매·전세가격 동반 하락…부동산시장 ‘냉기’",
+          "link": "https://www.namdonews.com/news/articleView.html?idxno=932167",
+          "source": "남도일보",
+          "published": "2026-12-13T16:09:00+09:00",
+          "latest": "2026-12-14T10:51:55+09:00",
+          "mention_count": 2,
+          "sources": [
+            "남도일보",
+            "전문건설신문"
+          ],
+          "summary": "전남광주지역 아파트 매매가격과 전세가격이 동반 하락하며 부동산시장의 약세가 이어지고 있다. 전국적으로 매매·전세가격이 상승세를 유지하고 있는 것과 달리 지역 아파"
         },
         {
           "title": "1년 새 반토막 난 ‘5억 전세’…서울서 어디 구하나",
@@ -514,40 +540,15 @@
           "summary": "= 대전 동구가 대학 진학과 사회 진출을 앞둔 고등학교 3학년 학생들의 전세사기 피해를 예방하고 안전한 부동산 거래를 지원하기 위해"
         },
         {
-          "title": "집값 띄우기·부정청약 직접 조사·수사…부동산감독원 권한은",
-          "link": "https://www.yna.co.kr/view/AKR20261214156300003",
-          "source": "연합뉴스",
-          "published": "2026-12-14T17:34:09+09:00",
-          "latest": "2026-12-14T17:34:09+09:00",
+          "title": "\"행복도시법 통과해도 세종 아파트값 전고점 회복 어려워\"",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE12RXM3SmxKZnBKem41d0lmelh5ak5ZdzRLb3lERjlmTmY0bkZpLTdJYndaYmVnUnlJTGlfdTFBdG4wT29UeXRzaExSdnFWTDRtVHVoYzZ5STlvT1RKTk53?oc=5",
+          "source": "뉴스1",
+          "published": "2026-12-14T19:00:00+09:00",
+          "latest": "2026-12-14T19:00:00+09:00",
           "mention_count": 1,
           "sources": [
-            "연합뉴스"
-          ],
-          "summary": "이재명 대통령이 부동산 불법 투기 엄벌을 예고한 가운데 정부가 부동산 불법행위를 직접 조사·수사할 부동산감독원..."
-        },
-        {
-          "title": "서울 동북권 아파트값 상승률 꼴찌서 1위로 대전환",
-          "link": "https://www.dongbuknews.com/news/articleView.html?idxno=7849",
-          "source": "서울동북신문",
-          "published": "2026-12-14T16:07:48+09:00",
-          "latest": "2026-12-14T16:07:48+09:00",
-          "mention_count": 1,
-          "sources": [
-            "서울동북신문"
-          ],
-          "summary": "지난해 서울 5대 권역 가운데 아파트값 상승률이 가장 낮았던 동북권이 올해 가장 높은 상승률을 기록했다. 전셋값 상승률도 서울 5대 권역 가운데 가장 높았다.14일 서울동북신문이 한국부동산원의 12월 첫째 주(7일 기준) 주간 아파트가격 동향을 분석한 결과 올해 동북권…"
-        },
-        {
-          "title": "‘노도강’ 전세도 5억 이하는 씨가 말랐다…10억 넘는 거래도 속출",
-          "link": "https://www.hani.co.kr/arti/economy/property/1291911.html",
-          "source": "한겨레",
-          "published": "2026-12-14T16:01:00+09:00",
-          "latest": "2026-12-14T16:01:00+09:00",
-          "mention_count": 1,
-          "sources": [
-            "한겨레"
-          ],
-          "summary": "서울의 대표적인 중저가 주거지인 ‘노도강’(노원·도봉·강북구) 등 외곽 지역에서 5억원 이하 전세 매물이 급감하고 있다. 성북구와 노원구에서는 전세 보증금 10억원이 넘는 거래도 속속 등장했다. 14일 국토교통부 실거래가 공개시스템 전세 신고 자료를 분석해보니, 올해"
+            "뉴스1"
+          ]
         }
       ]
     },
@@ -577,6 +578,29 @@
           ]
         },
         {
+          "title": "'내 집 마련' 기회 빼앗는 부정청약…경찰, 1호 집중 수사과제 지정",
+          "link": "https://www.fnnews.com/news/202612140925517014",
+          "source": "파이낸셜뉴스",
+          "published": "2026-12-14T12:00:00+09:00",
+          "latest": "2026-12-14T18:25:21+09:00",
+          "mention_count": 13,
+          "sources": [
+            "파이낸셜뉴스",
+            "아시아경제",
+            "헤럴드경제",
+            "연합뉴스",
+            "SBS Biz",
+            "KBS 뉴스",
+            "한국방송뉴스",
+            "데일리안",
+            "서울Pn",
+            "Daily NTN",
+            "뉴스핌",
+            "더퍼블릭"
+          ],
+          "summary": "경찰이 위장전입과 위장미혼, 청약자격 불법 매매 등 부정청약을 부동산범죄 제1호 집중 수사과제로 지정하고 4개월간 집중 수사에 나선다. 국토교통부가 경찰에 수사를 의뢰한 부정청약 의심사례 117건 가운데 97% 이상은 위장전입 유형인 것으로 파악됐다."
+        },
+        {
           "title": "여의도 삼부아파트, 최고 59층·1735가구 복합단지로 재건축",
           "link": "https://www.etoday.co.kr/news/view/2660029",
           "source": "이투데이",
@@ -598,28 +622,6 @@
             "한국주택경제신문"
           ],
           "summary": "부지 대부분 일반상업지역으로 종상향주거·업무·상업시설 갖춘 한강변 복합단지 조성여의도 재건축 추진 14곳 중 12곳 정비계획 통과▲여의도 삼부아파"
-        },
-        {
-          "title": "'내 집 마련' 기회 빼앗는 부정청약…경찰, 1호 집중 수사과제 지정",
-          "link": "https://www.fnnews.com/news/202612140925517014",
-          "source": "파이낸셜뉴스",
-          "published": "2026-12-14T12:00:00+09:00",
-          "latest": "2026-12-14T17:36:52+09:00",
-          "mention_count": 11,
-          "sources": [
-            "파이낸셜뉴스",
-            "아시아경제",
-            "헤럴드경제",
-            "연합뉴스",
-            "SBS Biz",
-            "한국방송뉴스",
-            "데일리안",
-            "서울Pn",
-            "Daily NTN",
-            "뉴스핌",
-            "더퍼블릭"
-          ],
-          "summary": "경찰이 위장전입과 위장미혼, 청약자격 불법 매매 등 부정청약을 부동산범죄 제1호 집중 수사과제로 지정하고 4개월간 집중 수사에 나선다. 국토교통부가 경찰에 수사를 의뢰한 부정청약 의심사례 117건 가운데 97% 이상은 위장전입 유형인 것으로 파악됐다."
         },
         {
           "title": "[이번주 분양] ‘서초 롯데캐슬 아트팰리스’ 등 전국 1821가구 청약 접수",
@@ -682,6 +684,41 @@
           "summary": "제주시 이도주공2·3단지 아파트 재건축정비사업이 기존 건축물 철거와 착공 관련 행정절차를 마무리하고 내년 1월 본격적인 공사에 들어간다.제주시는 재건축사업 시공사인 현대건설이 오는 18일 오후 2시 라마다제주시티홀 미팅룸C에서 사업 추진 상황과 향후 공사 계획을 안내하…"
         },
         {
+          "title": "공정위, 건설사 9곳 현장조사…재건축·재개발 담합·리베이트 혐의",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXUWlONVZyYWdWaEp5TklQOTF5ejVBOTRBUE5jZTdrNFhpMGMwQl9EZTVQVkVLN3RsWWxaOVZoal9CM1BGZDZ0MWhsNjV1UGVuVk5LaUhNR0J3cjNGb281NNIBeEFVX3lxTE5LbDdhVktmbUFoUUFsMENVMlpUNGZXVE1mb1dCd1RLSVhCZzQ0MTNhR01pVjloQm1RNko4RGMtaWtqa3p4Z2hKM3hiRTgxOFE2eFV5TU9IZEd2eWxkSG5reVhUUUVBb1BhUkswUnhWS0lIYXRQOHFWeg?oc=5",
+          "source": "뉴시스",
+          "published": "2026-12-14T11:39:05+09:00",
+          "latest": "2026-12-14T18:27:23+09:00",
+          "mention_count": 7,
+          "sources": [
+            "뉴시스",
+            "디벨로퍼뉴스",
+            "매일신문",
+            "한국경제",
+            "연합인포맥스",
+            "뉴데일리 경제",
+            "메디컬투데이"
+          ]
+        },
+        {
+          "title": "靑 “불법투기 전담 ‘부동산감독원’ 신속 설치…부정청약도 엄단”",
+          "link": "https://www.donga.com/news/Politics/article/all/20261214/135194563/2",
+          "source": "동아일보",
+          "published": "2026-12-14T10:50:00+09:00",
+          "latest": "2026-12-14T18:14:31+09:00",
+          "mention_count": 7,
+          "sources": [
+            "동아일보",
+            "스페셜타임스",
+            "뉴시스",
+            "스트레이트뉴스",
+            "메트로신문",
+            "M이코노미뉴스",
+            "데일리굿뉴스"
+          ],
+          "summary": "청와대는 14일 “부동산 관련 불법행위에 엄정하게 대응하겠다”며 부동산감독원을 신속히 설치하겠다고 밝혔다. 또 최근 확인된 부정 청약 의심 사례 등 부동산 공급 질서를 어지럽히는 행위에 대해서도 신속하게 수사하겠다는 방침이다. 김성완 청와대 대변인은 이날 오전 춘추관…"
+        },
+        {
           "title": "노원 하계 한신동성, 최고 41층·958가구로 재건축",
           "link": "https://www.mt.co.kr/estate/2026/12/13/2026121311060993565",
           "source": "머니투데이",
@@ -698,38 +735,6 @@
             "아유경제"
           ],
           "summary": "서울 노원구 하계동 한신동성아파트가 최고 41층, 958가구로 재건축된다. 역세권 용적률 특례를 적용해 주택 공급 규모를 기존의 두 배 가까이 늘린다. 서울시는 지난 11일 제15차 도시계획위원회 신속통합기획 수권분과위원회에서 노원구 하계동 256-5번지 일대 한신동성…"
-        },
-        {
-          "title": "공정위, 건설사 9곳 현장조사…재건축·재개발 담합·리베이트 혐의",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXUWlONVZyYWdWaEp5TklQOTF5ejVBOTRBUE5jZTdrNFhpMGMwQl9EZTVQVkVLN3RsWWxaOVZoal9CM1BGZDZ0MWhsNjV1UGVuVk5LaUhNR0J3cjNGb281NNIBeEFVX3lxTE5LbDdhVktmbUFoUUFsMENVMlpUNGZXVE1mb1dCd1RLSVhCZzQ0MTNhR01pVjloQm1RNko4RGMtaWtqa3p4Z2hKM3hiRTgxOFE2eFV5TU9IZEd2eWxkSG5reVhUUUVBb1BhUkswUnhWS0lIYXRQOHFWeg?oc=5",
-          "source": "뉴시스",
-          "published": "2026-12-14T11:39:05+09:00",
-          "latest": "2026-12-14T17:15:58+09:00",
-          "mention_count": 6,
-          "sources": [
-            "뉴시스",
-            "매일신문",
-            "한국경제",
-            "연합인포맥스",
-            "뉴데일리 경제",
-            "메디컬투데이"
-          ]
-        },
-        {
-          "title": "靑 “불법투기 전담 ‘부동산감독원’ 신속 설치…부정청약도 엄단”",
-          "link": "https://www.donga.com/news/Politics/article/all/20261214/135194563/2",
-          "source": "동아일보",
-          "published": "2026-12-14T10:50:00+09:00",
-          "latest": "2026-12-14T15:49:42+09:00",
-          "mention_count": 5,
-          "sources": [
-            "동아일보",
-            "스페셜타임스",
-            "뉴시스",
-            "스트레이트뉴스",
-            "메트로신문"
-          ],
-          "summary": "청와대는 14일 “부동산 관련 불법행위에 엄정하게 대응하겠다”며 부동산감독원을 신속히 설치하겠다고 밝혔다. 또 최근 확인된 부정 청약 의심 사례 등 부동산 공급 질서를 어지럽히는 행위에 대해서도 신속하게 수사하겠다는 방침이다. 김성완 청와대 대변인은 이날 오전 춘추관…"
         },
         {
           "title": "[이번주 IPO]12월 셋째 주 수요예측·청약 일정",
@@ -764,6 +769,20 @@
           "summary": "공모주 시장에 연말 한파가 몰아치고 있어요. 기관투자자 수요예측 부진에 공모가를 낮추거나 아예 공모를 접는 기업이 잇따르고 있는데요. 연말 대어로 꼽히던 범한메카텍도 수요예측 일정을 내년으로 미뤘어요. 소액 해..."
         },
         {
+          "title": "사직야구장 재건축 추진 압박 지속… 시민 7만 7천명 서명부 동래구 전달",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02RnV3U3h5S240WW4wSDYtbWJfQVpwUGU2SzdseUVlQmpIazZWUHBBaWVMeEJqMjdpeGZuTC1OUDd2YkE3Y2pSNlBWblNocS1NRFJYTGt5bkp1dw?oc=5",
+          "source": "브릿지경제",
+          "published": "2026-12-14T17:24:00+09:00",
+          "latest": "2026-12-14T18:00:55+09:00",
+          "mention_count": 4,
+          "sources": [
+            "브릿지경제",
+            "뉴시스",
+            "국제신문",
+            "뉴스1"
+          ]
+        },
+        {
           "title": "[속보]靑 \"부정 청약의심 사례 354건 등 신속 수사\"",
           "link": "https://www.mt.co.kr/politics/2026/12/14/2026121410342311467",
           "source": "머니투데이",
@@ -778,15 +797,15 @@
           ]
         },
         {
-          "title": "사직야구장 재건축 추진 압박 지속… 시민 7만 7천명 서명부 동래구 전달",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02RnV3U3h5S240WW4wSDYtbWJfQVpwUGU2SzdseUVlQmpIazZWUHBBaWVMeEJqMjdpeGZuTC1OUDd2YkE3Y2pSNlBWblNocS1NRFJYTGt5bkp1dw?oc=5",
-          "source": "브릿지경제",
-          "published": "2026-12-14T17:24:00+09:00",
-          "latest": "2026-12-14T17:53:00+09:00",
+          "title": "동아대 부동산대학원 최고과정 수료식 열어.. 개설 2년째 '정비사업부터 부동산투자까지'",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04UFNaaGp5Umc5ZGVrWC1XM1l4dFUzMGtpUUozUUluWTd4ZEFNZnJGQ2FyR2xGZ0c0N0JiTDFRTzlyUDZSOHNKWHZxZlJuZTkzYWE2NWp6NUdmNnRkT1psd1psQk05dU82UXNCMw?oc=5",
+          "source": "베리타스알파",
+          "published": "2026-12-14T09:33:31+09:00",
+          "latest": "2026-12-14T18:41:00+09:00",
           "mention_count": 3,
           "sources": [
-            "브릿지경제",
-            "뉴시스",
+            "베리타스알파",
+            "BBS",
             "국제신문"
           ]
         },
@@ -803,20 +822,6 @@
             "워크투데이"
           ],
           "summary": "올해 1순위 청약통장 10장 가운데 7장 가까이가 시공능력평가 상위 10대 건설사 단지에 쓰였다."
-        },
-        {
-          "title": "[속보]대치 미도아파트 재건축, 초대 조합장에 문길남 후보 ‘당선’... 지지 97% 육박",
-          "link": "https://www.housingtimes.co.kr/news/articleView.html?idxno=2794",
-          "source": "하우징타임즈",
-          "published": "2026-12-13T19:55:00+09:00",
-          "latest": "2026-12-14T12:25:54+09:00",
-          "mention_count": 3,
-          "sources": [
-            "하우징타임즈",
-            "대한경제",
-            "한국주택경제신문"
-          ],
-          "summary": "서울 강남구 대치동 미도아파트가 조합 창립총회를 열고 재건축 사업 추진을 위한 본궤도에 올랐다.대치미도아파트 재건축정비사업 조합설립추진위원회는 지난 13일 오후 2시, 서울 서초구 양재동 aT센터 제1전시장(1층)에서 조합설립을 위한 창립총회를 개최했다."
         }
       ]
     },
@@ -828,8 +833,8 @@
           "link": "https://www.yna.co.kr/amp/view/AKR20261214102600003",
           "source": "연합뉴스",
           "published": "2026-12-14T14:15:15+09:00",
-          "latest": "2026-12-14T17:25:00+09:00",
-          "mention_count": 13,
+          "latest": "2026-12-14T17:59:25+09:00",
+          "mention_count": 14,
           "sources": [
             "연합뉴스",
             "뉴데일리 경제",
@@ -882,6 +887,22 @@
           "summary": "한국이 경제협력개발기구(OECD) 회원국 중 전체 세수에서 재산 관련 세금이 차지하는 비중이 3년 연속 가장 ..."
         },
         {
+          "title": "靑 \"부동산감독원 조속히 설치…조사·수사 범위, 국토부 10배로 확대\"",
+          "link": "https://www.mt.co.kr/politics/2026/12/14/2026121412422072903",
+          "source": "머니투데이",
+          "published": "2026-12-14T12:58:06+09:00",
+          "latest": "2026-12-14T17:51:32+09:00",
+          "mention_count": 5,
+          "sources": [
+            "머니투데이",
+            "포커스타임즈",
+            "폴리뉴스 Polinews",
+            "MBC 뉴스",
+            "자유일보"
+          ],
+          "summary": "청와대가 부동산 시장의 불법행위를 근절하기 위해 부동산감독원을 조속히 설치하고 조사·수사 범위를 현행 국토교통부의 10배 수준으로 확대하겠다고 밝혔다. 김 대변인은 \"국토부에 있는 조사·수사 범위가 3개 정도인데 이를 30개까지 확대하는 것이 목표\"라며 \"부동산 시장의…"
+        },
+        {
           "title": "靑, 부동산 불법·불공정행위 전면전 선언…\"내년 신고포상금 578억\"",
           "link": "https://www.news1.kr/politics/president/6385722",
           "source": "뉴스1",
@@ -913,18 +934,18 @@
           "summary": "부동산 가치 변화에 따라 수도권과 비수도권의 가구 순자산 격차가 크게 벌어진 것으로 나타났다."
         },
         {
-          "title": "靑 \"부동산감독원 조속히 설치…조사·수사 범위, 국토부 10배로 확대\"",
-          "link": "https://www.mt.co.kr/politics/2026/12/14/2026121412422072903",
-          "source": "머니투데이",
-          "published": "2026-12-14T12:58:06+09:00",
-          "latest": "2026-12-14T16:16:42+09:00",
+          "title": "李대통령 \"불법 부동산 투기, 예외 없이 형사처벌·과징금\"",
+          "link": "https://www.sentv.co.kr/article/view/sentv202612130016",
+          "source": "서울경제TV",
+          "published": "2026-12-13T10:13:55+09:00",
+          "latest": "2026-12-14T07:53:00+09:00",
           "mention_count": 3,
           "sources": [
-            "머니투데이",
-            "포커스타임즈",
-            "폴리뉴스 Polinews"
+            "서울경제TV",
+            "시사프리즘",
+            "데일리e뉴스"
           ],
-          "summary": "청와대가 부동산 시장의 불법행위를 근절하기 위해 부동산감독원을 조속히 설치하고 조사·수사 범위를 현행 국토교통부의 10배 수준으로 확대하겠다고 밝혔다. 김 대변인은 \"국토부에 있는 조사·수사 범위가 3개 정도인데 이를 30개까지 확대하는 것이 목표\"라며 \"부동산 시장의…"
+          "summary": "이재명 대통령이 불법 부동산 투기를 세무조사와 형사처벌, 고액 과징금 등으로 예외 없이 엄하게 처벌하겠다고 밝혔다. 이를 맡을 전담기구도 만든다"
         },
         {
           "title": "신영부동산신탁, 책준사업장 준공에도 1500억 묶여 '발동동'",
@@ -978,19 +999,6 @@
           "summary": "서울과 경기 12개 지역 아파트의 토지거래허가구역(이하 토허구역) 지정 기한이 1년가량 추가 연장될 것으로 보..."
         },
         {
-          "title": "동아대 부동산대학원, 최고과정 수료식 개최… 정비·투자 실무융합 교육 결실",
-          "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124499",
-          "source": "BBS",
-          "published": "2026-12-14T10:06:10+09:00",
-          "latest": "2026-12-14T14:57:00+09:00",
-          "mention_count": 2,
-          "sources": [
-            "BBS",
-            "국제신문"
-          ],
-          "summary": "동아대학교 부동산대학원이 개설 2년째를 맞은 최고과정 수료식을 열고, 지역 부동산 실무 인재 양성과 원우 교류의 성과를 공유했습니다.동아대 부동산대학원은 최근 부산 코모도호텔에서 ‘2026학년도 최고과정 수료식’을 개최했다고 14일 밝혔습니다.이 과정은 재개발과 재건축…"
-        },
-        {
           "title": "수도권-비수도권 순자산 격차 1.74배 ‘최대’…부동산이 갈랐다",
           "link": "https://www.hani.co.kr/arti/economy/economy_general/1291790.html",
           "source": "한겨레",
@@ -1004,6 +1012,32 @@
           "summary": "지난 9년간 수도권과 비수도권 가구의 소득은 비슷한 속도로 늘었지만, 순자산은 수도권이 두배 빠르게 불어났다. 수도권 집값이 빠르게 상승하면서 부동산 자산이 크게 늘어난 영향이다. 두 지역의 순자산 격차는 2017년 통계 개편 이후 가장 크게 벌어졌다. 13일 국가데이"
         },
         {
+          "title": "서울 아파트, 9억 이하 20% 오를 때 20억 이상 2% 내려",
+          "link": "https://marketin.edaily.co.kr/News/ReadE?newsId=02033606645678520",
+          "source": "마켓인",
+          "published": "2026-12-14T10:57:16+09:00",
+          "latest": "2026-12-14T12:15:00+09:00",
+          "mention_count": 2,
+          "sources": [
+            "마켓인",
+            "AI경기방송"
+          ],
+          "summary": "지난달 서울 아파트 거래 중 6억~9억원 미만의 거래가 전체의 4분의 1을 차지한 것으로 나타났다. 이 가격대 아파트는 1년 새 20.8% 오른 반면 20억원 이상 아파트는 1.9% 내리면서 상반된 모습을 보여줬다. 14일 직방이 국토교통부 아파트 실거래가를 분석한 결…"
+        },
+        {
+          "title": "부동산 경기 침체 속 대구 공인중개사 응시·합격자 감소",
+          "link": "https://www.kbmaeil.com/article/20261213500424",
+          "source": "경북매일",
+          "published": "2026-12-13T16:43:00+09:00",
+          "latest": "2026-12-14T10:35:31+09:00",
+          "mention_count": 2,
+          "sources": [
+            "경북매일",
+            "Tbc.co.kr"
+          ],
+          "summary": "부동산 거래시장 침체가 이어지는 가운데 대구지역 공인중개사 자격시험 응시자와 합격자가 모두 큰 폭으로 감소했다. 대구시에 따르면 지난 10월 31일 실시된 제37회 공인중개사 자격시험의 대구지역 응시자는 1032명으로 지난해보다 250명 줄었다. 합격자 역시 지난해보다"
+        },
+        {
           "title": "[논단] 유튜브 조회수로 본 ‘2026 부동산 3대 근심’",
           "link": "https://www.koscaj.com/news/articleView.html?idxno=327917",
           "source": "대한전문건설신문",
@@ -1015,41 +1049,112 @@
             "SPI - 상업용 부동산 콘텐츠 & 데이터 애널리틱스"
           ],
           "summary": "유튜브 영상에 붙어 따라다니는 숫자가 곧 인기의 척도는 아니다. 하지만 세간의 민심을 어슴푸레 가늠, 짐작, 유추해보는 데는 유용한 지표 노릇을 한다.인기를 먹고사는 직종에서 텔레비전 시청률보다 그 숫자에 더 관심을 기울이는 이유는 거기에 있다. 상승과 하강 그리고 정…"
-        },
-        {
-          "title": "[기획] ‘236조’ 광역철도망 시장 열렸다…부동산 수혜지는 어디?",
-          "link": "https://www.m-i.kr/news/articleView.html?idxno=2030071",
-          "source": "매일일보",
-          "published": "2026-12-13T09:00:00+09:00",
-          "latest": "2026-12-14T07:02:27+09:00",
-          "mention_count": 2,
-          "sources": [
-            "매일일보",
-            "뉴시안"
-          ],
-          "summary": "매일일보 = 김다니엘 기자 | 정부가 향후 10년간 신규 철도 사업에 100조원이 넘는 재원을 투입하는 ‘제5차 국가철도망 구축계획’을 최근 공개했지만 사업 실현"
-        },
-        {
-          "title": "20년 보유한 집도 판다, 장특공제 개편에 흔들리는 서울 고가 아파트",
-          "link": "https://www.mydailybyte.com/post/%EC%9E%A5%ED%8A%B9%EA%B3%B5%EC%A0%9C-%EA%B0%9C%ED%8E%B8-%EC%84%9C%EC%9A%B8-%EC%95%84%ED%8C%8C%ED%8A%B8%EA%B0%92-%ED%95%98%EB%9D%BD",
-          "source": "데일리바이트(DAILY BYTE)",
-          "published": "2026-12-14T00:33:11+09:00",
-          "latest": "2026-12-14T00:33:11+09:00",
-          "mention_count": 2,
-          "sources": [
-            "데일리바이트(DAILY BYTE)",
-            "데일리바이트"
-          ]
         }
       ]
     }
   ],
-  "total_articles": 579,
-  "total_issues": 269,
+  "total_articles": 617,
+  "total_issues": 275,
   "raw": [
+    {
+      "title": "분당재건축 2차 5곳 ‘정비구역지정 조건부 통과’…이르면 이달 말부터 고시",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8xajdxX1pjWkJTTks3UW5sdkpMT19TVUdlSHFsUHp4cFNZM0ZSR3cwc2JSdFFMSkViSThxU2g4Y2RTaHFDa3VoOU12YXpGMV9DY0E?oc=5",
+      "source": "경인일보",
+      "published": "2026-12-14T19:00:28+09:00"
+    },
+    {
+      "title": "[금융 한 입] 강남은 내리고 서민 아파트는 오르고…내 집 마련 셈법은?",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0wTlI1Qm0xRXNPSGRkcEMxU1BKbkJPNFAzOUZ2dGFvMVAxNVp0ZkRtc3ZHa1R2Z29aZWdUV3hxU1dNY1dQNlp1TUkySlpxc0hPWWxOR1BOaXN5TWNseTIwSUIwSEJJOGZzTThv?oc=5",
+      "source": "BBS",
+      "published": "2026-12-14T19:00:00+09:00"
+    },
+    {
+      "title": "\"행복도시법 통과해도 세종 아파트값 전고점 회복 어려워\"",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE12RXM3SmxKZnBKem41d0lmelh5ak5ZdzRLb3lERjlmTmY0bkZpLTdJYndaYmVnUnlJTGlfdTFBdG4wT29UeXRzaExSdnFWTDRtVHVoYzZ5STlvT1RKTk53?oc=5",
+      "source": "뉴스1",
+      "published": "2026-12-14T19:00:00+09:00"
+    },
+    {
+      "title": "경기남부경찰, ‘부동산 개발 비리 의혹’ 경기학원 이사장 입건",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1QRnEwc3dGaG5neFlTTlVvOFUwYU1xY2thQzhCMk83ZnF3cUJ5YnBYNGF4OWFjaU0zM2Z5U0pSNl9wY0FsaFJwQUZpMkpERHdwYzVxcWQ0Y2g5SDUzQlNVVk85SWpuTG5ySmEyOUN5aw?oc=5",
+      "source": "서울신문",
+      "published": "2026-12-14T18:49:13+09:00"
+    },
+    {
+      "title": "동아대학교 부동산대학원, ‘2026학년도 최고과정 수료식’ 개최",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbkxMTDR4SXFZWWxLMF9hemUxUGQ4U1pBNWhqSnhZLUEwN1dXUEpkNWNvam10dTNrdGx6Rk9YXzF2QTRQc1J1ZkJCLWpVM0M0Q1Y1bkIwa3h0TldnbjZSaHItN3pGako4ZHZJNTR6U3NIZjhsejF5SVc2UjFiMGx4d29DMlZDWm95VDhz?oc=5",
+      "source": "국제신문",
+      "published": "2026-12-14T18:41:00+09:00"
+    },
+    {
+      "title": "함께 오른 경기 아파트값…지역별 매수 양상 천차만별",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2SDBaMDU2SHJjMDN6NEE4TzI3RjM4Ti1uU25aa01tbmpVZXNvWXhfekliaUZ0YTM5LTk1WEpNVXVzU042VXdvNzBnTG4teFEzY0p5Q0hTb3hZbjJ6b3RlWEVWcC1aZUREajduWkd6dw?oc=5",
+      "source": "인천일보",
+      "published": "2026-12-14T18:39:00+09:00"
+    },
+    {
+      "title": "내년 4만5000가구 '재건축' 가능해진다",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5PMHhCeDg5ZVpldC1EdDNfbURaM2JNcnREQ0lycVExQ3VXM0RHaTBqc3dtU0xwc2hOLUhqdVo5TkVYc0YtZXplTFdVd3JqSzdfMDNLVFNkb3YxQQ?oc=5",
+      "source": "한국경제",
+      "published": "2026-12-14T18:29:07+09:00"
+    },
+    {
+      "title": "재건축 수주전 실종에…공정위, 건설사 '담합' 현장조사",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE45MDN6VFl2YTVST1FJaVVmOUZwVmtpelVSVy14NUFhTGdJTUlmRmJ5dGhZTk9EcFh5NUttTW9kZ1NLb2hBV3NydUFVWlo2aFBibGY1NHdQZTM1UQ?oc=5",
+      "source": "한국경제",
+      "published": "2026-12-14T18:27:23+09:00"
+    },
+    {
+      "title": "“내 집 마련 기회 뺏는 부정청약 꼼짝 마”… 경찰, 1호 집중 수사과제 지정·엄단",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE05aFdadzVwSkJoMkt5eVVsblN3VmlBZHlDU2tBN2gtejh5TlBOZGNhWE9FYXVWZjNpb2hMYWd4YVR6TVdIcVoxTEJGMFhMdms3S2ZjbkhTUlI2dDV4dkN5N0cxcWRnXzVMY2Vr?oc=5",
+      "source": "폴리스TV",
+      "published": "2026-12-14T18:25:21+09:00"
+    },
+    {
+      "title": "경찰, 위장전입 등 부정청약 117건 4개월간 집중 수사",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0yWnFpN3M0b0VVQS1lV19CZXJ0ZElnT2Y3eEJMY0x2YllSWU54T0VpUmFMYnFTSUEyTm5RSzltQ1I3V2FRMnF2RWRkNWs5NjlHTUViLVBWbW5oUk9iM1o1bktUWmREV2tyNVlHVF9R?oc=5",
+      "source": "OBS경인TV",
+      "published": "2026-12-14T18:20:43+09:00"
+    },
+    {
+      "title": "정부, '부동산감독원' 설치 속도…불법 투기 엄단 총력",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwWll1cXBocjNRXzIxRzFfWTZPTUt0UkhwSV8xVXlxTHQtWWFGck5wOHlTempVdEZHOXE4OUxIenRQUFV1VzFTLVlUVDJ2V0JxY01BUjh4M01qTkEzSzhmdFpOTDEwMFdHQWdkctIBcEFVX3lxTE1PTWU1NTY2MmlYQkVnMENwZEVvVnFDbnNlVVRnNlFfTGxWUndRdG9iRTdKemYtU2xUQUw0dmEwVXFzQlVlRFBsaXJTc2Ruc2tpTVI4d1ZMX3RWRFQ1MGtLXy0xTDNzVGJQcnJMVG9XQnQ?oc=5",
+      "source": "데일리굿뉴스",
+      "published": "2026-12-14T18:14:31+09:00"
+    },
+    {
+      "title": "[유혜미 칼럼] 양극화 해소 정책에도 고착화되는 자산 격차",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1qRFhGY0ZYdS1GZzBSTEUxUEM4d0FfMThjZkp4YUJ5aG4za3NLczJ2ZmdlLUZJSS1OejRWQk1UT2J1bFZzbnYyUTZySzlWVDRtZUHSAVNBVV95cUxPLXlyd1NxU3g1bkQzZWVSaEhlRzZSLVlKd21LVml0ZnYwZmlzN1phZ294eGZ6NmN2Q0xpQkR0S0NCbnphczg2M0dVSEg0Q19CR1dWVQ?oc=5",
+      "source": "서울경제",
+      "published": "2026-12-14T18:03:38+09:00"
+    },
+    {
+      "title": "사직야구장 재건축에 시민 7만 7000명 서명…부산시·시의회 전달 예정",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE93NnFZS2NNaE9abVpSdjFfUW9BckVJOXpKc3dobXVPeDhTYkVZNFIzdkZpZ0o2MTdpejhWaXB5d1pnajl5X0tBcDBDRnU3S01aUWpFTE9nWHVHMVl2aDVn?oc=5",
+      "source": "뉴스1",
+      "published": "2026-12-14T18:00:55+09:00"
+    },
+    {
+      "title": "[인물열전]한국감정평가사협회, 손태락 전 한국부동산원 원장 명예회원 위촉",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1YUEdBWVI5V3FmM2dSOWs5bFR5OThSckZwNmxtS1kxbjY4ci1wdGU3bV90bnZtTEQ4YmVPcDFFc2hhTHNzU2ZmcVJRdXk5cEkta3dfd3ozOEhzV3A2MVJTb1FYT2ViUQ?oc=5",
+      "source": "건설이코노미뉴스",
+      "published": "2026-12-14T17:59:25+09:00"
+    },
+    {
+      "title": "정부, 부동산감독원 설치 속도...불법 투기 직접 수사·처벌 강화",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wRG9haExJNVZ6NkFwdktxUkZjdGgtazZyYUN6MW5aWjBSYWJQN1ViQXZMUW9UVkk2bUJ0Q3hJLVFhdU5ONThWaDQ1S0U1T3VTUDF5aDM5VFlkR3ZYMjA5OGdQTHhJRmc?oc=5",
+      "source": "M이코노미뉴스",
+      "published": "2026-12-14T17:55:15+09:00"
+    },
     {
       "title": "청와대 “부동산감독원, 특사경 권한 가져와 수사범위 3→30개 법률 위반 행위로”",
       "link": "https://www.hani.co.kr/arti/politics/politics_general/1291952.html",
+      "source": "한겨레",
+      "published": "2026-12-14T17:55:00+09:00"
+    },
+    {
+      "title": "청와대 “특사경 권한 받아 위법 30종 수사”…부동산감독원 ‘부동산 저승사자’로",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9pakRBTlpwcGJkaS1LZDdidFBGb1Z1QUJxdWdJYWgwWGJyWVp1MDRWRWRIRERJVnczNkx2MkQ4SHlqbG5fU29QSVJsLVgxZXFKOWN2amw4RlNGZDB4MmFOdzlVSVIyNDZ0c3hYcjRpTTZzMFBs?oc=5",
       "source": "한겨레",
       "published": "2026-12-14T17:55:00+09:00"
     },
@@ -1058,6 +1163,12 @@
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZE1CdU0zNlhNeHZGeHlBYnJxbzJQYXQ1YjM3blJzT1JpQ3RfalVBblF4bzQxSGFkSUhtOU80dmlJcUhoLUdRUWpraWFsYWhJaXpBNjNheldpMUc4U2YzQkE0SHJqQUNZaFRTLVpEOWJJVHdGcUVLUEd4QkdUQTl2RnBhYWhoMC1NMV8xSFpB?oc=5",
       "source": "국제신문",
       "published": "2026-12-14T17:53:00+09:00"
+    },
+    {
+      "title": "靑, 부동산감독원 조속 설치…조사·수사 범위 10배 확대",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE01RFVYWUJEa2g1Qjl4UExlRUw5UzV6cTZkX0d2bzhhbnVhQ3c3bHN5SVl5T3U4UW5pRlJYQjYydHhGaUc2U0ltWFh4a1JQS3hOYjdTLXFLdkEyZGhPNUFzdHpCeUZLOFRZUy0w0gFvQVVfeXFMT1JKZlUxblEwREVabGtYLXJDM2FJQ1hpLVo4YktYRFMtNGdqX3JHZ2oxam5nTGNXSjBCWnRNa2VqY1RTc051cEdRb1hDbkEzTEJDMzRDVUEzb2JBRHQtODd0Y2dsZ1NVZnhxb2xZc293?oc=5",
+      "source": "자유일보",
+      "published": "2026-12-14T17:51:32+09:00"
     },
     {
       "title": "대신 전화해주고 청약 자격 알려주고···공개된 SKT·KT·카카오 ‘모두의 AI’ 보니",
@@ -1090,6 +1201,18 @@
       "source": "연합뉴스",
       "published": "2026-12-14T17:34:09+09:00",
       "summary": "이재명 대통령이 부동산 불법 투기 엄벌을 예고한 가운데 정부가 부동산 불법행위를 직접 조사·수사할 부동산감독원..."
+    },
+    {
+      "title": "집값 띄우기·부정청약 직접 조사·수사…부동산감독원 권한은",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9oOGVpck53V0F1SHJGT3l0SFIyamJQRGd4UUNuZ1ZnRlNkaEtkb2ZmR0JuUVdWZTZ3aUNITzdaaVNCMl9OZXJ6SGozVGVMWkNseGc?oc=5",
+      "source": "매일경제 마켓",
+      "published": "2026-12-14T17:34:09+09:00"
+    },
+    {
+      "title": "‘청라 아크원 푸르지오’ 오피스텔 전 타입 청약 마감…14일부터 선착순 계약",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tOEdEcURSVlBNZUViaG5xZHBySmQ3OUVaYmV1aW1uV2g1LTBvUkpoczJQR2NIaV9POE9FdGNBendQQXh3QnRUSXc1S1Nsc0t6cjl3akRaODdveVE?oc=5",
+      "source": "일간스포츠",
+      "published": "2026-12-14T17:33:00+09:00"
     },
     {
       "title": "대우건설, 목동8단지·신월시영 재건축 동시 수주...연내 '8조 클럽' 눈앞",
@@ -1178,6 +1301,12 @@
       "published": "2026-12-14T17:01:48+09:00"
     },
     {
+      "title": "[간추린 경제] 1. '부정행위' 접속 차단 2. 靑 \"부동산감독원 조속히 설치‥불법행위 엄정 대응\"",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE40RUJXR01LeER6NGlXUmxVTHFWYlRTUzVOQXlJR2M4ZlNFelBWaEVWRHNDQ3NSNVFudUtzcWx0eUxwWFBIajY0dTZCbGpPSVFrX1JtWENKNHZtSTJ5TUhHampSZkczUGZwUG1LNFUzSjlrN09PeEpNM3Fn0gF6QVVfeXFMT3pmRXBCWEJDdEctM1ZFdy1uT2tuVGJuSmxhd0l4dGRxVDRjYnZZb1RKRHAxbEhhT1dnNDhmUXlfUHhCM2lINF9aTDM5MjF2RS11ZFN3WjJITFFOczJvR2d6ZkZZQWFrOUZXNkY0MDItRGk1SmFIaEpRNGc?oc=5",
+      "source": "MBC 뉴스",
+      "published": "2026-12-14T17:01:04+09:00"
+    },
+    {
       "title": "집값 하락에도 규제 고삐…토허제 연장 무게·부동산감독원 출범 속도",
       "link": "https://www.ajunews.com/view/20261214155646486",
       "source": "아주경제",
@@ -1220,6 +1349,12 @@
       "source": "데일리브리프",
       "published": "2026-12-14T16:38:33+09:00",
       "summary": "이재명 대통령의 “서울 집값 안정” 약속이 지켜지기 기원하며, 그 과정을 꼼꼼히 기록합니다. 이성훈 한국토지주택공사(LH) 사장이 앞으로 5~6년 동안 수도권에 100만 가구가 넘는 주택을 공급하겠다고 밝혔다. 택지지구 아파트 80만 가구에 매입임대 등 비아파트를 더한…"
+    },
+    {
+      "title": "대우건설, 목동8단지·신월시영 재건축 동시 수주…2조 4,350억 원 규모",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE81R0o4UWZMandjMy1ORU1lS2NROUJzUS03WmFIa0xFWHFCU1NpODR2d1I5Z2JXSHlxWVRDc3JRNzk0c0YxRnh3bXlkalRJQTQ5UWhTYU5qaF9MZ3JES1BuWmdJVVpUZw?oc=5",
+      "source": "열린뉴스통신",
+      "published": "2026-12-14T16:36:27+09:00"
     },
     {
       "title": "독립유공자 후손에 전하는 따뜻한 온정, 한국부동산원 500만원 후원",
@@ -1901,6 +2036,12 @@
       "published": "2026-12-14T14:13:00+09:00"
     },
     {
+      "title": "대우건설, 목동8단지·신월시영 재건축 시공사로…2.4조원 수주",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1SUkdfZFY1a0NzRlpkTUNHZGxIY3JGNDVGWHZROXVxUmVzZS1hbnFMYU9hb29fNjhQWU5aaTRkNVV4eWFFZWgtUVNLTHRwNERrVUcyaktTalJaRmvSAWBBVV95cUxOVjVsZ0Nwc0tJSWxwVW1hM0Qtb2QzdGwyNVh2ak9JY1BtM0FfeWdEY2RJQ2p2MGJNWV80WXY3WllBSUFnTGl2SUpOeklBdF9pNG1oX3ZRY1kwWDh6ZzNwclk?oc=5",
+      "source": "연합뉴스",
+      "published": "2026-12-14T14:11:30+09:00"
+    },
+    {
       "title": "[이슈플러스] 취업·부동산·의료 정보까지…SK텔레콤·KT·카카오 '모두의 AI' 개시",
       "link": "https://www.etnews.com/20261214000327",
       "source": "전자신문",
@@ -2052,10 +2193,22 @@
       "published": "2026-12-14T13:27:53+09:00"
     },
     {
+      "title": "“아버지 마지막 절규 외면 말길”… 극단적 선택 부동산 사기 피의자 겸 피해자 딸, ‘경찰 감찰’ 촉구 청원",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBCb19kWU1jaVlKbXlCcTZ3LV9OVWUzaTJPakt2RmxBYWZ1aHN5aWNQeTE3TUNFWGNFOHBxYUJtc0daczNYMnBoUWdCRDl6X28zRWdqQURIUHdFczB6LXJTMUtOcmw?oc=5",
+      "source": "매일일보",
+      "published": "2026-12-14T13:27:53+09:00"
+    },
+    {
       "title": "공정위, 대형 건설사 9곳 현장조사…재건축·재개발 `담합·리베이트` 의혹",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE51MFYwdFhuQXJkcFA0RlVQSEdhRVJqRmxKczk4b0FWbmhmV3g1eFMtX3FhR3pkeE5ob0tpb0JoUHVTVzh2aTBOZ0F5eTF3ckdrVEJGd2puaGt3aDcyQWxoQXpn?oc=5",
       "source": "매일신문",
       "published": "2026-12-14T13:25:42+09:00"
+    },
+    {
+      "title": "‘내 집 마련’ 기회 가로챈 부정청약…경찰, 내년 4월까지 ‘집중 수사’",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE84aUcxclM4ZUczelFDZFdYNzFkVlViZVRqRDlUMzZFbjhVZkhUOE5fM1ExZTFjN0JTbnZNZlExR1c5d3pMQjd2MFhjandrRnY0NlhIczExY0pnVVk?oc=5",
+      "source": "KBS 뉴스",
+      "published": "2026-12-14T13:21:00+09:00"
     },
     {
       "title": "靑 \"부동산감독원 조속 설치…형사 처벌·세금 추징·과징금 부과 등 총동원\"",
@@ -2082,6 +2235,12 @@
       "published": "2026-12-14T13:14:58+09:00"
     },
     {
+      "title": "靑 “부동산감독원 조속 설치…불법행위 모든 수단 동원해 엄단”",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5iTjBWREd3LWhQYXJ0aG1TMU1kMnFLWWxkMDNkOWxmTWk5LUFSc3RlNWhDcVRINnVvUWkyUTI1Y3NUbElLNUMxaGppWmJxVW1oMmYzVS1OSHowNHpfRFUyZFNQRzh6RHVmdF96aUh3?oc=5",
+      "source": "전국매일신문",
+      "published": "2026-12-14T13:14:55+09:00"
+    },
+    {
       "title": "11월 서울 아파트, 6억~9억 원 거래 비중 25.7%",
       "link": "https://www.mk.co.kr/news/realestate/12233531",
       "source": "매일경제",
@@ -2098,6 +2257,12 @@
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE15cW03dm5SZEdqOWxBX0hkMXFlTmFQNmVHaWY2Rk82el9MbWFwMkI0RlJGa25FaFp3Z25MMlFBV2RoVUpyR21RelU0YkdxckF1MTl6WHBDZXhaYzJOTy1OcF9TNXlZdjhMOWRQeA?oc=5",
       "source": "포커스경제",
       "published": "2026-12-14T13:10:11+09:00"
+    },
+    {
+      "title": "공정위, 재개발·재건축 입찰 담합·리베이트 혐의…대형 건설사 9곳 조사 착수",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE12MXItekdHdW5CYUk4NGptbUNqRmVmdy1nQzZ0SnhacDZ6NUhKTG5PUEhmYndwN3BrYl9sdDZ5N1IxRDdYMXdCcUR2dkw4enlLSTFrTjR5aWtiNFYzbDJvOFRLV19LVWxT?oc=5",
+      "source": "디벨로퍼뉴스",
+      "published": "2026-12-14T13:08:32+09:00"
     },
     {
       "title": "서울 아파트 낙찰가율 94.4%…1년 9개월만에 최저",
@@ -2155,6 +2320,12 @@
       "published": "2026-12-14T12:44:37+09:00"
     },
     {
+      "title": "장미1,2,3차아파트 재건축조합 시공자 선정 입찰공고",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE51c2V1V3FFRHhfYm1qN012LV82YklHNVV6Nm44dGl1MzRUY1dWdW56Q2V5Tkc0aGxLTi1FQzFVYm82WHJQS2tYVWo3MjBBdFktTzYyUm9iaUtyOFk5b1ZRX29jbGlJZ2ct?oc=5",
+      "source": "한국주택경제신문",
+      "published": "2026-12-14T12:40:54+09:00"
+    },
+    {
       "title": "靑 부동산감독원 설치 가속화…“처벌·추징·과징금 등 총동원”",
       "link": "https://www.joongang.co.kr/article/25487314",
       "source": "중앙일보",
@@ -2171,6 +2342,12 @@
       "link": "https://www.nbnbiz.co.kr/news/articleView.html?idxno=47908",
       "source": "nbn 시사경제",
       "published": "2026-12-14T12:37:39+09:00"
+    },
+    {
+      "title": "“집주인이 들어온다더니, 1년 뒤 전세”…전 세입자에 3천만원 배상해야[판례방]",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbV9iT25ETlc3WFpIMzVoWXNaNE1pdE9La0xGSTJ0NlQ4cWZNMHdiTktEd0FBbEpzblByWGV0cWJVLVY4YnFRNjc1WG52cXBLUDlWVXM2UmtHeGVrZ1VwRGFOTDVoV2hESmVvU2JidS00N1Q4QUhmU1A4R2RocmdIaQ?oc=5",
+      "source": "이데일리",
+      "published": "2026-12-14T12:30:03+09:00"
     },
     {
       "title": "가락우창아파트 재건축조합 친환경 분야 용역업체 선정 입찰공고",
@@ -2219,6 +2396,12 @@
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5CdldkZGFJYmxkZ1JQZnRXdDU2aGlHeVFIX1VnNjdHdUFpTzdZMjMwb3JvYkFFalBuaWJjQTg3ZjA2SkFpVEJUM1MzaXVEdEY5SlAw0gFYQVVfeXFMTl9uN1RSVzh5QUxjWFpzTWxJOG5XZlJ0VTdFZVhDN2Z5X3ZaNHB5RTJ1TVFGWEk2RlBWcE5rUGtFY0thQlRRZ0t2YndqazlkVkN1eEY5ZFVOcg?oc=5",
       "source": "SBS Biz",
       "published": "2026-12-14T12:17:00+09:00"
+    },
+    {
+      "title": "서울 중저가 아파트값 20% 넘게 뛸 때… 강남·분당 등 20억 이상 고가 단지는 하락세",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1kalNYcmh1MkQzajV4RmFyZ0NJbVRneFJhYjBScUVrNmJ0YmJNRVVXblVJQ0pfeVp2WnczbmwyUkkxLVlra1BvQWRlZFR5WjJFWFE?oc=5",
+      "source": "AI경기방송",
+      "published": "2026-12-14T12:15:00+09:00"
     },
     {
       "title": "청와대 “부동산감독원 조속 설치…처벌·추징·과징금 등 모든 수단 총동원”",
@@ -2555,6 +2738,12 @@
       "published": "2026-12-14T11:02:00+09:00"
     },
     {
+      "title": "[속보] 靑, 부동산 불법 엄정 대응…\"형사처벌·세금추징·과징금 총동원\"",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Obm5obS1nRlhpMXBrNEk4RVAyNXRKUVFRLU5MUGRiWEJhTVBWaEdsajhuRGU4RC1iVFdsaEo2dnlYRTNSX0Y3WDgxS0swNEdrWENVald6Y25Jb3BqOC1FdTJBSXNSeGdMSmRIdkJSNNIBc0FVX3lxTFBZNUpRek5GNkRXX1JtUEctMkVicFNBUDVPOGF4Vlp2MkRkOXZBTDNjZGVtRVdVMkN2TWk1TnVuNmQwenFONk9fWUVOQ1M5TjZLMnlGbUZHZkx3Yk1WMFhpNUNEZkE3cVN2dWdfbnJyWFF6S2M?oc=5",
+      "source": "뉴스웍스",
+      "published": "2026-12-14T11:02:00+09:00"
+    },
+    {
       "title": "靑, 부동산 불법·불공정행위 전면전 선언…\"내년 신고포상금 578억\"",
       "link": "https://www.news1.kr/politics/president/6385722",
       "source": "뉴스1",
@@ -2583,7 +2772,8 @@
       "title": "서울 아파트, 9억 이하 20% 오를 때 20억 이상 2% 내려",
       "link": "https://marketin.edaily.co.kr/News/ReadE?newsId=02033606645678520",
       "source": "마켓인",
-      "published": "2026-12-14T10:57:16+09:00"
+      "published": "2026-12-14T10:57:16+09:00",
+      "summary": "지난달 서울 아파트 거래 중 6억~9억원 미만의 거래가 전체의 4분의 1을 차지한 것으로 나타났다. 이 가격대 아파트는 1년 새 20.8% 오른 반면 20억원 이상 아파트는 1.9% 내리면서 상반된 모습을 보여줬다. 14일 직방이 국토교통부 아파트 실거래가를 분석한 결…"
     },
     {
       "title": "과천주공4단지 재건축조합 근린생활시설(상가) 일반분양분 일괄매각 업체 선정 입찰공고",
@@ -2602,6 +2792,12 @@
       "link": "https://www.tjb.co.kr/news05/bodo/view/id/107234",
       "source": "티제이비",
       "published": "2026-12-14T10:52:08+09:00"
+    },
+    {
+      "title": "12월 1주 아파트 매매가 0.02↑·전세가 0.07%↑",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5XczVabVlGM0UwS0F3M1p1aGlEQ1R2aDZWeEFSRUlpRHhiS3ZsNF9nU3BHMnJrLTNNbVVxWmtpOWphZUhVd1pJUV95LTh2RUxJQUpJTFpyV1FfWnY1ZjNjbW5wb1hkYnRXdzAw?oc=5",
+      "source": "전문건설신문",
+      "published": "2026-12-14T10:51:55+09:00"
     },
     {
       "title": "갭투자 막자니 전세는 불안…정부, 토허제 1년 연장에 무게",
@@ -2700,6 +2896,12 @@
       "link": "https://www.sedaily.com/article/20126300",
       "source": "서울경제",
       "published": "2026-12-14T10:35:52+09:00"
+    },
+    {
+      "title": "부동산시장 침체에 공인중개사 인기 시들",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWDIzT3JsQ2N4amxiNzM1dHotYkpIT0lTQXQwYjEwX1llMklpTXFfVk1zQ0F1QWQ2UlllTTJRa182bDA3aWNYdnZxQlR0NHJzc25JWTJ1LV83QXJQMXlRRHJoYmNULWp0dEFiWVdRcGlXUFhBb3FySmI3bWtmZTFLVw?oc=5",
+      "source": "Tbc.co.kr",
+      "published": "2026-12-14T10:35:31+09:00"
     },
     {
       "title": "20억 넘는 집값 ‘찔끔’ 내릴 때…서울 6억~9억 아파트 21% 뛰었다 [부동산360]",
@@ -2831,6 +3033,12 @@
       "published": "2026-12-14T10:04:17+09:00"
     },
     {
+      "title": "11월 서울 아파트 거래 4건 중 1건은 ‘6억~9억원’…1년 새 20.8% 급등",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5lNkFUY2lVdnljLXVCRWZwbTR2YVVVYTJDXzd1RGZGRHVMQ254QVRoSUUzSXZDanlpNnFGTVpvVmNVZGt2eURKcW4tYlJMTFg1bUtSRkVMX3k?oc=5",
+      "source": "매일경제",
+      "published": "2026-12-14T10:03:41+09:00"
+    },
+    {
       "title": "강성삼 의원, “믿었던 공기업마저 전세사기 피해… 도민은 누구를 믿어야 하나”",
       "link": "http://www.snakorea.com/news/articleView.html?idxno=1071744",
       "source": "서울뉴스통신",
@@ -2853,6 +3061,12 @@
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wTDZQV1VXX3c5UVBSRzRUaTl6RU5oTUphSl84N2pHdE1lYmlucHFnVElRMnkxZG84N3htRmRQakpialNoN0l3YUNTSGNYTVdrX2EtLWM2NWIwWTR3eE1J?oc=5",
       "source": "스마트투데이",
       "published": "2026-12-14T09:48:00+09:00"
+    },
+    {
+      "title": "서울 6억∼9억원대 아파트값 1년 새 20.8% 상승",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE13VUgwb3AxeHBUejNxSnhEY2tVeWhNVEN4VXB1bkRJWEdlSkVDaEh1cXJVNElHdlI1bnhFbzVsVnNQRjBSaDZ6a3Zfbw?oc=5",
+      "source": "재경일보",
+      "published": "2026-12-14T09:47:00+09:00"
     },
     {
       "title": "대신자산신탁, 문래두산아파트 재건축 추진위와 MOU",
@@ -2889,6 +3103,12 @@
       "link": "https://www.mk.co.kr/news/realestate/12233354",
       "source": "매일경제",
       "published": "2026-12-14T09:34:27+09:00"
+    },
+    {
+      "title": "동아대 부동산대학원 최고과정 수료식 열어.. 개설 2년째 '정비사업부터 부동산투자까지'",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04UFNaaGp5Umc5ZGVrWC1XM1l4dFUzMGtpUUozUUluWTd4ZEFNZnJGQ2FyR2xGZ0c0N0JiTDFRTzlyUDZSOHNKWHZxZlJuZTkzYWE2NWp6NUdmNnRkT1psd1psQk05dU82UXNCMw?oc=5",
+      "source": "베리타스알파",
+      "published": "2026-12-14T09:33:31+09:00"
     },
     {
       "title": "한국부동산원, ‘2026년도 건물신축단가표’ 발간",
@@ -3020,6 +3240,12 @@
       "published": "2026-12-14T08:51:54+09:00"
     },
     {
+      "title": "[2027 경제전망 포럼] AI 주도주 바뀌고 부동산 양극화…새해 돈의 흐름은",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBaU2UxcE9NTERSNlJuX2t6R1p1Y3NJQ3NhTWhTZTZTNkM0b3A5bUNRbm5NQi1IeVI1Mk1kVWdmLUVrTHAxTkl2UUZtTmdXU2M?oc=5",
+      "source": "딜사이트",
+      "published": "2026-12-14T08:51:54+09:00"
+    },
+    {
       "title": "현대건설, 잠실 장미아파트 재건축 수주전 본격화",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Ucm9MM19Dd0VWNW40WHJPTHJXVVRNbWUzQzNINXJ1QTJoMzVSZ1NWX2lvaVk1WFYwNHNGZjY5Zk9VNlp2czRJZDhvZmdEenlyVFYzZWV0U3dfZ29wMm44WW9KVmc?oc=5",
       "source": "서울경제TV",
@@ -3077,6 +3303,12 @@
       "summary": "서울 아파트 매매시장에서 6억~9억 원대 아파트의 강세가 두드러지는 반면 20억 원 이상 고가 아파트는 약세를 보이는 등 가격대별 양극화가 뚜렷해지고 있다.직방이"
     },
     {
+      "title": "[김병호 칼럼] 불법 부동산 투기 철퇴하겠다는 대통령 의지",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8wUE1iNjNHOXh1RnpObExseWNFLWl4M2ZsYmt6N3dIblBpVlpzTkJkellpSmh1NmloeklKUU1pY3pGcUdYSlV2b1VhWHdjZzhRNjU2dWxKUHdpTFpzNzlLd2Z3blBtX1QxLUQ5RE9HNA?oc=5",
+      "source": "데일리e뉴스",
+      "published": "2026-12-14T07:53:00+09:00"
+    },
+    {
       "title": "노원구, 도시계획국을 '선임국'으로…재건축·S-DBC 중심 조직개편",
       "link": "https://www.asiae.co.kr/article/2026121407433710850",
       "source": "아시아경제",
@@ -3093,6 +3325,12 @@
     {
       "title": "데이터로 본 2026년 중·소형 상업용 부동산과 2027년 투자 전략 - SPI",
       "link": "https://seoulpi.io/cityfolio/article/00628044849170632704",
+      "source": "SPI - 상업용 부동산 콘텐츠 & 데이터 애널리틱스",
+      "published": "2026-12-14T07:30:03+09:00"
+    },
+    {
+      "title": "양극화 심화 속의 2027년 중·소형 부동산 투자 전략 - SPI",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BVjFmR0w1TzhpZEdqX25Td015Q2tyaFNyc3dCRmVfZHF2b1RZQTNzRTgxdlNNZkhBbkdldHJJWWt3RVBjU2FfUnBnTU13TXc0R2V4amVLajFBNXRiOGZvMGxwSVhxNlZR?oc=5",
       "source": "SPI - 상업용 부동산 콘텐츠 & 데이터 애널리틱스",
       "published": "2026-12-14T07:30:03+09:00"
     },
@@ -3706,7 +3944,8 @@
       "title": "부동산 경기 침체 속 대구 공인중개사 응시·합격자 감소",
       "link": "https://www.kbmaeil.com/article/20261213500424",
       "source": "경북매일",
-      "published": "2026-12-13T16:43:00+09:00"
+      "published": "2026-12-13T16:43:00+09:00",
+      "summary": "부동산 거래시장 침체가 이어지는 가운데 대구지역 공인중개사 자격시험 응시자와 합격자가 모두 큰 폭으로 감소했다. 대구시에 따르면 지난 10월 31일 실시된 제37회 공인중개사 자격시험의 대구지역 응시자는 1032명으로 지난해보다 250명 줄었다. 합격자 역시 지난해보다"
     },
     {
       "title": "\"강남 이어 마용성까지 꺾였다\"…전문가 \"서울 집값 하락 초입\"",
