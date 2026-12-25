@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "generated_at": "2026-12-26T04:41:41.003408+09:00",
+  "generated_at": "2026-12-26T06:33:36.503099+09:00",
   "topic": {
     "id": "stock",
     "label": "주식",
@@ -37,7 +37,7 @@
       "source": "연합뉴스",
       "published": "2026-12-25T05:19:45+09:00",
       "latest": "2026-12-26T01:35:00+09:00",
-      "mention_count": 8,
+      "mention_count": 9,
       "sources": [
         "연합뉴스",
         "KBS 뉴스",
@@ -45,6 +45,7 @@
         "SBS 뉴스",
         "제민일보",
         "Investing.com 한국어",
+        "한국일보",
         "천지일보",
         "위키트리"
       ],
@@ -56,18 +57,35 @@
       "source": "경북매일",
       "published": "2026-12-25T06:17:00+09:00",
       "latest": "2026-12-25T22:36:00+09:00",
-      "mention_count": 8,
+      "mention_count": 9,
       "sources": [
         "경북매일",
         "YTN",
         "한국경제",
         "Chosunbiz",
         "오피니언뉴스",
+        "연합뉴스TV",
         "연합뉴스 한민족센터",
         "산경투데이",
         "프라임경제"
       ],
       "summary": "미국 뉴욕증시가 미·중 무역휴전 연장에 따른 투자심리 개선과 기술주 저가 매수세에 힘입어 3대 주요 지수 모두 상승 마감했다. 연말 ‘산타랠리’에 대한 기대감도 높아졌다. 24일(현지시간) 뉴욕증권거래소에서 다우존스30 산업평균지수는 전 거래일보다 432.69포인트(0"
+    },
+    {
+      "title": "최고 5,500 예상했지만…'올해 코스피 전망치' 성적표는 \"낙제점\"",
+      "link": "https://www.yna.co.kr/view/AKR20261224134200008",
+      "source": "연합뉴스",
+      "published": "2026-12-25T07:00:03+09:00",
+      "latest": "2026-12-25T15:43:17+09:00",
+      "mention_count": 5,
+      "sources": [
+        "연합뉴스",
+        "글로벌경제신문",
+        "SBS 뉴스",
+        "전남일보|진일보",
+        "세계일보"
+      ],
+      "summary": "국내 주요 증권사들이 2027년이 다가오면서 내년 코스피 범위를 4,300∼9,000을 전망했다. 증권사별로 ..."
     },
     {
       "title": "'상장 계급장' 리창호 北정찰정보총국장 며칠만 '중장'으로 보도",
@@ -96,22 +114,8 @@
         "톱스타뉴스",
         "전남일보|진일보",
         "아이뉴스24"
-      ]
-    },
-    {
-      "title": "내년 美증시 전망 엇갈려…AI 투자·금리 향방이 변수",
-      "link": "https://www.sentv.co.kr/article/view/sentv202612250003",
-      "source": "서울경제TV",
-      "published": "2026-12-25T08:13:00+09:00",
-      "latest": "2026-12-25T11:58:47+09:00",
-      "mention_count": 4,
-      "sources": [
-        "서울경제TV",
-        "SBS Biz",
-        "M이코노미뉴스",
-        "산경투데이"
       ],
-      "summary": "미국과 이란의 전쟁, 인플레이션 재점화, 인공지능(AI) 투자 거품 논란 등으로 올해 금융시장 변동성이 확대된 가운데 월가 전문가들의 내년 미국 증시"
+      "summary": "미국과 이란 전쟁, 인플레이션 재점화, 인공지능(AI) 투자 거품 논란 등으로 올해 금융시장이 극심한 변동..."
     }
   ],
   "sections": [
@@ -119,19 +123,19 @@
       "name": "시황",
       "articles": [
         {
-          "title": "최고 5,500 예상했지만…'올해 코스피 전망치' 성적표는 \"낙제점\"",
-          "link": "https://www.yna.co.kr/view/AKR20261224134200008",
-          "source": "연합뉴스",
-          "published": "2026-12-25T07:00:03+09:00",
-          "latest": "2026-12-25T10:50:00+09:00",
+          "title": "내년 美증시 전망 엇갈려…AI 투자·금리 향방이 변수",
+          "link": "https://www.sentv.co.kr/article/view/sentv202612250003",
+          "source": "서울경제TV",
+          "published": "2026-12-25T08:13:00+09:00",
+          "latest": "2026-12-25T11:58:47+09:00",
           "mention_count": 4,
           "sources": [
-            "연합뉴스",
-            "글로벌경제신문",
-            "SBS 뉴스",
-            "전남일보|진일보"
+            "서울경제TV",
+            "SBS Biz",
+            "M이코노미뉴스",
+            "산경투데이"
           ],
-          "summary": "국내 주요 증권사들이 2027년이 다가오면서 내년 코스피 범위를 4,300∼9,000을 전망했다. 증권사별로 ..."
+          "summary": "미국과 이란의 전쟁, 인플레이션 재점화, 인공지능(AI) 투자 거품 논란 등으로 올해 금융시장 변동성이 확대된 가운데 월가 전문가들의 내년 미국 증시"
         },
         {
           "title": "반년 만에 42% 폭락한 코스피…증권가 “내년 최대 9000 간다”",
@@ -206,7 +210,8 @@
           "sources": [
             "KBS 뉴스",
             "이코노미스트"
-          ]
+          ],
+          "summary": "지난해 말 국내 주요 증권사 11곳이 내놓은 올해 코스피 예상 상단이 새해 들어 두 달도 안 돼 모두 뚫린 ..."
         },
         {
           "title": "“코스피 1만 간다던 월가의 변심”…외국계 증권사 내년 전망 보니",
@@ -219,6 +224,54 @@
             "매일경제 마켓",
             "매일경제"
           ]
+        },
+        {
+          "title": "[주간증시전망] 올해 증시 마지막 3일⋯배당락·FOMC 긴축 우려",
+          "link": "https://www.etoday.co.kr/news/view/2665252",
+          "source": "이투데이",
+          "published": "2026-12-26T06:00:00+09:00",
+          "latest": "2026-12-26T06:00:00+09:00",
+          "mention_count": 1,
+          "sources": [
+            "이투데이"
+          ],
+          "summary": "▲(AI 기반 편집 이미지)이번 주 코스피는 미국의 대중 반도체 수출규제 강화 우려에도 기관의 대규모 매수에 힘입어 5200선을 회복했다. 다음 주에는"
+        },
+        {
+          "title": "내년 증시 판 바뀐다…코스닥 승강제 도입·사이드카 전면 손질",
+          "link": "https://m.joseilbo.com/news/view.htm?newsid=582616",
+          "source": "조세일보",
+          "published": "2026-12-26T06:00:00+09:00",
+          "latest": "2026-12-26T06:00:00+09:00",
+          "mention_count": 1,
+          "sources": [
+            "조세일보"
+          ],
+          "summary": "��&hellip;����=���մ��� ����.���ΰ� ������ �������� ���� �ں������� ü�� ������ �ӵ��� ����.26�� �������ھ��迡 ������ ������� �ڽ��ڽ��� �°��� ���԰� �������� �…"
+        },
+        {
+          "title": "[이번주 증시는?] 5300선 문턱서 뒷걸음…산타랠리 실종된 답답한 증시",
+          "link": "https://www.fnnews.com/news/202612251502439136",
+          "source": "파이낸셜뉴스",
+          "published": "2026-12-26T06:00:00+09:00",
+          "latest": "2026-12-26T06:00:00+09:00",
+          "mention_count": 1,
+          "sources": [
+            "파이낸셜뉴스"
+          ],
+          "summary": "크리스마스를 앞둔 국내 증시에서 산타 역할을 한 것은 기관 투자자였다. 기관의 대규모 매수세에 힘입어 코스피가 한때 5300선을 넘보기도 했지만 외국인의 매도 공세가 이어지면서 상승폭은 제한됐다."
+        },
+        {
+          "title": "[경제뭔데]산타는 코스닥 시장에 선물을 두고 갔을까요",
+          "link": "https://www.khan.co.kr/article/202612260600061",
+          "source": "경향신문",
+          "published": "2026-12-26T06:00:00+09:00",
+          "latest": "2026-12-26T06:00:00+09:00",
+          "mention_count": 1,
+          "sources": [
+            "경향신문"
+          ],
+          "summary": "경향신문 경제부 기자들이 쓰는 코너입니다. 국내 증시에서는 그동안 코스피보다 코스닥에서 산타의 온기가 더 따뜻한 경향을 보였는데요. 올해 코스닥의 지독한 성장통을 돌아보며 산타 랠리 가능성을 짚어보겠습니다."
         },
         {
           "title": "삼성·SK하이닉스, 코스피 예상 순이익 72% 차지…2027년 반도체 3465조 원·PC값 15.7% 상승",
@@ -255,54 +308,6 @@
             "뉴시스"
           ],
           "summary": "인공지능(AI) 거품 논란과 주식시장의 고평가 우려가 이어지는 가운데 세계적인 투자자 워런 버핏이 과거 금융위기 당시 보여준 투자 전략이 재조명됐다.23일(현지 시간) 미국 투자 전문매체 모틀리풀은 내년 주식시장이 폭락할 경우 투자자들이 참고할 만한 버핏의 투자 원칙을…"
-        },
-        {
-          "title": "[2026 증시결산·2027 전망] 9,000에서 5,000대로 추락한 코스피, 2027년 어디로 갈까?",
-          "link": "https://www.gangneungnews.kr/news/articleView.html?idxno=71391",
-          "source": "강릉뉴스",
-          "published": "2026-12-26T01:56:52+09:00",
-          "latest": "2026-12-26T01:56:52+09:00",
-          "mention_count": 1,
-          "sources": [
-            "강릉뉴스"
-          ],
-          "summary": "2026년 대한민국 증시는 환희와 공포가 교차한 역사적인 한 해를 보내고 있다. 인공지능(AI)과 반도체 산업의 폭발적인 성장 기대에 힘입어 사상 처음으로 9,0"
-        },
-        {
-          "title": "연말연시 뉴욕 증시에 산타가 올까요...뉴욕증권거래소 르포",
-          "link": "https://www.ytn.co.kr/_cs/_ln_0104_202612260134493134_005.html",
-          "source": "YTN",
-          "published": "2026-12-26T01:34:00+09:00",
-          "latest": "2026-12-26T01:34:00+09:00",
-          "mention_count": 1,
-          "sources": [
-            "YTN"
-          ],
-          "summary": "뉴욕 증시에선 산타클로스가 온 것처럼 연말연시에 펼쳐지는 상승장인 '산타 랠리'가 지난해와 달리 올해는 찾아올지 관심이 쏠리고 있습니다. 이런 분위기 속에 신규 상장이나 전략적 파트너십을 알리는 무대인 뉴욕증권거래소 타종 행사의 열기는 뜨거웠습니다. 현장에 이승윤 뉴욕…"
-        },
-        {
-          "title": "코스피 내년 전망은? 국내 증권사 '최고 9000' vs 월가 '7000선'",
-          "link": "https://theguru.co.kr/news/article.html?no=111455",
-          "source": "더구루",
-          "published": "2026-12-26T00:00:44+09:00",
-          "latest": "2026-12-26T00:00:44+09:00",
-          "mention_count": 1,
-          "sources": [
-            "더구루"
-          ],
-          "summary": "국내 증권사들이 내년 코스피의 8000선 회복 가능성을 열어뒀다. 반면 글로벌 투자은행(IB)들은 증시 변동성 확대와 투자심리 위축을 이유로 목표치를 잇달아 낮췄다. 26일 금융권에 따르면 국내 주요 증권사 8곳이 제시한 내년 코스피 예상 등락 범위는 지난 23일 기준…"
-        },
-        {
-          "title": "\"단일 종목 레버리지ETF, 코스피 하락 속도 키웠다\"…이광수의 비판",
-          "link": "https://www.newsis.com/view/NISX20261222_0003919401",
-          "source": "뉴시스",
-          "published": "2026-12-26T00:00:00+09:00",
-          "latest": "2026-12-26T00:00:00+09:00",
-          "mention_count": 1,
-          "sources": [
-            "뉴시스"
-          ],
-          "summary": "기업 실적이 크게 꺾이지 않았는데도 코스피가 단기간 급락한 배경에는 수급 구조의 변화가 있었다는 분석이 나왔다.개인투자자 중심으로 형성된 매수 기반에 단일 종목 레버리지 상장지수펀드(ETF)와 반대매매가 겹치면서 시장 변동성과 하락 속도를 키웠다는 진단이다.최근 유튜브…"
         }
       ]
     },
@@ -349,6 +354,19 @@
           "summary": "강주연 인턴 기자 = 기업이 현금배당을 늘리는 것보다 자사주를 매입해 소각하는 것이 주가 상승과 주주가치 제고에 더 유리하다는 전문가의 분석이 나왔다.지난 24일 유튜브 채널 '절세미녀 김희연 회계사'에 출연한 강관우 더프레미어 대표는 \"배당보다 자사주 소각이 100번…"
         },
         {
+          "title": "케이뱅크가 가른 증권사 IPO 성적표…내년 대어 출격에 판도 바뀔까",
+          "link": "https://www.hankooki.com/news/articleView.html?idxno=351577",
+          "source": "한국아이닷컴",
+          "published": "2026-12-25T14:00:00+09:00",
+          "latest": "2026-12-25T14:00:00+09:00",
+          "mention_count": 2,
+          "sources": [
+            "한국아이닷컴",
+            "데일리한국"
+          ],
+          "summary": "올해 기업공개(IPO) 시장이 급격히 위축되면서 증권사들의 주관 실적 순위에도 지각변동이 일어났다. 코스피 상장이 단 한 건에 그친 가운데 해당 IPO를 주관한 삼성증권과 NH투자증권이 나란히 1·2위를 차지했다. 반면 지난 2년간 주관 실적 선두를 지켜온 KB증권은…"
+        },
+        {
           "title": "로봇산업 기대감에…현대차 주가 20% ‘껑충’ [이주의 Bull기둥]",
           "link": "https://stock.mk.co.kr/news/view/1223672",
           "source": "매일경제 마켓",
@@ -372,6 +390,30 @@
             "오피니언뉴스"
           ],
           "summary": "인공지능(AI) 데이터센터용 전력 수요가 급증하는 가운데 24일(현지시간) 미국 재생에너지 업체 XPLR 인프..."
+        },
+        {
+          "title": "관세전쟁 멈췄지만 반도체 전쟁 계속…'삼전닉스' 주가 불확실성 여전",
+          "link": "https://www.news1.kr/finance/general-stock/6398821",
+          "source": "뉴스1",
+          "published": "2026-12-26T06:00:00+09:00",
+          "latest": "2026-12-26T06:00:00+09:00",
+          "mention_count": 1,
+          "sources": [
+            "뉴스1"
+          ],
+          "summary": "美中 무역휴전 연장…글로벌 반도체 투자심리 긍정적<br />美 수출통제·中 희토류 보복 여전…\"中 대응 방향 중요\" 미국과 중국의 무역 휴전 연장 소식에 연말 증시도 견조한 흐름을 보이면서 그동안 외국인 수급과 글로벌 반도체 업황에 민감하게 반응한 국내 증시에 반등 모…"
+        },
+        {
+          "title": "한 달만에 달라진 새내기株… 12월 상장 6곳 모두 공모가 ‘상회’",
+          "link": "https://biz.chosun.com/stock/stock_general/2026/12/26/ZZLUONJD7REJ5JC7WG7JRDY3LY/",
+          "source": "Chosunbiz",
+          "published": "2026-12-26T06:00:00+09:00",
+          "latest": "2026-12-26T06:00:00+09:00",
+          "mention_count": 1,
+          "sources": [
+            "Chosunbiz"
+          ],
+          "summary": "한 달만에 달라진 새내기株 12월 상장 6곳 모두 공모가 상회 코스닥 거래대금 반등하자 공모주 온기 옥석 가리기 장세 이어질 것 내년 대형 IPO 재개에 투심 회복될까"
         },
         {
           "title": "보안 비용이 반영된 후 AT&T(T) 주가는 적정 수준으로 보인다",
@@ -455,42 +497,6 @@
           "sources": [
             "Weverse"
           ]
-        },
-        {
-          "title": "[12월 4주 화장품 주가] 2027년 화장품 주가, 해외 매출·수익성이 주가 평가 기준",
-          "link": "https://www.cosinkorea.com/news/article.html?no=59002",
-          "source": "코스인코리아닷컴",
-          "published": "2026-12-25T20:35:36+09:00",
-          "latest": "2026-12-25T20:35:36+09:00",
-          "mention_count": 1,
-          "sources": [
-            "코스인코리아닷컴"
-          ],
-          "summary": "12월 24일 코스피는 미·중 무역휴전 6개월 연장 소식에 전 거래일보다 0.44 상승한 5,246.43으로 마감했다. 코스닥은 0.45 하락한 737.23으로 거래를 마쳤다. 화장품기업은 글로벌 수출 확대 기대에도 불구하고 주요 브랜드사와 제조사, 유통사의 주가가 동…"
-        },
-        {
-          "title": "인튜이티브서지컬, 연말 주가 회복세…수술로봇 시장 확대 주목",
-          "link": "https://www.jemin.com/news/articleView.html?idxno=855185",
-          "source": "제민일보",
-          "published": "2026-12-25T20:16:18+09:00",
-          "latest": "2026-12-25T20:16:18+09:00",
-          "mention_count": 1,
-          "sources": [
-            "제민일보"
-          ],
-          "summary": "미국 의료용 로봇 전문기업 인튜이티브서지컬이 연말 증시에서 상승 흐름을 이어가고 있다. 차세대 수술로봇의 보급 확대와 의료기관의 로봇수술 도입 증가가 중장기 사업 성장의 주요 변수로 부각되고 있다.24일 미국 나스닥시장에서 인튜이티브서지컬은 직전 거래일보다 2.28달러…"
-        },
-        {
-          "title": "[서학개미 레이더] 브로드컴 주가, 버리가 담았지만 EPS 40달러 ‘벽’",
-          "link": "https://www.coinreaders.com/281204",
-          "source": "코인리더스",
-          "published": "2026-12-25T17:02:47+09:00",
-          "latest": "2026-12-25T17:02:47+09:00",
-          "mention_count": 1,
-          "sources": [
-            "코인리더스"
-          ],
-          "summary": "브로드컴 주가가 400달러 안팎에 이른 가운데, 2008년 금융위기 직전 미국 주택시장에 베팅해 유명해진 투자자 마이클 버리가 반도체 기업 브로드컴(AVGO)"
         }
       ]
     },
@@ -509,6 +515,30 @@
             "경북매일"
           ],
           "summary": "미국 주식에 투자해 20%의 수익률을 올렸다. 올해 원·달러 환율이 1500원대 중반까지 치솟았을 때 미국 주식을 사들인 서학개미들이 내년에 마주할 수 있는 현실이다."
+        },
+        {
+          "title": "[밤사이 외신] 비트코인 성탄 반등에도…외신은 ‘얇은 장’을 봤다",
+          "link": "https://www.coinreaders.com/281256",
+          "source": "코인리더스",
+          "published": "2026-12-26T06:04:34+09:00",
+          "latest": "2026-12-26T06:04:34+09:00",
+          "mention_count": 1,
+          "sources": [
+            "코인리더스"
+          ],
+          "summary": "비트코인(BTC)이 26일 오전 6시 업비트에서 6,670만 원대에 거래되며 크리스마스 반등 흐름을 이어갔다. 밤사이 해외 매체의 시선은 가격 자체보다 그 가격"
+        },
+        {
+          "title": "[뉴시스 선정 국내 10대 뉴스]꿈의 '9천피' 잠시 맛봤지만…레버리지ETF에 무너졌다",
+          "link": "https://www.newsis.com/view/NISX20261224_0003922336",
+          "source": "뉴시스",
+          "published": "2026-12-26T06:00:00+09:00",
+          "latest": "2026-12-26T06:00:00+09:00",
+          "mention_count": 1,
+          "sources": [
+            "뉴시스"
+          ],
+          "summary": "코스피가 올해 사상 처음으로 9000선을 돌파하며 국내 증시의 새 역사를 썼다. 지난해 말 4200선에 머물던 코스피는 지난 6월19일 장중 9385.59까지 치솟으며 '1만피' 시대에 대한 기대감을 키웠다.기록적인 상승의 이면에는 극심한 변동성이 존재했다. 올해 코스…"
         },
         {
           "title": "삼성전자·SK하이닉스 주주들 긴장…美 산타랠리에도 반도체주 하락, 월요일은",
@@ -557,6 +587,18 @@
             "네이버 프리미엄콘텐츠"
           ],
           "summary": "“기업의 진짜 가치는 세상이 그 기업 없이 얼마나 오래 버틸 수 있는지를 보면 알 수 있다.” — 데이사퍼 투자 노트 2026년 12월 25일 기준 | DataSopher 기업 심층 리서치 미국 증시는 크리스마스를 앞둔 12월 24일 조기 거래에서 S&P500이 0.7"
+        },
+        {
+          "title": "앤트로픽, 월가 호평에 시총 2조달러 재돌파…30% 이상 더 상승 낙관",
+          "link": "https://www.mt.co.kr/world/2026/12/24/2026122412545573389",
+          "source": "머니투데이",
+          "published": "2026-12-25T21:37:26+09:00",
+          "latest": "2026-12-25T21:37:26+09:00",
+          "mention_count": 1,
+          "sources": [
+            "머니투데이"
+          ],
+          "summary": "그는 특히 앤트로픽이 이번주 최신 클로드 모델인 오퍼스 5.6과 소네트 5.6을 공개한데 대해 기업 고객들이 내년 1분기부터 새롭고 더 강력한 모델을 활용할 수 있게 됐다고 평가했다."
         },
         {
           "title": "＂3일 뒤면 늦는다＂…서학개미, 미국 주식 세금 110만원 아끼려면",
@@ -621,9 +663,65 @@
       ]
     }
   ],
-  "total_articles": 154,
-  "total_issues": 109,
+  "total_articles": 168,
+  "total_issues": 119,
   "raw": [
+    {
+      "title": "[밤사이 외신] 비트코인 성탄 반등에도…외신은 ‘얇은 장’을 봤다",
+      "link": "https://www.coinreaders.com/281256",
+      "source": "코인리더스",
+      "published": "2026-12-26T06:04:34+09:00",
+      "summary": "비트코인(BTC)이 26일 오전 6시 업비트에서 6,670만 원대에 거래되며 크리스마스 반등 흐름을 이어갔다. 밤사이 해외 매체의 시선은 가격 자체보다 그 가격"
+    },
+    {
+      "title": "[주간증시전망] 올해 증시 마지막 3일⋯배당락·FOMC 긴축 우려",
+      "link": "https://www.etoday.co.kr/news/view/2665252",
+      "source": "이투데이",
+      "published": "2026-12-26T06:00:00+09:00",
+      "summary": "▲(AI 기반 편집 이미지)이번 주 코스피는 미국의 대중 반도체 수출규제 강화 우려에도 기관의 대규모 매수에 힘입어 5200선을 회복했다. 다음 주에는"
+    },
+    {
+      "title": "내년 증시 판 바뀐다…코스닥 승강제 도입·사이드카 전면 손질",
+      "link": "https://m.joseilbo.com/news/view.htm?newsid=582616",
+      "source": "조세일보",
+      "published": "2026-12-26T06:00:00+09:00",
+      "summary": "��&hellip;����=���մ��� ����.���ΰ� ������ �������� ���� �ں������� ü�� ������ �ӵ��� ����.26�� �������ھ��迡 ������ ������� �ڽ��ڽ��� �°��� ���԰� �������� �…"
+    },
+    {
+      "title": "[이번주 증시는?] 5300선 문턱서 뒷걸음…산타랠리 실종된 답답한 증시",
+      "link": "https://www.fnnews.com/news/202612251502439136",
+      "source": "파이낸셜뉴스",
+      "published": "2026-12-26T06:00:00+09:00",
+      "summary": "크리스마스를 앞둔 국내 증시에서 산타 역할을 한 것은 기관 투자자였다. 기관의 대규모 매수세에 힘입어 코스피가 한때 5300선을 넘보기도 했지만 외국인의 매도 공세가 이어지면서 상승폭은 제한됐다."
+    },
+    {
+      "title": "[뉴시스 선정 국내 10대 뉴스]꿈의 '9천피' 잠시 맛봤지만…레버리지ETF에 무너졌다",
+      "link": "https://www.newsis.com/view/NISX20261224_0003922336",
+      "source": "뉴시스",
+      "published": "2026-12-26T06:00:00+09:00",
+      "summary": "코스피가 올해 사상 처음으로 9000선을 돌파하며 국내 증시의 새 역사를 썼다. 지난해 말 4200선에 머물던 코스피는 지난 6월19일 장중 9385.59까지 치솟으며 '1만피' 시대에 대한 기대감을 키웠다.기록적인 상승의 이면에는 극심한 변동성이 존재했다. 올해 코스…"
+    },
+    {
+      "title": "[경제뭔데]산타는 코스닥 시장에 선물을 두고 갔을까요",
+      "link": "https://www.khan.co.kr/article/202612260600061",
+      "source": "경향신문",
+      "published": "2026-12-26T06:00:00+09:00",
+      "summary": "경향신문 경제부 기자들이 쓰는 코너입니다. 국내 증시에서는 그동안 코스피보다 코스닥에서 산타의 온기가 더 따뜻한 경향을 보였는데요. 올해 코스닥의 지독한 성장통을 돌아보며 산타 랠리 가능성을 짚어보겠습니다."
+    },
+    {
+      "title": "관세전쟁 멈췄지만 반도체 전쟁 계속…'삼전닉스' 주가 불확실성 여전",
+      "link": "https://www.news1.kr/finance/general-stock/6398821",
+      "source": "뉴스1",
+      "published": "2026-12-26T06:00:00+09:00",
+      "summary": "美中 무역휴전 연장…글로벌 반도체 투자심리 긍정적<br />美 수출통제·中 희토류 보복 여전…\"中 대응 방향 중요\" 미국과 중국의 무역 휴전 연장 소식에 연말 증시도 견조한 흐름을 보이면서 그동안 외국인 수급과 글로벌 반도체 업황에 민감하게 반응한 국내 증시에 반등 모…"
+    },
+    {
+      "title": "한 달만에 달라진 새내기株… 12월 상장 6곳 모두 공모가 ‘상회’",
+      "link": "https://biz.chosun.com/stock/stock_general/2026/12/26/ZZLUONJD7REJ5JC7WG7JRDY3LY/",
+      "source": "Chosunbiz",
+      "published": "2026-12-26T06:00:00+09:00",
+      "summary": "한 달만에 달라진 새내기株 12월 상장 6곳 모두 공모가 상회 코스닥 거래대금 반등하자 공모주 온기 옥석 가리기 장세 이어질 것 내년 대형 IPO 재개에 투심 회복될까"
+    },
     {
       "title": "손정의의 5000억달러 AI 데이터센터, 자금 조달 난관…자회사 상장 보류",
       "link": "https://www.ddaily.co.kr/page/view/2026122604352397078",
@@ -798,6 +896,13 @@
       "published": "2026-12-25T22:00:05+09:00"
     },
     {
+      "title": "앤트로픽, 월가 호평에 시총 2조달러 재돌파…30% 이상 더 상승 낙관",
+      "link": "https://www.mt.co.kr/world/2026/12/24/2026122412545573389",
+      "source": "머니투데이",
+      "published": "2026-12-25T21:37:26+09:00",
+      "summary": "그는 특히 앤트로픽이 이번주 최신 클로드 모델인 오퍼스 5.6과 소네트 5.6을 공개한데 대해 기업 고객들이 내년 1분기부터 새롭고 더 강력한 모델을 활용할 수 있게 됐다고 평가했다."
+    },
+    {
       "title": "5000 주저앉은 코스피 어쩌나…108조 날린 '큰손' 국민연금 '한도축소' 결단 내렸다",
       "link": "https://www.etnews.com/20261225000155",
       "source": "전자신문",
@@ -940,6 +1045,12 @@
       "published": "2026-12-25T17:04:00+09:00"
     },
     {
+      "title": "앤트로픽 주가 상장 후 최고… 공모가보다 89% 올라",
+      "link": "https://www.hankookilbo.com/news/article/A2026122516440001568",
+      "source": "한국일보",
+      "published": "2026-12-25T17:04:00+09:00"
+    },
+    {
       "title": "[서학개미 레이더] 브로드컴 주가, 버리가 담았지만 EPS 40달러 ‘벽’",
       "link": "https://www.coinreaders.com/281204",
       "source": "코인리더스",
@@ -1007,6 +1118,12 @@
       "link": "https://www.newscenterkorea.com/news/articleView.html?idxno=3589",
       "source": "https://www.newscenterkorea.com/",
       "published": "2026-12-25T15:48:24+09:00"
+    },
+    {
+      "title": "“최고 5500” 봤는데 9300 돌파…증권가 올해 코스피 전망 ‘낙제점’",
+      "link": "https://www.segye.com/newsView/20261225504475",
+      "source": "세계일보",
+      "published": "2026-12-25T15:43:17+09:00"
     },
     {
       "title": "손정의 700조 AI 승부수 제동…美 AI 데이터센터 자회사 상장 보류",
@@ -1086,6 +1203,13 @@
       "title": "케이뱅크가 가른 증권사 IPO 성적표…내년 대어 출격에 판도 바뀔까",
       "link": "https://www.hankooki.com/news/articleView.html?idxno=351577",
       "source": "한국아이닷컴",
+      "published": "2026-12-25T14:00:00+09:00",
+      "summary": "올해 기업공개(IPO) 시장이 급격히 위축되면서 증권사들의 주관 실적 순위에도 지각변동이 일어났다. 코스피 상장이 단 한 건에 그친 가운데 해당 IPO를 주관한 삼성증권과 NH투자증권이 나란히 1·2위를 차지했다. 반면 지난 2년간 주관 실적 선두를 지켜온 KB증권은…"
+    },
+    {
+      "title": "케이뱅크가 가른 증권사 IPO 성적표…내년 대어 출격에 판도 바뀔까",
+      "link": "https://daily.hankooki.com/news/articleView.html?idxno=1438885",
+      "source": "데일리한국",
       "published": "2026-12-25T14:00:00+09:00"
     },
     {
@@ -1301,7 +1425,8 @@
       "title": "증권사 올해 코스피 전망, 두 달도 안 돼 상단 뚫려…내년은 최고 9천",
       "link": "https://news.kbs.co.kr/news/view.do?ncd=8748366",
       "source": "KBS 뉴스",
-      "published": "2026-12-25T10:26:00+09:00"
+      "published": "2026-12-25T10:26:00+09:00",
+      "summary": "지난해 말 국내 주요 증권사 11곳이 내놓은 올해 코스피 예상 상단이 새해 들어 두 달도 안 돼 모두 뚫린 ..."
     },
     {
       "title": "주가 하락해도 이전 혜택···증권가 고객자산 유치 경쟁",
@@ -1372,6 +1497,12 @@
       "published": "2026-12-25T09:21:54+09:00"
     },
     {
+      "title": "뉴욕증시 3대 지수 상승 마감…’산타랠리’ 기대감",
+      "link": "https://www.yonhapnewstv.co.kr/news/MYH20261225092146vqf",
+      "source": "연합뉴스TV",
+      "published": "2026-12-25T09:21:00+09:00"
+    },
+    {
       "title": "[금융핫이슈] 내년 ‘만스피’ 가능할까…코스피와 삼전닉스 주가를 가를 3대 변수",
       "link": "https://www.pennmike.com/news/articleView.html?idxno=135261",
       "source": "펜앤마이크",
@@ -1417,7 +1548,8 @@
       "title": "내년 미국 증시 전망 ‘극과 극’…격차 금융위기 이후 두번째",
       "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748238",
       "source": "KBS 뉴스",
-      "published": "2026-12-25T08:31:00+09:00"
+      "published": "2026-12-25T08:31:00+09:00",
+      "summary": "미국과 이란 전쟁, 인플레이션 재점화, 인공지능(AI) 투자 거품 논란 등으로 올해 금융시장이 극심한 변동..."
     },
     {
       "title": "성탄절 '디에이치 반포124' 공개한 현대건설, 내년 주가는?",
@@ -1430,6 +1562,12 @@
       "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309081",
       "source": "톱스타뉴스",
       "published": "2026-12-25T08:27:06+09:00"
+    },
+    {
+      "title": "코스닥 커버드콜 ETF 3600억 넘어…3사 경쟁 본격화",
+      "link": "https://www.etoday.co.kr/news/view/2665261",
+      "source": "이투데이",
+      "published": "2026-12-25T08:27:00+09:00"
     },
     {
       "title": "스페이스X 주가 155.15달러 마감…스타십 성과·AI 성장 기대에 이틀째 상승",
@@ -1604,12 +1742,12 @@
           "Yahoo Finance",
           "CNBC",
           "Invezz",
-          "Business Insider",
           "The Providence Journal",
           "Cincinnati Enquirer",
           "Forbes",
           "FinanceFeeds",
-          "Investor's Business Daily"
+          "Investor's Business Daily",
+          "TipRanks"
         ],
         "title_en": "The Stock Market's 3 Biggest Risks Heading Into 2027 -- and How Investors Can Prepare"
       },
@@ -1618,14 +1756,15 @@
         "link": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
         "source": "MarketWatch",
         "published": "2026-12-25T06:03:00+09:00",
-        "latest": "2026-12-26T04:00:52+09:00",
-        "mention_count": 10,
+        "latest": "2026-12-26T05:30:00+09:00",
+        "mention_count": 11,
         "sources": [
           "MarketWatch",
           "WSJ",
           "Nasdaq",
           "BigGo Finance",
           "富途牛牛",
+          "The Globe and Mail",
           "CNBC",
           "CoinDesk",
           "Yahoo Finance",
@@ -1655,39 +1794,39 @@
         "title_en": "Fed gets another warning as inflation reaches a 3-year high"
       },
       {
+        "title": "SEC의 규정 611 폐지는 월스트리트와 블록체인 시장을 연결하는 데 도움이 될 수 있습니다",
+        "link": "https://primexbt.com/news/secs-rule-611-repeal-could-help-link-wall-street-and-blockchain-markets/",
+        "source": "PrimeXBT",
+        "published": "2026-12-25T22:02:18+09:00",
+        "latest": "2026-12-26T05:08:46+09:00",
+        "mention_count": 7,
+        "sources": [
+          "PrimeXBT",
+          "Yahoo Finance",
+          "Nasdaq",
+          "Financial Times",
+          "Decrypt",
+          "Brownstone Research",
+          "Zacks Investment Research"
+        ],
+        "title_en": "SEC’s Rule 611 repeal could help link Wall Street and blockchain markets"
+      },
+      {
         "title": "2027년 S&P 500 예측에서 월스트리트가 엇갈린 이유",
         "link": "https://www.tipranks.com/news/why-wall-street-is-divided-on-its-2027-sp-500-forecast",
         "source": "TipRanks",
         "published": "2026-12-25T07:39:00+09:00",
-        "latest": "2026-12-26T00:09:00+09:00",
-        "mention_count": 7,
+        "latest": "2026-12-26T06:16:02+09:00",
+        "mention_count": 6,
         "sources": [
           "TipRanks",
           "The Motley Fool",
           "Yahoo Finance",
           "BeInCrypto",
-          "International Business Times",
           "Nasdaq",
           "24/7 Wall St."
         ],
         "title_en": "Why Wall Street Is Divided on Its 2027 S&P 500 Forecast"
-      },
-      {
-        "title": "계약이 길어지면 Micron 주식을 매수할 수 있나요?",
-        "link": "https://www.nasdaq.com/articles/do-longer-contracts-make-micron-stock-buy",
-        "source": "Nasdaq",
-        "published": "2026-12-25T14:37:00+09:00",
-        "latest": "2026-12-26T03:32:00+09:00",
-        "mention_count": 6,
-        "sources": [
-          "Nasdaq",
-          "Theinvestor",
-          "The Motley Fool",
-          "Yahoo Finance",
-          "Investor's Business Daily",
-          "24/7 Wall St."
-        ],
-        "title_en": "Do Longer Contracts Make Micron Stock a Buy?"
       }
     ],
     "sections": [
@@ -1695,36 +1834,53 @@
         "name": "시황",
         "articles": [
           {
-            "title": "SEC의 규정 611 폐지는 월스트리트와 블록체인 시장을 연결하는 데 도움이 될 수 있습니다",
-            "link": "https://primexbt.com/news/secs-rule-611-repeal-could-help-link-wall-street-and-blockchain-markets/",
-            "source": "PrimeXBT",
-            "published": "2026-12-25T22:02:18+09:00",
-            "latest": "2026-12-25T23:06:57+09:00",
-            "mention_count": 6,
-            "sources": [
-              "PrimeXBT",
-              "Yahoo Finance",
-              "Nasdaq",
-              "Financial Times",
-              "Decrypt",
-              "Brownstone Research"
-            ],
-            "title_en": "SEC’s Rule 611 repeal could help link Wall Street and blockchain markets"
-          },
-          {
             "title": "AppLovin(APP)이 주식 시장 이익을 능가합니다: 알아야 할 사항",
             "link": "https://finance.yahoo.com/markets/stocks/articles/applovin-app-outpaces-stock-market-214504153.html",
             "source": "Yahoo Finance",
             "published": "2026-12-25T06:45:04+09:00",
-            "latest": "2026-12-26T04:02:05+09:00",
-            "mention_count": 4,
+            "latest": "2026-12-26T05:26:40+09:00",
+            "mention_count": 6,
             "sources": [
               "Yahoo Finance",
-              "The Motley Fool",
               "Nasdaq",
-              "CryptoRank"
+              "The Motley Fool",
+              "Yahoo! Finance Canada",
+              "CryptoRank",
+              "International Business Times"
             ],
             "title_en": "AppLovin (APP) Outpaces Stock Market Gains: What You Should Know"
+          },
+          {
+            "title": "짐 크레이머가 경고한 5개 주식은 너무 비싸다",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-jim-cramer-warned-034722439.html",
+            "source": "Yahoo Finance",
+            "published": "2026-12-25T12:47:00+09:00",
+            "latest": "2026-12-26T05:12:00+09:00",
+            "mention_count": 5,
+            "sources": [
+              "Yahoo Finance",
+              "Nasdaq",
+              "TelegraphHerald.com",
+              "WSJ",
+              "MarketWatch"
+            ],
+            "title_en": "5 Stocks Jim Cramer Has Warned Are Too Expensive"
+          },
+          {
+            "title": "인류 랠리는 크리스마스 주간(MU) 나스닥을 1.2% 상승시키는 데 도움이 됩니다.",
+            "link": "https://seekingalpha.com/news/4686690-anthropic-rally-helps-lift-nasdaq-12-during-christmas-week",
+            "source": "Seeking Alpha",
+            "published": "2026-12-25T06:05:38+09:00",
+            "latest": "2026-12-26T05:02:00+09:00",
+            "mention_count": 5,
+            "sources": [
+              "Seeking Alpha",
+              "Reuters",
+              "Yahoo Finance",
+              "Bitcoin Magazine",
+              "WSJ"
+            ],
+            "title_en": "Anthropic rally helps lift Nasdaq 1.2% during Christmas week (MU)"
           },
           {
             "title": "월스트리트 주간 투자자들은 변동성이 큰 미국 주식 연도를 마무리하기 위해 연준 의사록을 주시하고 있습니다.",
@@ -1742,46 +1898,29 @@
             "title_en": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year"
           },
           {
-            "title": "인류 랠리는 크리스마스 주간(MU) 나스닥을 1.2% 상승시키는 데 도움이 됩니다.",
-            "link": "https://seekingalpha.com/news/4686690-anthropic-rally-helps-lift-nasdaq-12-during-christmas-week",
-            "source": "Seeking Alpha",
-            "published": "2026-12-25T06:05:38+09:00",
-            "latest": "2026-12-25T23:00:05+09:00",
-            "mention_count": 4,
-            "sources": [
-              "Seeking Alpha",
-              "Reuters",
-              "Yahoo Finance",
-              "Bitcoin Magazine"
-            ],
-            "title_en": "Anthropic rally helps lift Nasdaq 1.2% during Christmas week (MU)"
-          },
-          {
-            "title": "짐 크레이머가 경고한 5개 주식은 너무 비싸다",
-            "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYklfaERRbkE1RXpQNFJZQUtRczFBTGRsUUx5ZFZmNGFMcjNqRFJodWFYZmlKdXA2YVh1Nk9rc2N6N3Niam9TaFlWanZLeU9CMHZWODd6VloyNlUxcVFMeHVaOGJaZEJxSExmb0p3SWM5MHRMSnk0Y3djYndyWUdSZDhnSEFRNldCNTBxWlZTVWFrU3h0WWc?oc=5",
-            "source": "Yahoo Finance",
-            "published": "2026-12-25T12:47:00+09:00",
-            "latest": "2026-12-26T03:30:00+09:00",
-            "mention_count": 3,
-            "sources": [
-              "Yahoo Finance",
-              "Nasdaq",
-              "TelegraphHerald.com"
-            ],
-            "title_en": "5 Stocks Jim Cramer Has Warned Are Too Expensive"
-          },
-          {
             "title": "엔비디아의 2022년 이후 최악의 분기는 강세장으로 끝날 수 있다",
             "link": "https://247wallst.com/investing/2026/12/25/nvidias-worst-quarter-since-2022-could-end-in-a-bull-market/",
             "source": "24/7 Wall St.",
             "published": "2026-12-25T22:52:00+09:00",
-            "latest": "2026-12-26T00:30:01+09:00",
-            "mention_count": 2,
+            "latest": "2026-12-26T05:11:00+09:00",
+            "mention_count": 3,
             "sources": [
               "24/7 Wall St.",
-              "The Motley Fool"
+              "The Motley Fool",
+              "Nasdaq"
             ],
             "title_en": "Nvidia’s Worst Quarter Since 2022 Could End in a Bull Market"
+          },
+          {
+            "title": "The VIX Just Fell 59% in Five Weeks, the Biggest Five-Week Drop on Weekly Closes Since 1990",
+            "link": "https://247wallst.com/investing/2026/12/25/the-vix-just-fell-59-in-five-weeks-the-biggest-five-week-drop-on-weekly-closes-since-1990/",
+            "source": "24/7 Wall St.",
+            "published": "2026-12-26T05:32:00+09:00",
+            "latest": "2026-12-26T05:32:00+09:00",
+            "mention_count": 1,
+            "sources": [
+              "24/7 Wall St."
+            ]
           },
           {
             "title": "일본 증시는 장 마감에 하락세를 보이고 있습니다. 닛케이 225 0.59% 하락",
@@ -1806,6 +1945,37 @@
               "Nasdaq"
             ],
             "title_en": "Dragonfly Energy Q3: Trucking Up, RV Sales Down"
+          }
+        ]
+      },
+      {
+        "name": "연준·경제",
+        "articles": [
+          {
+            "title": "Federal Reserve raises rates again, with 2 more hikes expected in 2027",
+            "link": "https://abcnews.com/Business/federal-reserve-expected-raise-interest-rates-ratcheting-inflation/story?id=138750377",
+            "source": "ABC News - Breaking News, Latest News and Videos",
+            "published": "2026-12-25T15:37:56+09:00",
+            "latest": "2026-12-26T05:42:45+09:00",
+            "mention_count": 5,
+            "sources": [
+              "ABC News - Breaking News, Latest News and Videos",
+              "International Business Times",
+              "24/7 Wall St.",
+              "Nasdaq",
+              "Crowdfund Insider"
+            ]
+          },
+          {
+            "title": "Trump vs. the Fed: How Much Could America Save on Its $40.8T Debt?",
+            "link": "https://coinpaper.com/41285/trump-vs-the-fed-how-much-could-america-save-on-its-40-8-t-debt",
+            "source": "Coinpaper",
+            "published": "2026-12-26T05:33:42+09:00",
+            "latest": "2026-12-26T05:33:42+09:00",
+            "mention_count": 1,
+            "sources": [
+              "Coinpaper"
+            ]
           }
         ]
       },
@@ -1842,18 +2012,122 @@
         "name": "기타",
         "articles": [
           {
+            "title": "계약이 길어지면 Micron 주식을 매수할 수 있나요?",
+            "link": "https://www.nasdaq.com/articles/do-longer-contracts-make-micron-stock-buy",
+            "source": "Nasdaq",
+            "published": "2026-12-25T14:37:00+09:00",
+            "latest": "2026-12-26T05:28:00+09:00",
+            "mention_count": 6,
+            "sources": [
+              "Nasdaq",
+              "Theinvestor",
+              "The Motley Fool",
+              "Yahoo Finance",
+              "Investor's Business Daily",
+              "24/7 Wall St."
+            ],
+            "title_en": "Do Longer Contracts Make Micron Stock a Buy?"
+          },
+          {
             "title": "Anthropic 대 SpaceX: 어느 주식을 사는 것이 더 나은가요?",
             "link": "https://www.nasdaq.com/articles/anthropic-vs-spacex-which-stock-better-buy-0",
             "source": "Nasdaq",
             "published": "2026-12-25T20:03:00+09:00",
-            "latest": "2026-12-26T02:29:00+09:00",
+            "latest": "2026-12-26T05:39:02+09:00",
+            "mention_count": 5,
+            "sources": [
+              "Nasdaq",
+              "Yahoo Finance",
+              "24/7 Wall St.",
+              "Investor's Business Daily",
+              "The Motley Fool"
+            ],
+            "title_en": "Anthropic vs. SpaceX: Which Stock Is the Better Buy?"
+          },
+          {
+            "title": "중국은 경제 성장을 지원하기 위해 2027년에 재정 지출을 늘릴 계획입니다.",
+            "link": "https://www.investing.com/news/stock-market-news/china-plans-higher-fiscal-spending-in-2027-to-support-economic-growth-93CH-5104069",
+            "source": "Investing.com",
+            "published": "2026-12-25T15:18:36+09:00",
+            "latest": "2026-12-26T03:31:39+09:00",
+            "mention_count": 4,
+            "sources": [
+              "Investing.com",
+              "MarketWatch",
+              "Nasdaq",
+              "WSJ"
+            ],
+            "title_en": "China plans higher fiscal spending in 2027 to support economic growth"
+          },
+          {
+            "title": "조니 뎁의 부동산 포트폴리오: LA와 바하마에서 프랑스 부동산까지",
+            "link": "https://www.marketwatch.com/story/johnny-depps-property-portfolio-from-l-a-and-the-bahamas-to-a-french-estate-21fa2581?mod=mw_rss_topstories",
+            "source": "MarketWatch",
+            "published": "2026-12-25T19:05:00+09:00",
+            "latest": "2026-12-26T05:09:45+09:00",
+            "mention_count": 3,
+            "sources": [
+              "MarketWatch",
+              "WSJ",
+              "Yahoo Finance"
+            ],
+            "title_en": "Johnny Depp’s property portfolio: From L.A. and the Bahamas to a French estate"
+          },
+          {
+            "title": "언제 사회보장을 청구해야 합니까? 독자들이 어떻게 결정했는지 알려주세요",
+            "link": "https://www.wsj.com/personal-finance/retirement/when-should-you-claim-social-security-readers-tell-us-how-they-decided-40616b00",
+            "source": "WSJ",
+            "published": "2026-12-26T00:31:51+09:00",
+            "latest": "2026-12-26T05:08:22+09:00",
+            "mention_count": 3,
+            "sources": [
+              "WSJ",
+              "Nasdaq",
+              "Yahoo Finance"
+            ],
+            "title_en": "When Should You Claim Social Security? Readers Tell Us How They Decided"
+          },
+          {
+            "title": "1 더 높이 솟아오르기 전에 구매해야 할 막을 수 없는 암호화폐",
+            "link": "https://www.nasdaq.com/articles/1-unstoppable-cryptocurrency-buy-it-soars-even-higher",
+            "source": "Nasdaq",
+            "published": "2026-12-25T21:20:00+09:00",
+            "latest": "2026-12-26T05:05:02+09:00",
+            "mention_count": 3,
+            "sources": [
+              "Nasdaq",
+              "24/7 Wall St.",
+              "Yahoo Finance"
+            ],
+            "title_en": "1 Unstoppable Cryptocurrency to Buy Before It Soars Even Higher"
+          },
+          {
+            "title": "구리는 가격 하락에도 불구하고 3,320억 달러의 채굴 투자 격차에 직면해 있습니다.",
+            "link": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
+            "source": "CNBC",
+            "published": "2026-12-25T11:26:05+09:00",
+            "latest": "2026-12-26T05:02:00+09:00",
+            "mention_count": 3,
+            "sources": [
+              "CNBC",
+              "Nasdaq",
+              "WSJ"
+            ],
+            "title_en": "Copper faces a $332 billion mining investment gap even as prices slide"
+          },
+          {
+            "title": "Solventum (SOLV)이 구매하기에 좋은 모멘텀 주식인 이유는 다음과 같습니다.",
+            "link": "https://www.nasdaq.com/articles/heres-why-solventum-solv-great-momentum-stock-buy",
+            "source": "Nasdaq",
+            "published": "2026-12-26T01:00:00+09:00",
+            "latest": "2026-12-26T04:30:02+09:00",
             "mention_count": 3,
             "sources": [
               "Nasdaq",
               "Yahoo Finance",
-              "24/7 Wall St."
+              "The Motley Fool"
             ],
-            "title_en": "Anthropic vs. SpaceX: Which Stock Is the Better Buy?"
+            "title_en": "Here's Why Solventum (SOLV) is a Great Momentum Stock to Buy"
           },
           {
             "title": "UAE '스파이 셰이크', 트럼프 가족이 제안한 암호화폐 은행 지분 49% 포기",
@@ -1870,20 +2144,6 @@
             "title_en": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says"
           },
           {
-            "title": "중국은 경제 성장을 지원하기 위해 2027년에 재정 지출을 늘릴 계획입니다.",
-            "link": "https://www.investing.com/news/stock-market-news/china-plans-higher-fiscal-spending-in-2027-to-support-economic-growth-93CH-5104069",
-            "source": "Investing.com",
-            "published": "2026-12-25T15:18:36+09:00",
-            "latest": "2026-12-26T00:40:00+09:00",
-            "mention_count": 3,
-            "sources": [
-              "Investing.com",
-              "MarketWatch",
-              "Nasdaq"
-            ],
-            "title_en": "China plans higher fiscal spending in 2027 to support economic growth"
-          },
-          {
             "title": "쿠바, 공습 사이렌과 학교 훈련으로 미국의 공격 가능성에 대비",
             "link": "https://www.wsj.com/world/americas/cuba-is-bracing-for-possible-u-s-strike-with-air-raid-sirens-and-school-drills-9e4cc346",
             "source": "WSJ",
@@ -1898,57 +2158,30 @@
             "title_en": "Cuba Is Bracing for Possible U.S. Strike With Air-Raid Sirens and School Drills"
           },
           {
-            "title": "트럼프, 마지 못해 칩 수출 법안에 서명할 것",
-            "link": "https://www.wsj.com/us-news/trump-will-reluctantly-sign-chip-export-bill-b3742582",
+            "title": "The Princeton Ph.D. Who Spent Two Years Searching for a Job Has Finally Got One",
+            "link": "https://www.wsj.com/lifestyle/careers/the-princeton-ph-d-who-spent-two-years-searching-for-a-job-has-finally-got-one-fdd80850",
             "source": "WSJ",
-            "published": "2026-12-25T07:26:00+09:00",
-            "latest": "2026-12-25T21:37:00+09:00",
+            "published": "2026-12-25T09:00:00+09:00",
+            "latest": "2026-12-25T19:15:00+09:00",
             "mention_count": 3,
             "sources": [
               "WSJ",
-              "Investing.com",
-              "24/7 Wall St."
-            ],
-            "title_en": "Trump Will Reluctantly Sign Chip-Export Bill"
-          },
-          {
-            "title": "1 더 높이 솟아오르기 전에 구매해야 할 막을 수 없는 암호화폐",
-            "link": "https://www.nasdaq.com/articles/1-unstoppable-cryptocurrency-buy-it-soars-even-higher",
-            "source": "Nasdaq",
-            "published": "2026-12-25T21:20:00+09:00",
-            "latest": "2026-12-26T03:49:00+09:00",
-            "mention_count": 2,
-            "sources": [
               "Nasdaq",
-              "24/7 Wall St."
-            ],
-            "title_en": "1 Unstoppable Cryptocurrency to Buy Before It Soars Even Higher"
+              "Business Insider"
+            ]
           },
           {
             "title": "미군 \"우크라이나 휴전 기간 동안 대규모 장거리 공격은 보고되지 않았다\"",
             "link": "https://www.investing.com/news/commodities-news/several-people-injured-in-strikes-on-ukraines-zaporizhzhia-authorities-say-5104074",
             "source": "Investing.com",
             "published": "2026-12-26T02:18:43+09:00",
-            "latest": "2026-12-26T03:33:00+09:00",
+            "latest": "2026-12-26T05:36:17+09:00",
             "mention_count": 2,
             "sources": [
               "Investing.com",
               "MarketWatch"
             ],
             "title_en": "US military says no major long-range attacks reported during Ukraine ceasefire"
-          },
-          {
-            "title": "Solventum (SOLV)이 구매하기에 좋은 모멘텀 주식인 이유는 다음과 같습니다.",
-            "link": "https://www.nasdaq.com/articles/heres-why-solventum-solv-great-momentum-stock-buy",
-            "source": "Nasdaq",
-            "published": "2026-12-26T01:00:00+09:00",
-            "latest": "2026-12-26T02:50:00+09:00",
-            "mention_count": 2,
-            "sources": [
-              "Nasdaq",
-              "Yahoo Finance"
-            ],
-            "title_en": "Here's Why Solventum (SOLV) is a Great Momentum Stock to Buy"
           },
           {
             "title": "Invesco 에너지 탐사 및 생산 ETF(PXE)에 투자해야 합니까?",
@@ -1988,64 +2221,211 @@
               "Investing.com"
             ],
             "title_en": "X-Energy's Q3: An Early Permit and a 12-Unit Deal"
-          },
-          {
-            "title": "언제 사회보장을 청구해야 합니까? 독자들이 어떻게 결정했는지 알려주세요",
-            "link": "https://www.wsj.com/personal-finance/retirement/when-should-you-claim-social-security-readers-tell-us-how-they-decided-40616b00",
-            "source": "WSJ",
-            "published": "2026-12-26T00:31:51+09:00",
-            "latest": "2026-12-26T00:45:00+09:00",
-            "mention_count": 2,
-            "sources": [
-              "WSJ",
-              "Nasdaq"
-            ],
-            "title_en": "When Should You Claim Social Security? Readers Tell Us How They Decided"
-          },
-          {
-            "title": "구리는 가격 하락에도 불구하고 3,320억 달러의 채굴 투자 격차에 직면해 있습니다.",
-            "link": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
-            "source": "CNBC",
-            "published": "2026-12-25T11:26:05+09:00",
-            "latest": "2026-12-25T21:55:00+09:00",
-            "mention_count": 2,
-            "sources": [
-              "CNBC",
-              "Nasdaq"
-            ],
-            "title_en": "Copper faces a $332 billion mining investment gap even as prices slide"
-          },
-          {
-            "title": "나는 조카를 위해 529 계획에 5,000달러를 넣었습니다. 그 후 그의 어머니는 1,000달러짜리 개를 입양했습니다. 보복할까요?",
-            "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
-            "source": "MarketWatch",
-            "published": "2026-12-25T05:30:00+09:00",
-            "latest": "2026-12-25T20:00:00+09:00",
-            "mention_count": 2,
-            "sources": [
-              "MarketWatch",
-              "WSJ"
-            ],
-            "title_en": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?"
-          },
-          {
-            "title": "버크셔 해서웨이(BRK.B) 주식은 96% 상승에도 불구하고 여전히 저평가된 것으로 보입니다.",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaway-brk-b-stock-190711771.html",
-            "source": "Yahoo Finance",
-            "published": "2026-12-26T04:07:11+09:00",
-            "latest": "2026-12-26T04:07:59+09:00",
-            "mention_count": 1,
-            "sources": [
-              "Yahoo Finance"
-            ],
-            "title_en": "Berkshire Hathaway (BRK.B) Stock Still Looks Undervalued Following Its 96% Run"
           }
         ]
       }
     ],
-    "total_articles": 229,
-    "total_issues": 35,
+    "total_articles": 280,
+    "total_issues": 42,
     "raw": [
+      {
+        "title": "Campbell's Cut Its Dividend by 36% to Pay Down Debt. Is the Stock Worth Buying With the Smaller Payout?",
+        "link": "https://www.fool.com/investing/2026/12/25/campbell-s-cut-its-dividend-by-36-to-pay-down-debt-is-the-stock-worth-buying-with-the-smaller-payout/",
+        "source": "The Motley Fool",
+        "published": "2026-12-26T06:16:02+09:00"
+      },
+      {
+        "title": "McDonald’s (MCD) Stock Could Be 29% Overvalued Despite Upgrade Pushback",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/mcdonald-mcd-stock-could-29-210714418.html",
+        "source": "Yahoo Finance",
+        "published": "2026-12-26T06:07:14+09:00"
+      },
+      {
+        "title": "Coinbase Expects Federal Reserve Interest Rates and Quantum Computing Security to Impact Bitcoin Price in 2027",
+        "link": "https://www.crowdfundinsider.com/2026/12/332292-coinbase-expects-federal-reserve-interest-rates-and-quantum-computing-security-to-impact-bitcoin-price-in-2027/",
+        "source": "Crowdfund Insider",
+        "published": "2026-12-26T05:42:45+09:00"
+      },
+      {
+        "title": "Anthropic Just Joined the Nasdaq-100 While CoreWeave Was Kicked Out. Here's the 1 I'd Buy for 2027.",
+        "link": "https://www.fool.com/investing/2026/12/25/anthropic-just-joined-the-nasdaq-100-while-coreweave-was-kicked-out-here-s-the-1-i-d-buy-for-2027/",
+        "source": "The Motley Fool",
+        "published": "2026-12-26T05:39:02+09:00"
+      },
+      {
+        "title": "Iran-backed Iraq militia says it attacked US base in Kuwait",
+        "link": "https://www.investing.com/news/commodities-news/iranbacked-iraq-militia-says-it-attacked-us-base-in-kuwait-5104115",
+        "source": "Investing.com",
+        "published": "2026-12-26T05:36:17+09:00"
+      },
+      {
+        "title": "Trump vs. the Fed: How Much Could America Save on Its $40.8T Debt?",
+        "link": "https://coinpaper.com/41285/trump-vs-the-fed-how-much-could-america-save-on-its-40-8-t-debt",
+        "source": "Coinpaper",
+        "published": "2026-12-26T05:33:42+09:00"
+      },
+      {
+        "title": "The VIX Just Fell 59% in Five Weeks, the Biggest Five-Week Drop on Weekly Closes Since 1990",
+        "link": "https://247wallst.com/investing/2026/12/25/the-vix-just-fell-59-in-five-weeks-the-biggest-five-week-drop-on-weekly-closes-since-1990/",
+        "source": "24/7 Wall St.",
+        "published": "2026-12-26T05:32:00+09:00"
+      },
+      {
+        "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+        "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-26T05:30:00+09:00"
+      },
+      {
+        "title": "Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History",
+        "link": "https://www.nasdaq.com/articles/prediction-nvidia-stock-will-make-move-after-its-next-earnings-report-according-history",
+        "source": "Nasdaq",
+        "published": "2026-12-26T05:28:00+09:00"
+      },
+      {
+        "title": "The Market That Underpins Global Finance Begins to Show Strain",
+        "link": "https://mx.ibtimes.com/us-treasury-yield-market-strain-9019",
+        "source": "International Business Times",
+        "published": "2026-12-26T05:26:40+09:00"
+      },
+      {
+        "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+        "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-26T05:12:00+09:00"
+      },
+      {
+        "title": "Should You Buy Amazon Stock After U.S. Retailers' Fastest Holiday Sales Growth Since 2022?",
+        "link": "https://www.nasdaq.com/articles/should-you-buy-amazon-stock-after-us-retailers-fastest-holiday-sales-growth-2022",
+        "source": "Nasdaq",
+        "published": "2026-12-26T05:11:00+09:00"
+      },
+      {
+        "title": "3 AI Chip Stocks to Watch After the $250 Billion Nvidia Demand Report",
+        "link": "https://finance.yahoo.com/technology/ai/articles/3-ai-chip-stocks-watch-200945838.html",
+        "source": "Yahoo Finance",
+        "published": "2026-12-26T05:09:45+09:00"
+      },
+      {
+        "title": "Infratil (NZSE:IFT) Stock Could Be A Bargain On Its 99% Run",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/infratil-nzse-ift-stock-could-200846642.html",
+        "source": "Yahoo Finance",
+        "published": "2026-12-26T05:08:46+09:00"
+      },
+      {
+        "title": "Soft Q4 Outlook Puts Hesai Group Stock Focus On China Auto Demand",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/soft-q4-outlook-puts-hesai-200832743.html",
+        "source": "Yahoo Finance",
+        "published": "2026-12-26T05:08:32+09:00"
+      },
+      {
+        "title": "Clear Secure (YOU) Stock Still Looks Below Fair Value On Cash Flow",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/clear-secure-stock-still-looks-200822825.html",
+        "source": "Yahoo Finance",
+        "published": "2026-12-26T05:08:22+09:00"
+      },
+      {
+        "title": "Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History",
+        "link": "https://www.fool.com/investing/2026/12/25/prediction-nvidia-stock-will-make-this-move-after-its-next-earnings-report-according-to-history/",
+        "source": "The Motley Fool",
+        "published": "2026-12-26T05:08:02+09:00"
+      },
+      {
+        "title": "3 Reasons to Buy Coca-Cola Stock Before 2027",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/3-reasons-buy-coca-cola-200502664.html",
+        "source": "Yahoo Finance",
+        "published": "2026-12-26T05:05:02+09:00"
+      },
+      {
+        "title": "3 Reasons to Buy Coca-Cola Stock Before 2027",
+        "link": "https://www.nasdaq.com/articles/3-reasons-buy-coca-cola-stock-2027",
+        "source": "Nasdaq",
+        "published": "2026-12-26T05:05:00+09:00"
+      },
+      {
+        "title": "Protecting Yourself From Financial Scams This Holiday Season",
+        "link": "https://www.nasdaq.com/articles/protecting-yourself-financial-scams-holiday-season-0",
+        "source": "Nasdaq",
+        "published": "2026-12-26T05:05:00+09:00"
+      },
+      {
+        "title": "Three of 2025’s Best S&P 500 Stocks Doubled Again in 2026",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/three-2025-best-p-500-200234263.html",
+        "source": "Yahoo Finance",
+        "published": "2026-12-26T05:02:34+09:00"
+      },
+      {
+        "title": "Opinion | Mamdani’s ‘Cultural Programming’ Won’t Help the Homeless",
+        "link": "https://www.wsj.com/opinion/mamdanis-cultural-programming-wont-help-the-homeless-5fa9bc25",
+        "source": "WSJ",
+        "published": "2026-12-26T05:02:00+09:00"
+      },
+      {
+        "title": "Opinion | The Cost of Auto Tariffs: $103 Billion",
+        "link": "https://www.wsj.com/opinion/donald-trump-auto-tariffs-cost-103-billion-b2924786",
+        "source": "WSJ",
+        "published": "2026-12-26T05:02:00+09:00"
+      },
+      {
+        "title": "These Companies Bet Everything on a Farm Bill Loophole. Then, It Vanished.",
+        "link": "https://www.wsj.com/business/these-companies-bet-everything-on-a-farm-bill-loophole-then-it-vanished-92a3378e",
+        "source": "WSJ",
+        "published": "2026-12-26T05:00:00+09:00"
+      },
+      {
+        "title": "Opinion | The Benefit of High Credit-Card Interest",
+        "link": "https://www.wsj.com/opinion/the-benefit-of-high-credit-card-interest-2a5e6c61",
+        "source": "WSJ",
+        "published": "2026-12-26T05:00:00+09:00"
+      },
+      {
+        "title": "Opinion | I Miss Freshman English, Before ChatGPT",
+        "link": "https://www.wsj.com/opinion/i-miss-freshman-english-before-chatgpt-88f1cece",
+        "source": "WSJ",
+        "published": "2026-12-26T04:57:00+09:00"
+      },
+      {
+        "title": "She Shucked Oysters, Cut Her Own Hair and Bought Her Clothes at Thrift Stores. She Didn’t Start Investing Until Her Late 60s. When She Died in 2010, She Left $4.5 Million, Most of It for a Town Pool That Never Got Built",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/she-shucked-oysters-cut-her-195412593.html",
+        "source": "Yahoo Finance",
+        "published": "2026-12-26T04:54:12+09:00"
+      },
+      {
+        "title": "Should You Buy Amazon Stock After U.S. Retailers' Fastest Holiday Sales Growth Since 2022?",
+        "link": "https://www.fool.com/investing/2026/12/25/should-you-buy-amazon-stock-after-u-s-retailers-fastest-holiday-sales-growth-since-2022/",
+        "source": "The Motley Fool",
+        "published": "2026-12-26T04:51:01+09:00"
+      },
+      {
+        "title": "Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points",
+        "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-bullish-move-into-christmas-amazon-spacex-visa-near-buy-points/",
+        "source": "Investor's Business Daily",
+        "published": "2026-12-26T04:49:00+09:00"
+      },
+      {
+        "title": "Bitcoin nears $50k as crypto extends Christmas rebound",
+        "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-nears-50k-as-crypto-extends-christmas-rebound-5104071",
+        "source": "Investing.com",
+        "published": "2026-12-26T04:46:21+09:00"
+      },
+      {
+        "title": "Warren Buffett Said This Is the Best Investment for Most People, and It Could Turn $500 per Month Into $1.7 Million",
+        "link": "https://www.fool.com/investing/2026/12/25/warren-buffett-said-this-is-the-best-investment-for-most-people-and-it-could-turn-usd500-per-month-into-usd1-7-million/",
+        "source": "The Motley Fool",
+        "published": "2026-12-26T04:30:02+09:00"
+      },
+      {
+        "title": "Exclusive | Jim Carrey Sells Oceanfront Hawaii Home for $30 Million",
+        "link": "https://www.wsj.com/real-estate/luxury-homes/jim-carrey-hawaii-home-f6cff28a",
+        "source": "WSJ",
+        "published": "2026-12-26T04:24:34+09:00"
+      },
+      {
+        "title": "1 Bold Prediction for GE Vernova in 2027",
+        "link": "https://www.nasdaq.com/articles/1-bold-prediction-ge-vernova-2027",
+        "source": "Nasdaq",
+        "published": "2026-12-26T04:20:00+09:00"
+      },
       {
         "title": "나는 인기 없는 직장 동료의 비밀 산타다. 그에게 '친구를 사귀고 사람들에게 영향을 미치는 방법' 25달러짜리 사본을 사줄까요?",
         "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
@@ -2082,6 +2462,12 @@
         "title_en": "Goods trade balance and retail inventories among key data due Monday"
       },
       {
+        "title": "The 3 Best Stocks to Buy Before the New Year",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/3-best-stocks-buy-184901921.html",
+        "source": "Yahoo Finance",
+        "published": "2026-12-26T03:49:01+09:00"
+      },
+      {
         "title": "새해 전에 매수해야 할 최고의 주식 3가지",
         "link": "https://www.nasdaq.com/articles/3-best-stocks-buy-new-year",
         "source": "Nasdaq",
@@ -2108,6 +2494,12 @@
         "source": "24/7 Wall St.",
         "published": "2026-12-26T03:32:00+09:00",
         "title_en": "Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows"
+      },
+      {
+        "title": "The Quad God. A Red Card. And a Last-Second Tip-In—2026 in Sports.",
+        "link": "https://www.wsj.com/sports/year-in-sports-olympics-world-cup-knicks-2b4111a6",
+        "source": "WSJ",
+        "published": "2026-12-26T03:31:39+09:00"
       },
       {
         "title": "주식 시장 통찰력: 혁신인가 아니면 위험인가? OpenAI의 악성 실험이 투자자에게 의미하는 것",
@@ -2159,11 +2551,23 @@
         "title_en": "The Best 4 Stocks to Own for 2027 That Aren't Nvidia"
       },
       {
+        "title": "“The Bulk Power Overhang Is Over”: Why Generac Stock Keeps Surging",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/bulk-power-overhang-over-why-180249455.html",
+        "source": "Yahoo Finance",
+        "published": "2026-12-26T03:02:49+09:00"
+      },
+      {
         "title": "이번 달에 주먹을 넘겨 구매할 생각할 필요가 없는 AI 메모리 주식 1개",
         "link": "https://www.nasdaq.com/articles/1-no-brainer-ai-memory-stock-buy-hand-over-fist-month",
         "source": "Nasdaq",
         "published": "2026-12-26T02:50:00+09:00",
         "title_en": "1 No-Brainer AI Memory Stock to Buy Hand Over Fist This Month"
+      },
+      {
+        "title": "American Tower Stock Is Up 10 Days in a Row, Tying Its Longest Streak Ever",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/american-tower-stock-10-days-174339853.html",
+        "source": "Yahoo Finance",
+        "published": "2026-12-26T02:43:39+09:00"
       },
       {
         "title": "398달러에 Broadcom 구입: Michael Burry의 가치 수학이 오늘날의 배수보다 더 중요한 이유",
@@ -2201,6 +2605,12 @@
         "title_en": "Bo International Strengthens Essential Oil Production Portfolio For International Businesses"
       },
       {
+        "title": "Prediction: This Stock Could Double by the End of 2027",
+        "link": "https://247wallst.com/investing/2026/12/25/prediction-this-stock-could-double-by-the-end-of-2027/",
+        "source": "24/7 Wall St.",
+        "published": "2026-12-26T02:04:00+09:00"
+      },
+      {
         "title": "핀란드, NATO 영공을 침범한 러시아 미사일 격추했다고 주장",
         "link": "https://www.wsj.com/world/finland-says-it-shot-down-russian-missile-that-was-in-violation-of-nato-airspace-546fa428",
         "source": "WSJ",
@@ -2220,6 +2630,12 @@
         "source": "WSJ",
         "published": "2026-12-26T02:00:00+09:00",
         "title_en": "Every Business in America Wants to Know: Are You a Superuser?"
+      },
+      {
+        "title": "Wall Street Analysts Believe Tapestry (TPR) Could Rally 26.06%: Here's is How to Trade",
+        "link": "https://www.zacks.com/stock/news/3050817/wall-street-analysts-believe-tapestry-tpr-could-rally-2606-heres-is-how-to-trade",
+        "source": "Zacks Investment Research",
+        "published": "2026-12-26T01:56:01+09:00"
       },
       {
         "title": "다우존스 선물: 크리스마스 휴장; Amazon, SpaceX, Visa 선두 10개 주식 매수 포인트 근처",
@@ -2257,6 +2673,12 @@
         "title_en": "Market Volatility Is Accelerating as the Year Nears a Close. 3 Consumer Stocks That Have What It Takes to Weather the Storm."
       },
       {
+        "title": "Opinion | Cuba’s Long Wait for Liberty",
+        "link": "https://www.wsj.com/opinion/cubas-long-wait-for-liberty-5680ebd7",
+        "source": "WSJ",
+        "published": "2026-12-26T01:50:00+09:00"
+      },
+      {
         "title": "Ciena(CIEN)는 놀라운 성장 주식입니다. 그 이유 3가지",
         "link": "https://www.nasdaq.com/articles/ciena-cien-incredible-growth-stock-3-reasons-why",
         "source": "Nasdaq",
@@ -2290,6 +2712,12 @@
         "source": "24/7 Wall St.",
         "published": "2026-12-26T01:33:00+09:00",
         "title_en": "The AI Memory Bottleneck Could Create a Bigger Opportunity for Rambus"
+      },
+      {
+        "title": "Why Wall Street Predicts a 56% Rally For SpaceX Stock in 2027",
+        "link": "https://beincrypto.com/wall-street-spacex-stock-prediction-2027-starlink/",
+        "source": "BeInCrypto",
+        "published": "2026-12-26T01:32:57+09:00"
       },
       {
         "title": "연말이 다가오면서 시장 변동성이 가속화되고 있습니다. 폭풍을 헤쳐나가는 데 필요한 역량을 갖춘 3가지 소비재 주식.",
@@ -2479,6 +2907,12 @@
         "source": "Nasdaq",
         "published": "2026-12-26T00:40:00+09:00",
         "title_en": "BMRRY or SN: Which Is the Better Value Stock Right Now?"
+      },
+      {
+        "title": "New Nancy Pelosi? A Congresswoman Just Disclosed 3,013 Stock Trades at Once",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/nancy-pelosi-congresswoman-just-disclosed-153842617.html",
+        "source": "Yahoo Finance",
+        "published": "2026-12-26T00:38:42+09:00"
       },
       {
         "title": "X-Energy의 Q3: 조기 허가 및 12개 단위 거래",
@@ -2691,6 +3125,18 @@
         "title_en": "Wall Street Analysts Think ExlService Holdings (EXLS) Could Surge 30.47%: Read This Before Placing a Bet"
       },
       {
+        "title": "Wall Street Analysts Think Keysight (KEYS) Could Surge 25.96%: Read This Before Placing a Bet",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-think-keysight-135502748.html",
+        "source": "Yahoo Finance",
+        "published": "2026-12-25T22:55:02+09:00"
+      },
+      {
+        "title": "Wall Street Analysts Predict a 25.9% Upside in Barnes & Noble Education (BNED): Here's What You Should Know",
+        "link": "https://ca.finance.yahoo.com/news/wall-street-analysts-predict-25-135502384.html",
+        "source": "Yahoo! Finance Canada",
+        "published": "2026-12-25T22:55:02+09:00"
+      },
+      {
         "title": "월스트리트 분석가들은 키사이트(KEYS)가 25.96% 급등할 수 있다고 생각합니다: 베팅하기 전에 이 글을 읽어보세요",
         "link": "https://www.nasdaq.com/articles/wall-street-analysts-think-keysight-keys-could-surge-2596-read-placing-bet",
         "source": "Nasdaq",
@@ -2738,6 +3184,12 @@
         "source": "Nasdaq",
         "published": "2026-12-25T22:50:00+09:00",
         "title_en": "TransAct Q3: Food Service Up, Casino Sales Down"
+      },
+      {
+        "title": "Ciena (CIEN) is a Top-Ranked Momentum Stock: Should You Buy?",
+        "link": "https://www.nasdaq.com/articles/ciena-cien-top-ranked-momentum-stock-should-you-buy",
+        "source": "Nasdaq",
+        "published": "2026-12-25T22:50:00+09:00"
       },
       {
         "title": "월스트리트 트리 아래에는 무엇이 있을까? 만장일치로 매수 의견을 제시한 3개 종목",
@@ -2817,6 +3269,12 @@
         "title_en": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?"
       },
       {
+        "title": "Wall Street Analysts Think GameStop (GME) Is a Good Investment: Is It?",
+        "link": "https://www.nasdaq.com/articles/wall-street-analysts-think-gamestop-gme-good-investment-it",
+        "source": "Nasdaq",
+        "published": "2026-12-25T22:30:00+09:00"
+      },
+      {
         "title": "Intellicheck, 3분기에도 수익성 유지",
         "link": "https://www.nasdaq.com/articles/intellicheck-stays-profitable-q3",
         "source": "Nasdaq",
@@ -2829,6 +3287,12 @@
         "source": "Nasdaq",
         "published": "2026-12-25T22:28:00+09:00",
         "title_en": "Bitcoin Is Down for 2026. Is It a Buy for 2027?"
+      },
+      {
+        "title": "An Nvidia Director Sold $1.39 Billion of Stock in 2026, and His Timing Was Nearly Perfect",
+        "link": "https://247wallst.com/investing/2026/12/25/an-nvidia-director-sold-1-39-billion-of-stock-in-2026-and-his-timing-was-nearly-perfect/",
+        "source": "24/7 Wall St.",
+        "published": "2026-12-25T22:18:00+09:00"
       },
       {
         "title": "CoreWeave는 2026년에 20% 이상 하락했습니다. 2027년 매수인가요 아니면 가치 함정인가요?",
@@ -2930,7 +3394,7 @@
       },
       {
         "title": "Visa 및 Mastercard 주식은 S&P 500이 하락한 분기에 기록을 경신했습니다.",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUWQxR0Zuc0ZlYXVhSURMRlNieGhVTWRFNVQyOVMyanM1Z1RzY25halhZdmFHLWRtTW5icjgxZGxkRElEYWNITV9MaHZyYWtzdF9uenlVb0JDUHE1ZGtoa1Q2RS10SHR5UTRZb1Y5RWNJLXR2MmUwT1prZzdxUlM2eGoyNXJaTnQxNy0xSkxGTGtkbXFURzlVY1NaelhsR0xEdTVLZkdUcTl6Mk5pWTRrY3ROYlZmZDJqTGh3MDlkaFVwUQ?oc=5",
+        "link": "https://247wallst.com/investing/2026/12/25/visa-and-mastercard-stocks-just-hit-records-in-a-quarter-when-the-sp-500-is-down/",
         "source": "24/7 Wall St.",
         "published": "2026-12-25T21:47:00+09:00",
         "title_en": "Visa and Mastercard Stocks Just Hit Records in a Quarter When the S&P 500 Is Down"
@@ -3090,6 +3554,12 @@
         "title_en": "2 Artificial Intelligence (AI) Stocks With Over 50% Upside, According to Wall Street"
       },
       {
+        "title": "Wall Street Analysts Are Bullish on Top Industrial Goods Picks",
+        "link": "https://www.theglobeandmail.com/investing/markets/stocks/SPCX/pressreleases/9436241/wall-street-analysts-are-bullish-on-top-industrial-goods-picks/",
+        "source": "The Globe and Mail",
+        "published": "2026-12-25T19:24:33+09:00"
+      },
+      {
         "title": "주식 가치는 역사적 최저치에 가깝지만 시장은 반등 촉매를 기다리고 있습니다.",
         "link": "https://theinvestor.vn/stock-valuations-near-historic-lows-but-market-awaits-rebound-catalyst-d20769.html",
         "source": "Theinvestor",
@@ -3202,6 +3672,12 @@
         "title_en": "Japan stocks lower at close of trade; Nikkei 225 down 0.59%"
       },
       {
+        "title": "Federal Reserve raises rates again, with 2 more hikes expected in 2027",
+        "link": "https://abcnews.com/Business/federal-reserve-expected-raise-interest-rates-ratcheting-inflation/story?id=138750377",
+        "source": "ABC News - Breaking News, Latest News and Videos",
+        "published": "2026-12-25T15:37:56+09:00"
+      },
+      {
         "title": "투자자가 BrightView 주식에 대해 알아야 할 3가지 주요 통찰력",
         "link": "https://www.nasdaq.com/articles/3-key-insights-investors-should-know-about-brightview-stock",
         "source": "Nasdaq",
@@ -3266,7 +3742,7 @@
       },
       {
         "title": "짐 크레이머가 경고한 5개 주식은 너무 비싸다",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYklfaERRbkE1RXpQNFJZQUtRczFBTGRsUUx5ZFZmNGFMcjNqRFJodWFYZmlKdXA2YVh1Nk9rc2N6N3Niam9TaFlWanZLeU9CMHZWODd6VloyNlUxcVFMeHVaOGJaZEJxSExmb0p3SWM5MHRMSnk0Y3djYndyWUdSZDhnSEFRNldCNTBxWlZTVWFrU3h0WWc?oc=5",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-jim-cramer-warned-034722439.html",
         "source": "Yahoo Finance",
         "published": "2026-12-25T12:47:00+09:00",
         "title_en": "5 Stocks Jim Cramer Has Warned Are Too Expensive"
@@ -3354,6 +3830,12 @@
         "source": "CNBC",
         "published": "2026-12-25T09:22:25+09:00",
         "title_en": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says"
+      },
+      {
+        "title": "The Princeton Ph.D. Who Spent Two Years Searching for a Job Has Finally Got One",
+        "link": "https://www.wsj.com/lifestyle/careers/the-princeton-ph-d-who-spent-two-years-searching-for-a-job-has-finally-got-one-fdd80850",
+        "source": "WSJ",
+        "published": "2026-12-25T09:00:00+09:00"
       },
       {
         "title": "트럼프, 우려에도 불구하고 중국으로의 칩 수출을 제한하는 법안에 서명",
@@ -3448,7 +3930,7 @@
       },
       {
         "title": "Pagaya Technologies Ltd.(PGY)가 시장 수익률을 능가합니다: 알아야 할 몇 가지 사실",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMENoaU9Ca1hrSC01Y1JqOXpBZ3l0eUpsWkRuemNSWFRoZTJIYUM2aVE1ZnhDZURsQ0kwUXVuSEZPckZ2N0g0bVMzaWI5MWlyT1NPaXBfQUY3RjgwU0IyWjhPRk1JSDNGMXp2VlNwUXRkUG5RRjZXQmMyMXozc2RvdEJ0ZzFmOHRpOVpXMDBEaUJJM21BRG1DZFhXeXdRekRaWUR0MGU5eG5ZeVRGTGc?oc=5",
+        "link": "https://www.nasdaq.com/articles/pagaya-technologies-ltd-pgy-surpasses-market-returns-some-facts-worth-knowing",
         "source": "Nasdaq",
         "published": "2026-12-25T07:15:00+09:00",
         "title_en": "Pagaya Technologies Ltd. (PGY) Surpasses Market Returns: Some Facts Worth Knowing"
@@ -3494,6 +3976,12 @@
         "source": "Nasdaq",
         "published": "2026-12-25T06:57:00+09:00",
         "title_en": "Stock Market Today, Dec. 24: Stocks Keep Climbing as Easing Trade Tensions Fuel a Santa Claus Rally"
+      },
+      {
+        "title": "Stocks Supported by US-China Trade Truce Extension",
+        "link": "https://www.nasdaq.com/articles/stocks-supported-us-china-trade-truce-extension",
+        "source": "Nasdaq",
+        "published": "2026-12-25T06:53:00+09:00"
       },
       {
         "title": "듀크 에너지(DUK)가 주식 시장을 뛰어넘는 이유는 다음과 같습니다.",
