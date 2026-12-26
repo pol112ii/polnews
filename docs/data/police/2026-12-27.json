@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "generated_at": "2026-12-27T07:59:34.278527+09:00",
+  "generated_at": "2026-12-27T08:31:10.924628+09:00",
   "topic": {
     "id": "police",
     "label": "경찰",
@@ -108,11 +108,11 @@
         "연합뉴스TV",
         "머니투데이",
         "매일경제",
+        "서울신문",
         "대전일보",
         "동아일보",
         "YTN",
         "경기일보",
-        "데일리안",
         "아이뉴스24"
       ],
       "summary": "술을 마시고 무면허로 오토바이를 몰다가 사고를 낸 뒤 피해 운전자가 음주운전 의심 신고를 하자 소주 한 병을 더 마셔 음주 측정을 방해한 30대가 징역형 집행유예를 선고받았습니다. 부산지법 형사13단독 김부성 판사는 도로교통법 위반(음주측정 방해·무면허 운전) 혐의로"
@@ -141,8 +141,23 @@
       "name": "수사·사건",
       "articles": [
         {
+          "title": "오산서 20대 음주운전 사고…차량 5대 피해",
+          "link": "https://news.sbs.co.kr/amp/news.amp?news_id=N1008910250",
+          "source": "news.sbs.co.kr",
+          "published": "2026-12-26T08:48:00+09:00",
+          "latest": "2026-12-27T08:09:37+09:00",
+          "mention_count": 4,
+          "sources": [
+            "news.sbs.co.kr",
+            "SBS 뉴스",
+            "OBS경인TV",
+            "톱스타뉴스"
+          ],
+          "summary": "A 씨는 어젯밤 11시 40분쯤, 오산시청 앞 신호등 없는 사거리에서 만취 상태로 자신의 모하비 차량을 운전해 직진하다가 좌회전하던 아반떼 차량을 들이받은 혐의를 받고 있습니다."
+        },
+        {
           "title": "3세·5세 자녀 태운 채 음주운전 30대 엄마...택시 추돌 후, 5명 부상",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5oRDlXbDVFZTNUcHFudGNkcWJGLUtldlBFQnRRejR3TG9HaFhUaE53NmI3NTJwZGtLdDlEVkotbGFFXzRMX01rT0o2LXVvOFBNTHptOWFzLXBFaWFp?oc=5",
+          "link": "https://www.newspim.com/news/view/20261226000041",
           "source": "뉴스핌",
           "published": "2026-12-26T11:43:00+09:00",
           "latest": "2026-12-26T22:50:09+09:00",
@@ -152,11 +167,12 @@
             "톱스타뉴스",
             "세계일보",
             "뉴시스"
-          ]
+          ],
+          "summary": "26일 새벽 술을 마신 30대 여성이 두 자녀를 태운 채 운전하다 신호대기 중이던 택사를 들이받고 차량이 뒤집히는 사고를 냈다.이날 오전 0시 47분쯤 대전 중구 오류동 서대전역네거리에서 음주운전을 하다 신호대기 중이던 택시를"
         },
         {
           "title": "中·미얀마·태국 공조로 보이스피싱·온라인 사기 용의자 478명 체포",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1pSGVLQUZXYS05dkpYa1NTWFZraFdIRmhNQmNfWjg3aDlkeFpqbVpVS1BKRlRGNjItbjA4Y3JOaHY2bmJVem8tMmpKZThfcWZQaFJwcnUwMGVhbzNZWEFmYlduNA?oc=5",
+          "link": "https://www.tfmedia.co.kr/news/article.html?no=210125",
           "source": "조세금융신문",
           "published": "2026-12-26T11:14:20+09:00",
           "latest": "2026-12-26T21:18:00+09:00",
@@ -166,7 +182,21 @@
             "연합뉴스TV",
             "아시아투데이",
             "KBS 뉴스"
-          ]
+          ],
+          "summary": "중국, 미얀마, 태국 경찰이 최근 합동작전을 펼쳐 미얀마 미야와디 지역의 보이스피싱 및 온라인 사기 연루 용의자 478명을 체포했다고 중국 관영 신화통신이 26일 보도했다. 신화통신 보도에 따르면 중국 공안부는 최근"
+        },
+        {
+          "title": "가주 음주운전 기준 0.08%→0.05% 강화 추진",
+          "link": "https://www.heraldk.com/article/2026122609130225214",
+          "source": "헤럴드경제 미주판",
+          "published": "2026-12-26T09:13:00+09:00",
+          "latest": "2026-12-27T02:37:15+09:00",
+          "mention_count": 2,
+          "sources": [
+            "헤럴드경제 미주판",
+            "미주조선일보"
+          ],
+          "summary": "WE HERALD!, 헤럴드경제는 모바일 시대를 선도하는 종합일간경제 매체입니다."
         },
         {
           "title": "군산서 추돌 후 도주…차량 주인 '현직 경감' 입건",
@@ -208,27 +238,41 @@
           "summary": "전체 음주운전 적발 건수는 감소하고 있지만 면허취소 기준의 2.5배 이상인 만취운전의 비중은 해마다 높아지고 있다.25일 국회 국토교통위원회 소속 황희 더불어민주당 의원이 경찰청으로부터 제출받은 자료에 따르면 올해 1~11월 전국 음주운전 적발 8만9808건 가운데 혈…"
         },
         {
-          "title": "오산서 20대 음주운전 사고…차량 5대 피해",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrcjJteDY0dHNReFlVUUpGSEZFLW84NWduMk9VRkxKZlQ0cGdwaEdQNDg5bWYtbnJyejVNWHlJSVpoYmNaRTljc3BxZWVDbW1mblFwdWpfamNjVTlheTA2VS1sUDZwRkFnNGc?oc=5",
-          "source": "SBS 뉴스",
-          "published": "2026-12-26T08:48:22+09:00",
-          "latest": "2026-12-26T15:53:05+09:00",
+          "title": "음주운전 신고 위기에 편의점서 '술타기'…50대 징역형 집유",
+          "link": "https://www.news1.kr/local/sejong-chungbuk/6398331",
+          "source": "뉴스1",
+          "published": "2026-12-26T10:00:00+09:00",
+          "latest": "2026-12-26T15:50:00+09:00",
           "mention_count": 2,
           "sources": [
-            "SBS 뉴스",
-            "OBS경인TV"
-          ]
+            "뉴스1",
+            "데일리안"
+          ],
+          "summary": "음주 신고로 적발될 위기에 처하자 편의점에서 술을 마셔 측정을 방해한 50대가 징역형의 집행유예를 선고받았다.청주지법 형사3단독(판사 지윤섭)은 도로교통법 위반 …"
         },
         {
-          "title": "가주 음주운전 혈중알코올농도 기준 낮추나",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95MVEwLW91SEVoUnZudnB6a0ozWnJiQk1UZkZpUzY5S2hvckpNbmNVUDFWNDNMQzRPYzJvZm9EaExNNHBwQlBvQk1jaXJwMUF2dTRxTVVieC1talFYSlhXeTl4RUlSVC1WeDdSN2pPdHFycnV0RVE?oc=5",
-          "source": "미주조선일보",
-          "published": "2026-12-27T02:37:15+09:00",
-          "latest": "2026-12-27T02:37:15+09:00",
+          "title": "중수청·경찰 '수사권 교통정리'…이첩 사건 공적 인정도 추진",
+          "link": "https://www.newsis.com/view/NISX20261224_0003923775",
+          "source": "뉴시스",
+          "published": "2026-12-27T08:00:00+09:00",
+          "latest": "2026-12-27T08:00:00+09:00",
           "mention_count": 1,
           "sources": [
-            "미주조선일보"
-          ]
+            "뉴시스"
+          ],
+          "summary": "중대범죄수사청(중수청)과 경찰이 중대범죄 인지 통보 시점과 사건 이첩 거부 기준에 합의하면서 수사 관할을 둘러싼 기관 간 혼선이 줄어들지 주목된다. 수사 초기 단계부터 중수청에 통보하되 기존 수사 진행 상황을 고려해 경찰이 수사를 계속할 수 있는 기준을 마련한 것이다.…"
+        },
+        {
+          "title": "세무사 이어 관세사 수석도 'AI 부정행위' 의혹…경찰 수사 착수",
+          "link": "https://www.thepublic.kr/news/articleView.html?idxno=333266",
+          "source": "더퍼블릭",
+          "published": "2026-12-27T07:56:10+09:00",
+          "latest": "2026-12-27T07:56:10+09:00",
+          "mention_count": 1,
+          "sources": [
+            "더퍼블릭"
+          ],
+          "summary": "세무사 시험에 이어 올해 관세사 시험 수석 합격자도 인공지능(AI)을 활용한 부정행위 혐의로 경찰 수사를 받고 있다. 정부가 국가자격시험 응시자 8901명을 추가 검증 대상으로 분류하면서 관련 수사가 확대될 가능성도 제기된다.26일 업계 및 경찰 등에 따르면,"
         },
         {
           "title": "폭설 속 음주운전 역주행에 경찰관 차량 사고까지…연말 전북 곳곳서 사고",
@@ -244,14 +288,15 @@
         },
         {
           "title": "이현이 “검사 남동생이 돈 빌려달라고 하면? 보이스피싱 의심부터‥” (동치미)",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5MNnFPbmQ2STdjeFBZdGxLVGl1Unl2d2lOaHl4MnE4dTB2MEhsVDJZQXF5U0R4ak5zQk0ta0FacDNZOV9XYUZnWlR4MUxpTVpFN0Rkbmg5UW1qLXpDcnhndWxaN0NyYmJRTEJDTGtCMTJYeW56QXVZY1dtVQ?oc=5",
+          "link": "https://www.newsen.com/news_view.php?uid=202612262351501710&code=100100",
           "source": "뉴스엔",
           "published": "2026-12-26T23:52:09+09:00",
           "latest": "2026-12-26T23:52:09+09:00",
           "mention_count": 1,
           "sources": [
             "뉴스엔"
-          ]
+          ],
+          "summary": "�� �����̰� �˻� ������ ���� �����޶�� �ϸ� ���̽��ǽ̺��� �ǽ��Ѵٰ� ���ߴ�. 12�� 26�� ��۵� MBN ����Ǯ�̼� ��ġ�̡������� ���������� ���ŷ� �ϴ� �� �ƴϴ�?�� ����¾����…"
         },
         {
           "title": "전북 군산서 경찰이 화물차 들이받고 `뺑소니`…`음주운전`인가 봤더니",
@@ -266,60 +311,27 @@
         },
         {
           "title": "음주운전 사고 위험운전치사상, 성립 기준은?",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE13X0w1ZHNZdXlOVHdVWWhtNHZRdDU5aTVIUGRiR3pVSUVRN0xGLUhna3dkbVZvclFqT3dzOGh1UGxwM3ZxaERjVFpYcGRCZ0U?oc=5",
+          "link": "https://www.lawtalk.co.kr/posts/233338",
           "source": "로톡",
           "published": "2026-12-26T20:20:05+09:00",
           "latest": "2026-12-26T20:20:05+09:00",
           "mention_count": 1,
           "sources": [
             "로톡"
-          ]
+          ],
+          "summary": "윤태중 변호사(법무법인 태신)가 쓴 음주/무면허 법률가이드입니다. 술을 마시고 운전하다 사람을 다치게 하면 보통의 교통사고처리 특례법이 아니라 특정범죄 가중처벌 등에 관한 법률상 위험운전치사상죄가 문제됩니다."
         },
         {
           "title": "거꾸로 뒤집힌 SUV…음주운전한 엄마 곁엔 3·5세 자녀",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOHpIUDAxMmxQcktqMEtFNHI5ckZiVEc0QWxxaDBTdWNaZjQ2MTZINUp4REVKcnA1RmdKX0JnUlplV1hIMWJZTFNFcUNNRndZRmw1WTdJcUo1aXBTSjhxRWdVS1FIdG44enB4YXBOTkxCUVZZMXZ5WFdpeTZ3NnhpWA?oc=5",
+          "link": "https://www.edaily.co.kr/News/Read?newsId=01469446645682456&mediaCodeNo=257",
           "source": "이데일리",
           "published": "2026-12-26T20:06:01+09:00",
           "latest": "2026-12-26T20:06:01+09:00",
           "mention_count": 1,
           "sources": [
             "이데일리"
-          ]
-        },
-        {
-          "title": "진도 선박충돌 벙커C유 422㎘ 누출 추산…N호 선장·D호 삼등항해사 입건",
-          "link": "https://www.gokorea.kr/news/articleView.html?idxno=890609",
-          "source": "공감신문",
-          "published": "2026-12-26T19:39:11+09:00",
-          "latest": "2026-12-26T19:39:11+09:00",
-          "mention_count": 1,
-          "sources": [
-            "공감신문"
           ],
-          "summary": "전남광주 진도 동거차도 인근 해상에서 발생한 대형 화물선 충돌 사고로 벙커C유 약 422㎘가 누출된 것으로 추산됐다. 해양경찰은 26일 전날 충돌 이후 7천333t급 석유제품 운반선 D호의 기름 탱크에 223㎘가 남은 것을 확인하고, 충돌로 파공이 난 8번 기"
-        },
-        {
-          "title": "순창 순화파출소, 보이스피싱 예방 위해 금융기관과 단톡방 개설 ‘화제’",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9VdTNCMG9aRUdDV00tamtqZFdmSC1VMHNwbkk3WEY1NjYyd1VFVjRHRXFRcGx0bUphWHhmamRpTTh5ZDZrTm4tWk9qRjFZcER3TWdQaHBSRkt1bnRJajE2OVFfZmRhbTNpY2Jz?oc=5",
-          "source": "전북도민일보",
-          "published": "2026-12-26T17:01:00+09:00",
-          "latest": "2026-12-26T17:01:00+09:00",
-          "mention_count": 1,
-          "sources": [
-            "전북도민일보"
-          ]
-        },
-        {
-          "title": "음주운전 들키자 ‘병나발’ … 송년회 시즌 ‘술타기’ 운전자 속출",
-          "link": "https://www.munhwa.com/article/11641357",
-          "source": "문화일보",
-          "published": "2026-12-26T16:20:11+09:00",
-          "latest": "2026-12-26T16:20:11+09:00",
-          "mention_count": 1,
-          "sources": [
-            "문화일보"
-          ],
-          "summary": "송년회와 신년회로 술자리가 잦은 연말연시를 맞아 음주운전에 대한 경각심이 요구되는 가운데, 음주운전을 한 뒤 술을 더 마셔 경찰 측정을 방해한 운전자들이 잇따라 징역형의 집행유예를 선고받았다. 26일 법조계에 따르면 청주지법 형사3단독(판사 지윤섭)은 도로교통법 위반("
+          "summary": "어린 자녀 2명을 태운 채 음주운전을 하다 택시를 들이받은 30대 여성이 경찰에 입건됐다. 음주운전 사고 현장. (사진=연합뉴스)26일 대전경찰과 소방 당국에 따르면 이날 오전 0시45분께 대전 중구 서대전역네거리에서 30대 여성 A씨가 몰던 스포츠유틸리티차량(SU..…"
         }
       ]
     },
@@ -410,6 +422,36 @@
           "summary": "성탄절 밤 교통사고를 내고 잠적한 운전자의 차량이 현직 경찰 간부 소유로 확인됐다. 경찰은 해당 간부를 상대로 실제 운전 여부 등을 조사하고 있다. 이후 차량 조회 과정에서 승용차 명의자가 익산경찰서 소속 A경감으로 드러났다."
         },
         {
+          "title": "시흥 아파트 6층 화재…홀로 있던 여고생 사망",
+          "link": "https://www.theonetv.kr/news/articleView.html?idxno=258442",
+          "source": "OBC 뉴스",
+          "published": "2026-12-26T22:17:16+09:00",
+          "latest": "2026-12-27T08:12:51+09:00",
+          "mention_count": 4,
+          "sources": [
+            "OBC 뉴스",
+            "KBC광주방송",
+            "데일리25",
+            "톱스타뉴스"
+          ],
+          "summary": "오늘(26일) 저녁 경기 시흥시 신천동의 한 15층짜리 아파트 6층 세대에서 불이 나 집에 홀로 있던 고등학생 1명이 숨졌습니다. 경찰과 소방 당국에 따르면 불은 오늘 오후 7시 2분쯤 발생해 세대 일부를 태웠습니다.화재 당시 집 안에서 쓰러진 채 발견된 여고생 A"
+        },
+        {
+          "title": "제주항공 참사 2년…유가족 \"진상규명은 국가의 책무\"",
+          "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322738",
+          "source": "월요신문",
+          "published": "2026-12-26T21:34:53+09:00",
+          "latest": "2026-12-27T08:04:00+09:00",
+          "mention_count": 4,
+          "sources": [
+            "월요신문",
+            "한국NGO신문",
+            "국제뉴스",
+            "뉴시스"
+          ],
+          "summary": "12·29 제주항공 여객기 참사가 발생한 지 2년이 다 돼가지만 사고 원인을 규명하고 책임자를 처벌해 달라는 유가족들의 외침은 여전히 계속되고 있다.12·29 무"
+        },
+        {
           "title": "성탄절 겨울 바다에 뛰어든 해경…폐그물 걸린 오리 구조 '훈훈'",
           "link": "https://www.gwnews.org/news/articleView.html?idxno=273998",
           "source": "강원신문",
@@ -425,32 +467,17 @@
           "summary": "성탄절 차가운 겨울 바다에 뛰어든 해양경찰의 신속한 구조 활동이 훈훈한 감동을 전했다. 폐그물에 발이 묶여 꼼짝 못 하던 오리 한 마리가 해양경찰의 발 빠른 대응으로 무사히 구조됐다.동해해양경찰서는 지난 25일 오후, 동해시 묵호 해랑전망대 인근 해상에서 폐그물에 걸려…"
         },
         {
-          "title": "시흥 아파트 6층 화재…홀로 있던 여고생 사망",
-          "link": "https://www.theonetv.kr/news/articleView.html?idxno=258442",
-          "source": "OBC 뉴스",
-          "published": "2026-12-26T22:17:16+09:00",
-          "latest": "2026-12-27T01:31:42+09:00",
-          "mention_count": 3,
+          "title": "'한국여행중 화재사고' 호주청년 중태…관광객 재난통계는 전무",
+          "link": "https://www.yna.co.kr/view/AKR20261225040800004",
+          "source": "연합뉴스",
+          "published": "2026-12-27T08:00:05+09:00",
+          "latest": "2026-12-27T08:00:05+09:00",
+          "mention_count": 2,
           "sources": [
-            "OBC 뉴스",
-            "KBC광주방송",
-            "데일리25"
+            "연합뉴스",
+            "매일경제 마켓"
           ],
-          "summary": "오늘(26일) 저녁 경기 시흥시 신천동의 한 15층짜리 아파트 6층 세대에서 불이 나 집에 홀로 있던 고등학생 1명이 숨졌습니다. 경찰과 소방 당국에 따르면 불은 오늘 오후 7시 2분쯤 발생해 세대 일부를 태웠습니다.화재 당시 집 안에서 쓰러진 채 발견된 여고생 A"
-        },
-        {
-          "title": "제주항공 참사 2년…유가족 \"진상규명은 국가의 책무\"",
-          "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322738",
-          "source": "월요신문",
-          "published": "2026-12-26T21:34:53+09:00",
-          "latest": "2026-12-27T00:16:16+09:00",
-          "mention_count": 3,
-          "sources": [
-            "월요신문",
-            "한국NGO신문",
-            "국제뉴스"
-          ],
-          "summary": "12·29 제주항공 여객기 참사가 발생한 지 2년이 다 돼가지만 사고 원인을 규명하고 책임자를 처벌해 달라는 유가족들의 외침은 여전히 계속되고 있다.12·29 무"
+          "summary": "호주에서 온 아로브 다우바델(17) 군은 그동안 고국에서 가족과 함께 보낸 크리스마스를 올해는 한국의 병원 중..."
         },
         {
           "title": "성탄 구호식량 받으려다 20명 압사…나이지리아서 연이틀 참사",
@@ -464,6 +491,19 @@
             "news.sbs.co.kr"
           ],
           "summary": "민경락 특파원 = 나이지리아에서 성탄절 구호식량을 받으려는 인파가 몰리면서 이틀 연속 압사 사고가 발생했다."
+        },
+        {
+          "title": "전남광주특별시. 장흥 주택 화재 계기 27개 시·군·구에 화재취약시설 선제적 안전관리",
+          "link": "http://www.policenews24.co.kr/news/articleView.html?idxno=24260",
+          "source": "경찰뉴스24",
+          "published": "2026-12-26T23:38:11+09:00",
+          "latest": "2026-12-27T01:59:00+09:00",
+          "mention_count": 2,
+          "sources": [
+            "경찰뉴스24",
+            "목포타임즈"
+          ],
+          "summary": "민형배 전남광주특별시장은 지난 25일 장흥군 주택 화재로 어린 삼남매가 목숨을 잃는 안타까운 사고가 발생한 것과 관련해 26일 27개 시·군·구에 긴급 서한문을 보내 겨울철 화재 예방과 시민 안전 확보를 위한 선제적 대응을 지시했다.민 시장은 서한문에서 “성탄절인 어제…"
         },
         {
           "title": "어제의 사건·사고 브리핑 ｜ 2026년 12월 26일",
@@ -516,31 +556,6 @@
             "메가충청뉴스"
           ],
           "summary": "충남 천안에서 눈길 미끄러짐으로 인한 교통사고가 잇따라 발생해 1명이 다쳤다.26일 충남소방본부 등에 따르면 이날 오전 8시 8분께 천안논산고속도로 논산 방향 차 …"
-        },
-        {
-          "title": "제주 이틀째 강풍·폭설에 피해 신고 36건…빙판길 사고로 3명 이송",
-          "link": "https://www.news1.kr/local/jeju/6399034",
-          "source": "뉴스1",
-          "published": "2026-12-26T12:45:09+09:00",
-          "latest": "2026-12-26T15:29:06+09:00",
-          "mention_count": 2,
-          "sources": [
-            "뉴스1",
-            "아시아투데이"
-          ],
-          "summary": "한라산 삼각봉·사제비 18.6㎝ 눈…산간도로 3곳 전면 통제<br />오늘 저녁부터 시간당 최대 5㎝ 폭설…제주공항 상황 원활 제주에 이틀째 강풍이 불면서 전신주가 넘어지고 태양광 패널이 떨어지는 등 피해 신고가 잇따르고 있다.폭설과 한파까지 겹치면서 빙판길 교통사고가…"
-        },
-        {
-          "title": "장흥 삼남매 화재 참사에 전남광주 긴급 안전점검",
-          "link": "https://www.gjdream.com/news/articleView.html?idxno=675433",
-          "source": "광주드림",
-          "published": "2026-12-26T14:54:58+09:00",
-          "latest": "2026-12-26T15:18:39+09:00",
-          "mention_count": 2,
-          "sources": [
-            "광주드림",
-            "천지일보"
-          ]
         }
       ]
     },
@@ -603,6 +618,19 @@
           "summary": "26일 오후 서울 광진구 구의동에서 차량 4대가 추돌하는 사고가 발생했다."
         },
         {
+          "title": "3살·5살 자녀 태운 채 만취 운전…6명 이송",
+          "link": "https://ichannela.com/news/detail/000000566288.do",
+          "source": "채널A",
+          "published": "2026-12-26T18:40:00+09:00",
+          "latest": "2026-12-26T21:35:34+09:00",
+          "mention_count": 2,
+          "sources": [
+            "채널A",
+            "이세종경제"
+          ],
+          "summary": "3살, 5살 자녀를 태우고 차를 몰다 사고를 낸 30대 여성이 경찰에 붙잡혔습니다. 만취 상태, 음주운전이었습니다. 신호 대기 중이던 택시를 들이받은 뒤에야 멈췄는데 차량이 뒤집어 엎어졌고, 아이들까지 6명이나..."
+        },
+        {
           "title": "아르헨서 차량탈취 가담 9세 쌍둥이, 할머니 손에 경찰 넘겨져",
           "link": "https://www.yna.co.kr/view/AKR20261227001800009",
           "source": "연합뉴스",
@@ -663,14 +691,15 @@
         },
         {
           "title": "잇따른 '술타기'에 집행유예...처벌 실효성 논란",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1DT0FSb0lwMVdUY0pkUHhQaVFiOXU0M1o2SVdDZWtVTFB3RUJnb3pIWDdnV3NQR2FLdjNPQ3NhUVl6MGVvYk1GV25mWE5QLW9lTHlUOHV3Q3Q0NTRwQ0YwQUJ2QzZ1QTEyQ2hoWThSWQ?oc=5",
+          "link": "https://www.ytn.co.kr/_cs/_ln_0115_202612262215482571_005.html",
           "source": "YTN",
           "published": "2026-12-26T22:15:00+09:00",
           "latest": "2026-12-26T22:15:00+09:00",
           "mention_count": 1,
           "sources": [
             "YTN"
-          ]
+          ],
+          "summary": "부산, 음주운전 신고 당하자 소주 '벌컥'…집유 2년 / 청주서도 음주운전 뒤 소주 한 병…집행유예 2년 / '술타기'에 집행유예 잇따르면서 처벌 실효성 논란"
         },
         {
           "title": "부산경찰청이 제공하는 [오늘의 집회]···27일 부산진구 서면 하트조형물 앞",
@@ -683,17 +712,6 @@
             "더경남뉴스"
           ],
           "summary": "더경남뉴스는 부산경찰청이 제공하는 예정된 집회 내용을 주기적으로 전합니다. 각종 집회가 전하는 메시지도 있지만, 교통 정체 등 주민 생활에 직접 관계가 있기 때문입니다."
-        },
-        {
-          "title": "3살·5살 자녀 태운 채 만취 운전…6명 이송",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1acXNUTC1yTU1JMjhIX1JQbFg1Ymo1YTB3TGNMVVhKQkdiOUxGTVY1LWhxMUlobzh0LXg4VWctS3d2OHllYWcwb0txb3N2NmllY2hXbW9fNFU1c3VRRGfSAWNBVV95cUxPOE00M29GX2NLM3pUREVweUM1QXFWQmZ4ZnY2ejR4NU96V2tXZjJMdFVhLU9xaHhBN1dqclNEQnJpN1ZuRklFS2YzTFBBd3lrT09Bc0swd0xEUkVUcDhPOEJfbE0?oc=5",
-          "source": "채널A",
-          "published": "2026-12-26T18:40:00+09:00",
-          "latest": "2026-12-26T18:40:00+09:00",
-          "mention_count": 1,
-          "sources": [
-            "채널A"
-          ]
         },
         {
           "title": "매서운 강풍에 폭설까지…제주서 잇단 피해 신고",
@@ -758,9 +776,60 @@
       ]
     }
   ],
-  "total_articles": 235,
-  "total_issues": 117,
+  "total_articles": 251,
+  "total_issues": 124,
   "raw": [
+    {
+      "title": "시흥 아파트 화재, 홀로 있던 여고생 사망…주민 50여 명 대피",
+      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16310899",
+      "source": "톱스타뉴스",
+      "published": "2026-12-27T08:12:51+09:00"
+    },
+    {
+      "title": "60대 음주운전 사고…고창 폭설 속 4살 손녀 태우고 역주행, 3명 부상",
+      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16310897",
+      "source": "톱스타뉴스",
+      "published": "2026-12-27T08:09:37+09:00"
+    },
+    {
+      "title": "장윤기·제주항공 참사…끝나지 않은 책임 규명[해넘기는 현안]",
+      "link": "https://www.newsis.com/view/NISX20261225_0003924116",
+      "source": "뉴시스",
+      "published": "2026-12-27T08:04:00+09:00"
+    },
+    {
+      "title": "'한국여행중 화재사고' 호주청년 중태…관광객 재난통계는 전무",
+      "link": "https://www.yna.co.kr/view/AKR20261225040800004",
+      "source": "연합뉴스",
+      "published": "2026-12-27T08:00:05+09:00",
+      "summary": "호주에서 온 아로브 다우바델(17) 군은 그동안 고국에서 가족과 함께 보낸 크리스마스를 올해는 한국의 병원 중..."
+    },
+    {
+      "title": "'한국여행중 화재사고' 호주청년 중태…관광객 재난통계는 전무",
+      "link": "https://stock.mk.co.kr/news/view/1223844",
+      "source": "매일경제 마켓",
+      "published": "2026-12-27T08:00:05+09:00"
+    },
+    {
+      "title": "'여객기참사 2년' 안전불감증 그대로?…소방인력 부족, 충원 0명",
+      "link": "https://www.yna.co.kr/view/AKR20261226040500004",
+      "source": "연합뉴스",
+      "published": "2026-12-27T08:00:01+09:00"
+    },
+    {
+      "title": "중수청·경찰 '수사권 교통정리'…이첩 사건 공적 인정도 추진",
+      "link": "https://www.newsis.com/view/NISX20261224_0003923775",
+      "source": "뉴시스",
+      "published": "2026-12-27T08:00:00+09:00",
+      "summary": "중대범죄수사청(중수청)과 경찰이 중대범죄 인지 통보 시점과 사건 이첩 거부 기준에 합의하면서 수사 관할을 둘러싼 기관 간 혼선이 줄어들지 주목된다. 수사 초기 단계부터 중수청에 통보하되 기존 수사 진행 상황을 고려해 경찰이 수사를 계속할 수 있는 기준을 마련한 것이다.…"
+    },
+    {
+      "title": "세무사 이어 관세사 수석도 'AI 부정행위' 의혹…경찰 수사 착수",
+      "link": "https://www.thepublic.kr/news/articleView.html?idxno=333266",
+      "source": "더퍼블릭",
+      "published": "2026-12-27T07:56:10+09:00",
+      "summary": "세무사 시험에 이어 올해 관세사 시험 수석 합격자도 인공지능(AI)을 활용한 부정행위 혐의로 경찰 수사를 받고 있다. 정부가 국가자격시험 응시자 8901명을 추가 검증 대상으로 분류하면서 관련 수사가 확대될 가능성도 제기된다.26일 업계 및 경찰 등에 따르면,"
+    },
     {
       "title": "성탄절 연휴 전남광주 최대 31㎝ 폭설…눈길 사고 잇따라",
       "link": "https://www.yna.co.kr/view/AKR20261227007700054",
@@ -778,6 +847,18 @@
       "link": "https://mhnse.com/news/articleView.html?idxno=1753826",
       "source": "MHN스포츠",
       "published": "2026-12-27T07:11:05+09:00"
+    },
+    {
+      "title": "수도권 최대 7㎝ 눈 예보…월요일 출근길 결빙 사고 우려",
+      "link": "https://www.jabon.co.kr/news/articleView.html?idxno=10578",
+      "source": "자본시장뉴스",
+      "published": "2026-12-27T07:00:00+09:00"
+    },
+    {
+      "title": "2026 스포츠 결산…WBC 8강에 웃은 야구, 월드컵 참사에 운 축구[스한 위클리]",
+      "link": "https://sports.hankooki.com/news/articleView.html?idxno=6945778",
+      "source": "스포츠한국",
+      "published": "2026-12-27T06:30:00+09:00"
     },
     {
       "title": "강북구도시관리공단, 겨울철 화재 예방 긴급 점검회의 개최",
@@ -818,7 +899,7 @@
     },
     {
       "title": "가주 음주운전 혈중알코올농도 기준 낮추나",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95MVEwLW91SEVoUnZudnB6a0ozWnJiQk1UZkZpUzY5S2hvckpNbmNVUDFWNDNMQzRPYzJvZm9EaExNNHBwQlBvQk1jaXJwMUF2dTRxTVVieC1talFYSlhXeTl4RUlSVC1WeDdSN2pPdHFycnV0RVE?oc=5",
+      "link": "https://chosundaily.com/bbs/board.php?bo_table=hotclick&wr_id=36966",
       "source": "미주조선일보",
       "published": "2026-12-27T02:37:15+09:00"
     },
@@ -833,6 +914,12 @@
       "link": "https://www.kdsn.co.kr/news/article.html?no=49982",
       "source": "한국재난안전뉴스",
       "published": "2026-12-27T01:59:36+09:00"
+    },
+    {
+      "title": "민형배 시장, 27개 시군구에 화재예방·한파대응 긴급서한",
+      "link": "https://mokpotimes.com/news/articleView.html?idxno=180027",
+      "source": "목포타임즈",
+      "published": "2026-12-27T01:59:00+09:00"
     },
     {
       "title": "집에 홀로 있던 여고생 참변…시흥 아파트 6층서 화재, 주민 50여 명 대피",
@@ -886,9 +973,10 @@
     },
     {
       "title": "이현이 “검사 남동생이 돈 빌려달라고 하면? 보이스피싱 의심부터‥” (동치미)",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5MNnFPbmQ2STdjeFBZdGxLVGl1Unl2d2lOaHl4MnE4dTB2MEhsVDJZQXF5U0R4ak5zQk0ta0FacDNZOV9XYUZnWlR4MUxpTVpFN0Rkbmg5UW1qLXpDcnhndWxaN0NyYmJRTEJDTGtCMTJYeW56QXVZY1dtVQ?oc=5",
+      "link": "https://www.newsen.com/news_view.php?uid=202612262351501710&code=100100",
       "source": "뉴스엔",
-      "published": "2026-12-26T23:52:09+09:00"
+      "published": "2026-12-26T23:52:09+09:00",
+      "summary": "�� �����̰� �˻� ������ ���� �����޶�� �ϸ� ���̽��ǽ̺��� �ǽ��Ѵٰ� ���ߴ�. 12�� 26�� ��۵� MBN ����Ǯ�̼� ��ġ�̡������� ���������� ���ŷ� �ϴ� �� �ƴϴ�?�� ����¾����…"
     },
     {
       "title": "경찰 오토바이 140대가 클린트 이스트우드 장례식 호위? 영상 역추적해 보니",
@@ -907,7 +995,8 @@
       "title": "전남광주특별시. 장흥 주택 화재 계기 27개 시·군·구에 화재취약시설 선제적 안전관리",
       "link": "http://www.policenews24.co.kr/news/articleView.html?idxno=24260",
       "source": "경찰뉴스24",
-      "published": "2026-12-26T23:38:11+09:00"
+      "published": "2026-12-26T23:38:11+09:00",
+      "summary": "민형배 전남광주특별시장은 지난 25일 장흥군 주택 화재로 어린 삼남매가 목숨을 잃는 안타까운 사고가 발생한 것과 관련해 26일 27개 시·군·구에 긴급 서한문을 보내 겨울철 화재 예방과 시민 안전 확보를 위한 선제적 대응을 지시했다.민 시장은 서한문에서 “성탄절인 어제…"
     },
     {
       "title": "경기도 남양주에서 산불 발생",
@@ -988,9 +1077,10 @@
     },
     {
       "title": "잇따른 '술타기'에 집행유예...처벌 실효성 논란",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1DT0FSb0lwMVdUY0pkUHhQaVFiOXU0M1o2SVdDZWtVTFB3RUJnb3pIWDdnV3NQR2FLdjNPQ3NhUVl6MGVvYk1GV25mWE5QLW9lTHlUOHV3Q3Q0NTRwQ0YwQUJ2QzZ1QTEyQ2hoWThSWQ?oc=5",
+      "link": "https://www.ytn.co.kr/_cs/_ln_0115_202612262215482571_005.html",
       "source": "YTN",
-      "published": "2026-12-26T22:15:00+09:00"
+      "published": "2026-12-26T22:15:00+09:00",
+      "summary": "부산, 음주운전 신고 당하자 소주 '벌컥'…집유 2년 / 청주서도 음주운전 뒤 소주 한 병…집행유예 2년 / '술타기'에 집행유예 잇따르면서 처벌 실효성 논란"
     },
     {
       "title": "해양경찰청. 유조선 디엘 엠버호 충돌 기름 유출 사고 관련 방제 대응",
@@ -1009,6 +1099,12 @@
       "link": "https://www.ngonews.kr/news/articleView.html?idxno=247163",
       "source": "한국NGO신문",
       "published": "2026-12-26T21:53:15+09:00"
+    },
+    {
+      "title": "자녀 태운 30대 여성 만취운전, 1월 홍성 이어 대전서 26일 밤 또 일어나",
+      "link": "https://www.e-sejong.co.kr/news/articleView.html?idxno=14946",
+      "source": "이세종경제",
+      "published": "2026-12-26T21:35:34+09:00"
     },
     {
       "title": "제주항공 참사 2년…유가족 \"진상규명은 국가의 책무\"",
@@ -1037,7 +1133,7 @@
     },
     {
       "title": "철거하고 또 철거해도…중국·미얀마·태국, 보이스피싱 용의자 478명 체포",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9lMUx5eUpWNGo5Um1HTnBWYmJoRWdGS3B4bXNOem5qeVNQcVR6MkhCck9rNjMwd2hpeUJ3LW8zSkNaMkZRelZnOUpXa2p1TGtrUExsQ3A1UmZaOF9aX3BlSVFTZ1NZUQ?oc=5",
+      "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748879",
       "source": "KBS 뉴스",
       "published": "2026-12-26T21:18:00+09:00"
     },
@@ -1091,9 +1187,10 @@
     },
     {
       "title": "음주운전 사고 위험운전치사상, 성립 기준은?",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE13X0w1ZHNZdXlOVHdVWWhtNHZRdDU5aTVIUGRiR3pVSUVRN0xGLUhna3dkbVZvclFqT3dzOGh1UGxwM3ZxaERjVFpYcGRCZ0U?oc=5",
+      "link": "https://www.lawtalk.co.kr/posts/233338",
       "source": "로톡",
-      "published": "2026-12-26T20:20:05+09:00"
+      "published": "2026-12-26T20:20:05+09:00",
+      "summary": "윤태중 변호사(법무법인 태신)가 쓴 음주/무면허 법률가이드입니다. 술을 마시고 운전하다 사람을 다치게 하면 보통의 교통사고처리 특례법이 아니라 특정범죄 가중처벌 등에 관한 법률상 위험운전치사상죄가 문제됩니다."
     },
     {
       "title": "제주항공 참사 2주기 앞두고 열린 시민추모대회",
@@ -1109,9 +1206,10 @@
     },
     {
       "title": "거꾸로 뒤집힌 SUV…음주운전한 엄마 곁엔 3·5세 자녀",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOHpIUDAxMmxQcktqMEtFNHI5ckZiVEc0QWxxaDBTdWNaZjQ2MTZINUp4REVKcnA1RmdKX0JnUlplV1hIMWJZTFNFcUNNRndZRmw1WTdJcUo1aXBTSjhxRWdVS1FIdG44enB4YXBOTkxCUVZZMXZ5WFdpeTZ3NnhpWA?oc=5",
+      "link": "https://www.edaily.co.kr/News/Read?newsId=01469446645682456&mediaCodeNo=257",
       "source": "이데일리",
-      "published": "2026-12-26T20:06:01+09:00"
+      "published": "2026-12-26T20:06:01+09:00",
+      "summary": "어린 자녀 2명을 태운 채 음주운전을 하다 택시를 들이받은 30대 여성이 경찰에 입건됐다. 음주운전 사고 현장. (사진=연합뉴스)26일 대전경찰과 소방 당국에 따르면 이날 오전 0시45분께 대전 중구 서대전역네거리에서 30대 여성 A씨가 몰던 스포츠유틸리티차량(SU..…"
     },
     {
       "title": "울릉서 20대 신규 공무원 숨진 채 발견…경찰 수사",
@@ -1225,13 +1323,14 @@
     },
     {
       "title": "3살·5살 자녀 태운 채 만취 운전…6명 이송",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1acXNUTC1yTU1JMjhIX1JQbFg1Ymo1YTB3TGNMVVhKQkdiOUxGTVY1LWhxMUlobzh0LXg4VWctS3d2OHllYWcwb0txb3N2NmllY2hXbW9fNFU1c3VRRGfSAWNBVV95cUxPOE00M29GX2NLM3pUREVweUM1QXFWQmZ4ZnY2ejR4NU96V2tXZjJMdFVhLU9xaHhBN1dqclNEQnJpN1ZuRklFS2YzTFBBd3lrT09Bc0swd0xEUkVUcDhPOEJfbE0?oc=5",
+      "link": "https://ichannela.com/news/detail/000000566288.do",
       "source": "채널A",
-      "published": "2026-12-26T18:40:00+09:00"
+      "published": "2026-12-26T18:40:00+09:00",
+      "summary": "3살, 5살 자녀를 태우고 차를 몰다 사고를 낸 30대 여성이 경찰에 붙잡혔습니다. 만취 상태, 음주운전이었습니다. 신호 대기 중이던 택시를 들이받은 뒤에야 멈췄는데 차량이 뒤집어 엎어졌고, 아이들까지 6명이나..."
     },
     {
       "title": "3살·5살 두 아들 태우고 음주운전…택시 들이받고 SUV 전복, 6명 부상",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1zekRYeFREdGowRDZlT1ZaWVpOcUgwZnh1OWRJMHREVVNJdnFFZE1TTTQya2daSDFyNHk2aHRmV3ZBbExHMkhUVE9DTVcwWGkxZ0hXX2JZcE43NFl2TGhwSjdqYi14LXFiZXdFZVlB?oc=5",
+      "link": "https://www.daily25news.com/news/articleView.html?idxno=10824",
       "source": "데일리25",
       "published": "2026-12-26T18:35:00+09:00"
     },
@@ -1398,13 +1497,13 @@
     },
     {
       "title": "아이 2명 태운 엄마 음주사고...눈길에 4시간 고립도",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Td2FrWU15NkI5Z29YQWxHaWRWVFdQQ016MFYyMFcwbE5VU3ExakxPY2NRVldITlZlUjZKb05wZ3NOWG9idFNUX0dORDJKM2xpaXNBd0ZialE2VW83QnMzbnlVbHhLZ3FxX2Z4UHJJdw?oc=5",
+      "link": "https://www.ytn.co.kr/_cs/_ln_0103_202612261702092379_005.html",
       "source": "YTN",
       "published": "2026-12-26T17:02:00+09:00"
     },
     {
       "title": "순창 순화파출소, 보이스피싱 예방 위해 금융기관과 단톡방 개설 ‘화제’",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9VdTNCMG9aRUdDV00tamtqZFdmSC1VMHNwbkk3WEY1NjYyd1VFVjRHRXFRcGx0bUphWHhmamRpTTh5ZDZrTm4tWk9qRjFZcER3TWdQaHBSRkt1bnRJajE2OVFfZmRhbTNpY2Jz?oc=5",
+      "link": "https://www.domin.co.kr/news/articleView.html?idxno=1579904",
       "source": "전북도민일보",
       "published": "2026-12-26T17:01:00+09:00"
     },
@@ -1477,7 +1576,7 @@
     },
     {
       "title": "올해 음주운전 적발 줄었지만 만취 운전 비중은 6년 내 최고",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBjRGlRQjdHWGJIWDBBNmlvWWZSTTJ6bkxCaWFXVzBiYXlvM1UtLXI0SW5UNWtJSU5kTjBLZThRbmt5LTItQjM3ek5mQzF0alBTQlhBVE1oeDFIUktncEE3SDR3N2Z1dzVwQ1ZGTmpn?oc=5",
+      "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548368",
       "source": "OBS경인TV",
       "published": "2026-12-26T16:33:11+09:00"
     },
@@ -1540,7 +1639,7 @@
     },
     {
       "title": "'크리스마스 밤 음주운전 추돌 사고' 20대 남성 입건",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9PN1dJaG5JeW1nWFN5cHhRYmRhYWJ2cEp3NkVwT1FPWmF5YTFZTjBoT0VlWmdla2M2c29LWVkzakZTRWNvYnZIRUJheDlLR1o2S19Sb05lZG5vV0RjOTlxMkoxZkJ6R1pEa3dBRE1B?oc=5",
+      "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548377",
       "source": "OBS경인TV",
       "published": "2026-12-26T15:53:05+09:00"
     },
@@ -1552,7 +1651,7 @@
     },
     {
       "title": "음주운전 신고 당하자 술타기 한 50대…징역형 집유",
-      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQOUp3WjNkSHJFdGszUTZncnRERHNRa0s0Q3I3aDR2c0dVMEY3Ul9JRzluVFpCckJrZjlMbkVBSGdEYzZ0QXhyUmJrN1Q4cnNPLW1oSjlTc1EwSzNLNWtKemVXdnRWeXYzT3ZTcmxYOUpwMUhDT2dYWGdwOWk0S2ZRcDJvakdJZUZJSHpOdXQtTDJZZGEwRXI1bmlQamh2bHUxMVdTcWd5aW1abG9IQVpkUHRIclNqUGNOZm15RWNYbzZrTGRjM2JrbV9GekxFOHJtamhpRGZjek1HSFdJQWNSRmNsaHN1dHd2NWwzM2VlNHFRdWN5dVZBWW1mRmlMUDZEWW84?oc=5",
+      "link": "https://www.dailian.co.kr/news/view/1732158/%EC%9D%8C%EC%A3%BC%EC%9A%B4%EC%A0%84-%EC%8B%A0%EA%B3%A0-%EB%8B%B9%ED%95%98%EC%9E%90-%EC%88%A0%ED%83%80%EA%B8%B0-%ED%95%9C-50-2026",
       "source": "데일리안",
       "published": "2026-12-26T15:50:00+09:00"
     },
@@ -1625,7 +1724,7 @@
     },
     {
       "title": "어린 자녀 2명 태우고 음주 운전 사고…30대 여성 입건",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCeDZXZmJUV3dHUkRiNk1kZm5nOGdVbFdJRElHeFprWUx1LVpLM2RoQ2R1UWZFMXA3a0NjYzZfaXZUSGphaHBCODFlZnlnekVhcjFLNFpSenhrV3JvcmZlcNIBeEFVX3lxTFAybkVOblp4aGZPT2ZDeTVnVjN4V210ZkFwLXVTcnJVZ0lJbjc4U0RRamRSSnZXYUlHckhWUVBtTDViUWpxMnFHWmZ1MWF3N2pVRjBscDFtWXB6eDQ4MWtnTWVDQXd5Y1M2bzA3amM1Z2tYaHVqSE1oYg?oc=5",
+      "link": "https://www.newsis.com/view/NISX20261226_0003924363",
       "source": "뉴시스",
       "published": "2026-12-26T15:21:41+09:00"
     },
@@ -1637,7 +1736,7 @@
     },
     {
       "title": "어린 자녀 2명 태우고 음주운전한 30대 엄마… 택시 들이받고 차량 전복",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lT3FmdTgwbGRxaUwwUUtuSFJXQXZPUVQwX1dKYzZKQzk0eFo0b3FEanBZUS1BbVlmYzNqVWZqcnNxSHFxb2dLaHVHNzl4T1BqcmN3LWZn?oc=5",
+      "link": "https://www.wikitree.co.kr/articles/1186554",
       "source": "위키트리",
       "published": "2026-12-26T15:19:00+09:00"
     },
@@ -1680,13 +1779,13 @@
     },
     {
       "title": "[속보] 어린 자녀 2명 태우고 음주운전한 30대 女…택시 들이받고 전도",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5zS0Zmbm1ZLTJTRGRaMV94bDVYZzBodUROUUUyd05EbUlWYWo3cDcxMTIxLVdZSVRueWNzMWVxNWJwZFBOcW9ZWTYxWE9GV2lEWFQtMmNpWVlaLUVyU2RralJNaXNEdVhQYUpPLTg2YS1XZldmQVItd1lvaw?oc=5",
+      "link": "https://www.seoul.co.kr/news/society/accident/2026/12/26/20261226500021",
       "source": "서울신문",
       "published": "2026-12-26T15:05:00+09:00"
     },
     {
       "title": "3·5세 자녀 태우고 음주운전한 30대 여성…택시 들이받아 6명 부상",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1keXhWb3NBTjN5VnRBTWhSaTBCckRVT2dUdkRkMG9yQXRPbm45bXpheHNGQm1ROGlySHFMbFZnSmw0UjB2aVpwcnVDRXE1NmxRZnlqa0RJVWxLR3JITjNZaVlCWmpQcGNIWGtV?oc=5",
+      "link": "https://www.segye.com/newsView/20261226503203?OutUrl=google",
       "source": "세계일보",
       "published": "2026-12-26T15:01:11+09:00"
     },
@@ -1717,13 +1816,13 @@
     },
     {
       "title": "어린 자녀 2명 태우고 음주운전한 母…택시 들이받아 6명 부상",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBHbDctSjFkNHN6MzZFdnRrY2lUbDZ4d09oOWVrNlAxdENvOHRpUEFYWVNueG1PZGx4MDVJUlVZcjBEbTNhbUtaMlNRWmJFbzhsTnR6Nk1SZUpuRWdLUUdRczZB?oc=5",
+      "link": "https://www.koreadaily.com/article/20261225214648147",
       "source": "미주중앙일보",
       "published": "2026-12-26T14:46:00+09:00"
     },
     {
       "title": "대전 음주운전 30대 여성, 3세·5세 아들 태우고 택시 추돌…SUV 전복·6명 부상",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5TNWZWLTdxZVpLa3VvYXRCWkN5ZndOSURuLVg0S3I1Z3N3M0NVWWVnUW5rZGx3aDUzQnpIUE00MXo0WTVQaTVEeFJJNGZoY2xiOVBUMzU0cEZ6djRJM3Fhd2ZNZHJCaGJWR0Z0dEoyRWJKQQ?oc=5",
+      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309906",
       "source": "톱스타뉴스",
       "published": "2026-12-26T14:44:43+09:00"
     },
@@ -1735,7 +1834,7 @@
     },
     {
       "title": "[속보] 어린 자녀 2명 태우고 음주운전한 엄마…택시 들이받아 6명 부상",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWDJHdmhSX2Y4M2JNbXlCVU54YzJwUjBlZnpmUkRObzJiUnRJeVdrNmQ3U3ZucGw3MExncmJtTEVmVFNLeGdFaEVNcC1aS25Ib1NEWjZqclFsSjQzcHp1a1NTeXpFTkEyWm5Gd013OEFkWkI0WFIweXFpN2VfanMwWkJtMmFVZW8zV0Q4?oc=5",
+      "link": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=00&key=20261226.99099008630",
       "source": "국제신문",
       "published": "2026-12-26T14:37:00+09:00"
     },
@@ -1783,7 +1882,7 @@
     },
     {
       "title": "어린 자녀 2명 태우고 '만취운전' 30대 여성…택시 들이받고 6명 부상",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5NYkxfY3ZXQ1A2MjZHSzRVd0VRdDdmVmJNY3V3U2FmZmxia3hGb1prNDV2UDB1azFHQTNxYjRSMzBiTVVZWEtqNlJKa1hiWTNOYktFYlhqbm9MNzVUZjRTOGp3?oc=5",
+      "link": "https://news.ikbc.co.kr/article/view/kbc202612260019",
       "source": "KBC광주방송",
       "published": "2026-12-26T14:05:35+09:00"
     },
@@ -1820,7 +1919,7 @@
     },
     {
       "title": "미얀마 등과 공조로 中 온라인 사기범 대거 체포",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5vWnQ0Rk1UNXFDN2hpRW12U2FzaTNLSW1VSk1wTHQ0Zm42MGJNOFcwczN0WC1TcGxyZ05VQ2VMZl9nVVE0YjZyeFh5UEhwZVNvRlNuZVJXbFRrMEtFaWQ0SWpiWGlKdGxTbnpTOWtR?oc=5",
+      "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261226010010375",
       "source": "아시아투데이",
       "published": "2026-12-26T13:53:43+09:00"
     },
@@ -1943,7 +2042,7 @@
     },
     {
       "title": "무면허 음주사고 뒤 소주 한 병 ‘원샷’…‘술타기’ 30대, 징역형 집행유예",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2THhCcEVrWElpbkZsbFNvc1lOSUIxV3dxUTVkZVd5ZDlKZndVVzgtaHhDb3IxSWdYYWNxeWNYeVR2bm81bndZakkxX09fQUtxdy16SmUwcUxld0E?oc=5",
+      "link": "https://www.kyeonggi.com/article/20261226580034",
       "source": "경기일보",
       "published": "2026-12-26T12:32:09+09:00"
     },
@@ -1981,9 +2080,10 @@
     },
     {
       "title": "3세·5세 자녀 태운 채 음주운전 30대 엄마...택시 추돌 후, 5명 부상",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5oRDlXbDVFZTNUcHFudGNkcWJGLUtldlBFQnRRejR3TG9HaFhUaE53NmI3NTJwZGtLdDlEVkotbGFFXzRMX01rT0o2LXVvOFBNTHptOWFzLXBFaWFp?oc=5",
+      "link": "https://www.newspim.com/news/view/20261226000041",
       "source": "뉴스핌",
-      "published": "2026-12-26T11:43:00+09:00"
+      "published": "2026-12-26T11:43:00+09:00",
+      "summary": "26일 새벽 술을 마신 30대 여성이 두 자녀를 태운 채 운전하다 신호대기 중이던 택사를 들이받고 차량이 뒤집히는 사고를 냈다.이날 오전 0시 47분쯤 대전 중구 오류동 서대전역네거리에서 음주운전을 하다 신호대기 중이던 택시를"
     },
     {
       "title": "교통사고 조력 시점, 가해자는 조사 전·피해자는 장해 확정 후",
@@ -2025,15 +2125,16 @@
     },
     {
       "title": "中·미얀마·태국 \"온라인사기 용의자 478명 체포\"",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0NFdGbXFFRU16RUx3ZERQNHhBSGxBUzhhNXJSNEhieVpDSGsyenJRb2pYZ2huOHk1Z2pNUm5icnVDSlVMNG44cC1TR193QVR1VVBhczJkdWU5UXFwM2FfaWRLc2I1ZDQ?oc=5",
+      "link": "https://www.yonhapnewstv.co.kr/news/AKR20261226111506o9P",
       "source": "연합뉴스TV",
       "published": "2026-12-26T11:15:00+09:00"
     },
     {
       "title": "中·미얀마·태국 공조로 보이스피싱·온라인 사기 용의자 478명 체포",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1pSGVLQUZXYS05dkpYa1NTWFZraFdIRmhNQmNfWjg3aDlkeFpqbVpVS1BKRlRGNjItbjA4Y3JOaHY2bmJVem8tMmpKZThfcWZQaFJwcnUwMGVhbzNZWEFmYlduNA?oc=5",
+      "link": "https://www.tfmedia.co.kr/news/article.html?no=210125",
       "source": "조세금융신문",
-      "published": "2026-12-26T11:14:20+09:00"
+      "published": "2026-12-26T11:14:20+09:00",
+      "summary": "중국, 미얀마, 태국 경찰이 최근 합동작전을 펼쳐 미얀마 미야와디 지역의 보이스피싱 및 온라인 사기 연루 용의자 478명을 체포했다고 중국 관영 신화통신이 26일 보도했다. 신화통신 보도에 따르면 중국 공안부는 최근"
     },
     {
       "title": "시흥 공장 화재, 대응 1단계 32분 만에 해제…86분 만에 초진·인명피해 없어",
@@ -2081,7 +2182,7 @@
     },
     {
       "title": "음주운전 신고 당하자 소주 벌컥...'술타기' 30대 집유",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4zSlNDZGE4SWg5WDF2RHJwLThwNjBpcW5nZkhiX0FUdzJ4RUtJdllYOGdDQ0xiSHROem9ic3hpRHlJUU9pbE5SYlBWV3hKZDZ0U2ZaNW1veFd4RVNEZWNPRzF4LXlpbmNwa20waU4wcw?oc=5",
+      "link": "https://www.ytn.co.kr/_cs/_ln_0115_202612261034457186_005.html",
       "source": "YTN",
       "published": "2026-12-26T10:34:00+09:00"
     },
@@ -2105,7 +2206,7 @@
     },
     {
       "title": "[속보]음주운전 3번째 신고당하자 소주 1병 '벌컥' 50대 징역형의 집유",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9zUDBKdHozRXdXbFpYRXBmV3YyVUlNOG4tUzB4ZEZaamo2cFNJRm5lWDEzbWZwMFh6azJYaXZ1WFJ3Tm9OT1pFRnVZdmVfSlREYzRmakNaVUFlRUVnc0RlTE8xXzhZdThleE9aSDJVVdIBc0FVX3lxTE9XU1UzRzJ3NEowaEJOWFVjZVZKTkJPbXBJcW1PVmZONElSamZEdWRqZE1oV3ZhNnZiTUdyakN4UlJJdGxjSnpVLWZ0dHVrQnFYSHl0NTdqVXJpdHJLUlZmUFdvZ3p0LWdzQUhjUnJSdUhXam8?oc=5",
+      "link": "https://www.daejonilbo.com/news/articleView.html?idxno=2323130",
       "source": "대전일보",
       "published": "2026-12-26T10:24:00+09:00"
     },
@@ -2116,8 +2217,14 @@
       "published": "2026-12-26T10:20:00+09:00"
     },
     {
+      "title": "음주운전 3번째…신고당하자 편의점 뛰어 들어가 소주 1병 들이킨 50대 ‘집유’",
+      "link": "https://www.seoul.co.kr/news/society/law/2026/12/26/20261226500012",
+      "source": "서울신문",
+      "published": "2026-12-26T10:08:43+09:00"
+    },
+    {
       "title": "수상한 금융거래 놓치지 않았다…이천 마장농협, 보이스피싱 피해 예방",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5CVEtTX2lIN1B4Y3BoUGw5WldXUm9HX2pucEp3LXlyVkRORU1GWUd3U0JLMHZsaUZyQzRlV1NVMHUwbEtaTUVfRVB6V3VGRm00cEN0cmVRVGdZT0hlUDJUUmFaQkwwT1ZfcGFR?oc=5",
+      "link": "http://www.hanaronews.kr/news/articleView.html?idxno=112517",
       "source": "팔당유역신문",
       "published": "2026-12-26T10:02:10+09:00"
     },
@@ -2132,6 +2239,13 @@
       "link": "https://www.sijung.co.kr/news/articleView.html?idxno=444676",
       "source": "시정일보",
       "published": "2026-12-26T10:00:00+09:00"
+    },
+    {
+      "title": "음주운전 신고 위기에 편의점서 '술타기'…50대 징역형 집유",
+      "link": "https://www.news1.kr/local/sejong-chungbuk/6398331",
+      "source": "뉴스1",
+      "published": "2026-12-26T10:00:00+09:00",
+      "summary": "음주 신고로 적발될 위기에 처하자 편의점에서 술을 마셔 측정을 방해한 50대가 징역형의 집행유예를 선고받았다.청주지법 형사3단독(판사 지윤섭)은 도로교통법 위반 …"
     },
     {
       "title": "'음주운전' 약식기소 처분 고경표, '대탈출'에서도 완전히 종적 감췄다",
@@ -2149,25 +2263,25 @@
     },
     {
       "title": "“어디서 들은 건 있어서”…음주운전 신고당한 30대, 바로 소주 ‘벌컥’",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9QYjJiX3VlTTJfUWJud0ZiWWpMaGZ3bDgyR2VJdDA1c2ZvNkN4OVdWUzlNMlZ2MmVyOFpaS3lrZW44ZGJGbWFWVGJtR1ZBZlJheDRGTg?oc=5",
+      "link": "https://www.mk.co.kr/news/society/12243121",
       "source": "매일경제",
       "published": "2026-12-26T09:31:46+09:00"
     },
     {
       "title": "음주 측정 방해 위해 또 술 마신 30대 징역형",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GWF93aHlyUjdXOEFLcEExc0RGQlJXTHBZU3BFaUNIYXk3S01QSEFNUU5WbFVSSDAzb2lBZ0VObGdIYWhQc0pGWjExbGktQkVVNjhrWjI3Q3B1YzNCV08wQg?oc=5",
+      "link": "https://www.ikbc.co.kr/article/view/kbc202612260009",
       "source": "KBC광주방송",
       "published": "2026-12-26T09:28:12+09:00"
     },
     {
       "title": "[생활TIP] 가족 목소리로 걸려온 급한 전화, AI 복제일 수 있다…끊고 확인하는 법",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9KeE81ZnV0T3RnQmhtTldNTWFCU1ptTVZlWmR3akJCZjJFWkltdkpBaFdqNHBJcDJwVTJvbGpmRlpBMTJsSmYzV2dlY0hiMmtkUE5yOXhRSTVaMGlEUHM5amdDcE0?oc=5",
+      "link": "https://welaunch.kr/post/welaunch/3MRsnioGG8BwCP85z2hl",
       "source": "위런치",
       "published": "2026-12-26T09:27:57+09:00"
     },
     {
       "title": "음주운전 들킬라 소주 한 병 '원샷'…오토바이 사고 낸 30대 집유",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9VTW9iTmZqSDFLa1E0VXJxN0hIeTNTbGhEZHpzak1qMUU1bU1RdjBpcGNON3A4ZUpTaFdyYVE2NWlVdWRSV1o1NVpmQUhWUUw4QzdsTUhqOV9CNFl1bG5KUFloekVBWnJ2S2440gFwQVVfeXFMUDlsRHIxTnMtQmJRSzQ1MkRBU1pGbFo3cWUzV3lNOVZwNHBFTjgxV3Q4aTUzdWRtejNXanVzTEhHOWQ1aXVRUVlnUld5VXhZeGhHMXRLMzd2N1BYeUc1SDdONWRRN3dyVlczQWFxQXFvSQ?oc=5",
+      "link": "https://www.mt.co.kr/society/2026/12/26/2026122609112955071",
       "source": "머니투데이",
       "published": "2026-12-26T09:27:13+09:00"
     },
@@ -2185,8 +2299,15 @@
       "published": "2026-12-26T09:15:17+09:00"
     },
     {
+      "title": "가주 음주운전 기준 0.08%→0.05% 강화 추진",
+      "link": "https://www.heraldk.com/article/2026122609130225214",
+      "source": "헤럴드경제 미주판",
+      "published": "2026-12-26T09:13:00+09:00",
+      "summary": "WE HERALD!, 헤럴드경제는 모바일 시대를 선도하는 종합일간경제 매체입니다."
+    },
+    {
       "title": "보이스피싱 의심하고도 8억원대 수표 받은 수거책 1심 실형",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBIcG93dHgxbDRVNy1lV3R4eDFmTWFCQ3MwMVRuV004WjZMNEdkdXdTRlRTb3NfS05kdzFGVU94ZXBralVBMnVpdzZyNUVCLXF2Y0w4QXVDV3JpWUNTcFNpdw?oc=5",
+      "link": "https://www.asiae.co.kr/article/2026122522521874793",
       "source": "아시아경제",
       "published": "2026-12-26T09:00:00+09:00"
     },
@@ -2198,9 +2319,16 @@
     },
     {
       "title": "오산서 20대 음주운전 사고…차량 5대 피해",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrcjJteDY0dHNReFlVUUpGSEZFLW84NWduMk9VRkxKZlQ0cGdwaEdQNDg5bWYtbnJyejVNWHlJSVpoYmNaRTljc3BxZWVDbW1mblFwdWpfamNjVTlheTA2VS1sUDZwRkFnNGc?oc=5",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910250",
       "source": "SBS 뉴스",
       "published": "2026-12-26T08:48:22+09:00"
+    },
+    {
+      "title": "오산서 20대 음주운전 사고…차량 5대 피해",
+      "link": "https://news.sbs.co.kr/amp/news.amp?news_id=N1008910250",
+      "source": "news.sbs.co.kr",
+      "published": "2026-12-26T08:48:00+09:00",
+      "summary": "A 씨는 어젯밤 11시 40분쯤, 오산시청 앞 신호등 없는 사거리에서 만취 상태로 자신의 모하비 차량을 운전해 직진하다가 좌회전하던 아반떼 차량을 들이받은 혐의를 받고 있습니다."
     },
     {
       "title": "성탄절 세 남매 앗아간 장흥 주택 화재…경찰·소방 합동감식",
