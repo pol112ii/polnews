@@ -1,0 +1,3737 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T03:04:21.549112+09:00",
+  "topic": {
+    "id": "stock",
+    "label": "주식",
+    "emoji": "📈",
+    "title": "주식·증시 기사 스크랩"
+  },
+  "weather": {
+    "location": "서울",
+    "days": [
+      {
+        "date": "2027-01-02",
+        "min": -9,
+        "max": -4,
+        "emoji": "☁️"
+      },
+      {
+        "date": "2027-01-03",
+        "min": -10,
+        "max": -2,
+        "emoji": "☁️"
+      },
+      {
+        "date": "2027-01-04",
+        "min": -5,
+        "max": -1,
+        "emoji": "🌨️"
+      }
+    ]
+  },
+  "top_issues": [
+    {
+      "title": "산타 없이 끝난 올해 뉴욕증시…나흘연속 하락(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20270101011651072",
+      "source": "연합뉴스",
+      "published": "2027-01-01T07:29:47+09:00",
+      "latest": "2027-01-01T10:46:00+09:00",
+      "mention_count": 8,
+      "sources": [
+        "연합뉴스",
+        "Chosunbiz",
+        "KBS 뉴스",
+        "서울경제TV",
+        "연합뉴스TV",
+        "SBS Biz",
+        "매일경제",
+        "전자신문"
+      ],
+      "summary": "김연숙 특파원 = 올해 마지막 거래일인 31일(현지시간) 미국 뉴욕증시 주요 지수가 4거래일 연속 하락 마감했다."
+    },
+    {
+      "title": "롤러코스피에 증권사 실적도 '출렁'…올해도 순익 24% 급감 전망",
+      "link": "https://stock.mk.co.kr/news/view/1226486",
+      "source": "매일경제 마켓",
+      "published": "2027-01-01T06:10:00+09:00",
+      "latest": "2027-01-01T15:04:00+09:00",
+      "mention_count": 4,
+      "sources": [
+        "매일경제 마켓",
+        "연합뉴스",
+        "뉴스로드",
+        "SBS Biz"
+      ]
+    },
+    {
+      "title": "뉴욕증시, 2026년 마지막 거래일 일제히 하락…AI 투자 우려에 기술주 휘청",
+      "link": "https://www.jemin.com/news/articleView.html?idxno=856652",
+      "source": "제민일보",
+      "published": "2027-01-01T06:13:05+09:00",
+      "latest": "2027-01-01T13:33:57+09:00",
+      "mention_count": 4,
+      "sources": [
+        "제민일보",
+        "파이낸스투데이",
+        "투데이신문",
+        "M이코노미뉴스"
+      ],
+      "summary": "미국 뉴욕증시가 2026년 마지막 거래일을 하락세로 마무리했다. 인공지능(AI) 산업의 투자비용 증가와 통화긴축 장기화에 대한 경계심이 확산된 가운데 중동 지역의 지정학적 불확실성까지 겹치면서 위험자산 선호 심리가 위축됐다.31일 마켓워치가 공개한 팩트셋의 잠정 마감…"
+    },
+    {
+      "title": "[신년특집] 코스피 9300 다시 갈까…2027년 한국 증시를 좌우할 6대 핵심 변수",
+      "link": "https://www.daily25news.com/news/articleView.html?idxno=11145",
+      "source": "데일리25",
+      "published": "2027-01-01T05:13:44+09:00",
+      "latest": "2027-01-01T21:58:21+09:00",
+      "mention_count": 3,
+      "sources": [
+        "데일리25",
+        "조세일보",
+        "강릉뉴스"
+      ],
+      "summary": "2027년 새해가 밝았다. 사상 처음 코스피 9000시대를 열었다가 반년 만에 5000선까지 밀려난 한국 증시는 올해 다시 상승 동력을 확보할 수 있을까.지난해"
+    },
+    {
+      "title": "유럽증시, 2년 연속 뉴욕 눌렀다…\"AI 영향 덜 받아\"",
+      "link": "https://www.yna.co.kr/view/AKR20270101033500009",
+      "source": "연합뉴스",
+      "published": "2027-01-01T10:46:18+09:00",
+      "latest": "2027-01-01T19:17:09+09:00",
+      "mention_count": 3,
+      "sources": [
+        "연합뉴스",
+        "SBS 뉴스",
+        "ER 이코노믹리뷰"
+      ],
+      "summary": "지난해 유럽 증시가 채권시장 불안과 에너지 가격 급등, 지정학적 긴장 속에서도 인공지능(AI) 비중이 작다는 ..."
+    }
+  ],
+  "sections": [
+    {
+      "name": "시황",
+      "articles": [
+        {
+          "title": "뉴욕증시, 4일 연속 내림세로 2026년 마감…연간 성적 2022년 이후 가장 부진",
+          "link": "https://www.newspim.com/news/view/20270101000045",
+          "source": "뉴스핌",
+          "published": "2027-01-01T06:22:00+09:00",
+          "latest": "2027-01-01T07:00:00+09:00",
+          "mention_count": 3,
+          "sources": [
+            "뉴스핌",
+            "파이낸셜뉴스",
+            "경북매일"
+          ],
+          "summary": "김민정 특파원 = 미국 뉴욕증시에서 주요 지수가 2026년 마지막 거래일에 일제히 하락하며 한 해를 마쳤다. 인공지능(AI) 투자를 둘러싼 불확실성과 미 연방준비제도(Fed)의 긴축으로 요동친 한 해였다. 3대 지수의 연간 상승률은 2022년 이후 가장"
+        },
+        {
+          "title": "고용 지표가 2027년 초 미국 증시에 활력을 불어넣을 수 있다",
+          "link": "https://es.tradingview.com/news/reuters.com,2026:newsml_L4N4860YC:0/",
+          "source": "TradingView",
+          "published": "2027-01-01T06:53:16+09:00",
+          "latest": "2027-01-01T21:23:29+09:00",
+          "mention_count": 2,
+          "sources": [
+            "TradingView",
+            "토큰포스트"
+          ],
+          "summary": "Lewis Krauskopf미국 주식 투자자들은 노동 시장에 주목하며 새해를 맞이할 전망이다. 최신 고용 보고서는 경제 건전성에대한 근거를 제시할 뿐만 아니라 연방준비제도(Fed)의 금리 정책에도 영향을 미칠 가능성이 있다.지난주, 미국 주식시장에 있어 격동의 한 해가…"
+        },
+        {
+          "title": "외국인 232조원 매도에도 수급 변화…매도세 완화에 코스피 반등 기대",
+          "link": "https://www.sankyungtoday.com/news/articleView.html?idxno=65184",
+          "source": "산경투데이",
+          "published": "2027-01-01T15:43:09+09:00",
+          "latest": "2027-01-01T19:49:43+09:00",
+          "mention_count": 2,
+          "sources": [
+            "산경투데이",
+            "공감신문"
+          ],
+          "summary": "지난해 국내 증시에서 232조원 이상을 순매도한 외국인 투자자들의 매도 압력이 최근 들어 완화되고 있다.증권가에서는 외국인 수급 개선 여부가 올해 코스피 반등의 핵심 변수로 작용할 것으로 보고 있다.1일 한국거래소와 연합인포맥스에 따르면 지난해 외국인은 유"
+        },
+        {
+          "title": "새해 달라지는 증시 룰… 상폐 기준 개편·코스닥 승강제·배당 세제 손질",
+          "link": "https://biz.chosun.com/stock/stock_general/2027/01/01/CNXQPMWSDNHTDPB2E7BI7GXRFE/",
+          "source": "Chosunbiz",
+          "published": "2027-01-01T07:07:00+09:00",
+          "latest": "2027-01-01T16:05:57+09:00",
+          "mention_count": 2,
+          "sources": [
+            "Chosunbiz",
+            "서울STV뉴스"
+          ],
+          "summary": "새해 달라지는 증시 룰 상폐 기준 개편·코스닥 승강제·배당 세제 손질 흑자기업 상폐 부담 완화 시총 기준 상향 연기 코스닥 우량·일반기업, 세그먼트별 승강제 도입 자사주 소각도 주주환원 인정ISA·BDC 세제 혜택도"
+        },
+        {
+          "title": "“코스피 1만 시대 꿈꿨는데”…5100선으로 밀린 코스피, 올해는 웃을까",
+          "link": "https://stock.mk.co.kr/news/view/1226603",
+          "source": "매일경제 마켓",
+          "published": "2027-01-01T14:08:15+09:00",
+          "latest": "2027-01-01T14:08:15+09:00",
+          "mention_count": 2,
+          "sources": [
+            "매일경제 마켓",
+            "매일경제"
+          ]
+        },
+        {
+          "title": "2027년 코스피, 4000까지 밀리나 vs 9000 회복하나…‘극과 극’ 갈린 증권가 전망",
+          "link": "https://www.khan.co.kr/article/202701011116011",
+          "source": "경향신문",
+          "published": "2027-01-01T11:16:00+09:00",
+          "latest": "2027-01-01T12:45:00+09:00",
+          "mention_count": 2,
+          "sources": [
+            "경향신문",
+            "금융소비자뉴스"
+          ],
+          "summary": "국내 대표 증권사들은 2027년 코스피가 8000~9000선까지 반등할 여지가 있다고 봤다. 다올투자증권도 코스피가 하반기에 회복할 것으로 점쳤지만, 제시한 상단은 8곳 중 가장 낮았다. 다올투자증권은 상반기에는 코스피가 프랑스 대통령선거와 미국 부채한도 협상 등을 거…"
+        },
+        {
+          "title": "뉴욕증시, 중동·관세·고금리 악재에 30년 만에 최악 연말 마감",
+          "link": "https://www.sankyungtoday.com/news/articleView.html?idxno=65170",
+          "source": "산경투데이",
+          "published": "2027-01-01T09:08:25+09:00",
+          "latest": "2027-01-01T10:05:16+09:00",
+          "mention_count": 2,
+          "sources": [
+            "산경투데이",
+            "프라임경제"
+          ],
+          "summary": "미국 뉴욕증시가 2026년 마지막 거래일인 31일(현지시간) 중동발 지정학적 불안과 관세 충격, 국채금리 상승 여파로 4거래일 연속 하락했다.이날 뉴욕증시에서 다우존스30산업평균지수는 전 거래일보다 441.73포인트(0.88%) 하락한 49,520.78에"
+        },
+        {
+          "title": "[증시 헤드라인] 새해 벽두부터 증시 비상등…美 이란 재공습 우려에 유가 7% 급등·국채금리 5.2%",
+          "link": "https://www.daily25news.com/news/articleView.html?idxno=11153",
+          "source": "데일리25",
+          "published": "2027-01-01T06:54:25+09:00",
+          "latest": "2027-01-01T08:54:10+09:00",
+          "mention_count": 2,
+          "sources": [
+            "데일리25",
+            "스페셜경제"
+          ],
+          "summary": "2027년 새해부터 글로벌 금융시장을 둘러싼 불확실성이 커지고 있다. 미국의 이란 추가 공습 가능성이 제기되면서 국제유가가 급등하고 미국 국채금리까지 치솟았다.뉴"
+        },
+        {
+          "title": "[증시 PICK] AI 거품론에도 2190조원 투자 전망…삼성전자·SK하이닉스, 주주환원 284조원 시대 열까",
+          "link": "https://www.daily25news.com/news/articleView.html?idxno=11186",
+          "source": "데일리25",
+          "published": "2027-01-02T00:37:58+09:00",
+          "latest": "2027-01-02T00:37:58+09:00",
+          "mention_count": 1,
+          "sources": [
+            "데일리25"
+          ],
+          "summary": "인공지능(AI) 산업을 둘러싼 거품 논란에도 글로벌 기술기업들의 대규모 투자가 올해 더욱 확대될 것이라는 전망이 나왔다. 주요 AI 관련 기업의 자본지출 규모가"
+        },
+        {
+          "title": "외국인 없이 코스피 6000 갈까…'최대 75조' 삼성전자 주주환원에 쏠린 눈",
+          "link": "https://www.theguru.co.kr/news/article.html?no=111704",
+          "source": "더구루",
+          "published": "2027-01-02T00:00:51+09:00",
+          "latest": "2027-01-02T00:00:51+09:00",
+          "mention_count": 1,
+          "sources": [
+            "더구루"
+          ],
+          "summary": "국내외 증권사들이 올해 코스피 전망치를 잇따라 하향 조정하고 있다. 외국인 매수세가 부진한 상황에서 삼성전자와 SK하이닉스의 주주환원이 상반기 6000선 회복을 이끌 것이라는 분석이 나온다. 2일 금융권에 따르면 현대차증권은 지난달 28일"
+        },
+        {
+          "title": "클로드 만든 앤트로픽 5.7% 급락, 주가를 움직일 숫자 3개",
+          "link": "https://contents.premium.naver.com/answerindata/answerindatalab/contents/270101212947364zc",
+          "source": "네이버 프리미엄콘텐츠",
+          "published": "2027-01-01T21:29:00+09:00",
+          "latest": "2027-01-01T21:29:00+09:00",
+          "mention_count": 1,
+          "sources": [
+            "네이버 프리미엄콘텐츠"
+          ],
+          "summary": "<시장 정보이며 매수·매도 권유가 아닙니다. 투자 판단과 책임은 본인에게 있습니다> 앤트로픽이 앞으로 쓰기로 이미 약속한 서버 값은 9,009억 달러입니다. 지금 매출 속도로 13년 치예요. 하루 5.7% 급락보다 이 숫자가 주가에는 더 오래 남는다고 봅니다. 그래서"
+        },
+        {
+          "title": "9천피 다시 갈까…반도체·금리가 가를 새해 증시",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH20270101194742WjH",
+          "source": "연합뉴스TV",
+          "published": "2027-01-01T19:47:00+09:00",
+          "latest": "2027-01-01T19:47:00+09:00",
+          "mention_count": 1,
+          "sources": [
+            "연합뉴스TV"
+          ],
+          "summary": "지난해 사상 처음 9,000선을 돌파한 코스피가 하반기 급락해 5,100선에서 한 해를 마무리했습니다. 증권가에서는 새해 반도체 실적 개선과 금리 부담 완화에 상승을 기대하면서도, 인공지능(AI) 투자 수익성과 외국인 수급을 변수로 꼽고 있습니다. 김채영 기자"
+        },
+        {
+          "title": "코스피, AI, 시국선언… 격랑의 2026년 결산 토론(1)",
+          "link": "https://contents.premium.naver.com/toron/haja/contents/270101190559887vh",
+          "source": "네이버 프리미엄콘텐츠",
+          "published": "2027-01-01T19:05:00+09:00",
+          "latest": "2027-01-01T19:05:00+09:00",
+          "mention_count": 1,
+          "sources": [
+            "네이버 프리미엄콘텐츠"
+          ],
+          "summary": "\"뭘 바꿀 수 있다는 생각보다, 최소한 세상이 나를 바꾸지 않도록\" - 장혜영 \"폭주는 AI가 하는 게 아니라 오픈AI와 앤트로픽, 조만장자들이 하는 것\" - 신혜림 \"경제성장률은 높아지는데 실제 사람들의 삶은 떨어지고 있는 이 차이는 뭘까\" - 강남규 \"기계가 책을"
+        },
+        {
+          "title": "월가 2027｜산타 실종·데드크로스…새해 뉴욕증시 가시밭길",
+          "link": "https://www.theonetv.kr/news/articleView.html?idxno=258846",
+          "source": "OBC 뉴스",
+          "published": "2027-01-01T18:54:03+09:00",
+          "latest": "2027-01-01T18:54:03+09:00",
+          "mention_count": 1,
+          "sources": [
+            "OBC 뉴스"
+          ],
+          "summary": "미국 뉴욕증시가 연말 산타클로스 랠리 실종과 대표적인 기술적 약세 신호인 데드크로스(죽음의 십자가)라는 이중 부담을 안고 2027년 첫 거래 주간에 돌입합니다. 미국 경제매체 CNBC는 현지시각 지난달 31일 오후 2시 5분 발행하고 오후 4시 3분 최종 업데이트한"
+        },
+        {
+          "title": "미국 투자자, 2026 유럽 증시 랠리 놓치다",
+          "link": "https://kr.beincrypto.com/american-investors-miss-europe-stock-rally/",
+          "source": "BeInCrypto",
+          "published": "2027-01-01T18:22:16+09:00",
+          "latest": "2027-01-01T18:22:16+09:00",
+          "mention_count": 1,
+          "sources": [
+            "BeInCrypto"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "종목·기업",
+      "articles": [
+        {
+          "title": "[2026 화장품 주가 결산] K-뷰티 수출 호황에도 30개사 중 17개사 주가 하락",
+          "link": "https://www.cosinkorea.com/news/article.html?no=59040",
+          "source": "코스인코리아닷컴",
+          "published": "2027-01-01T23:42:37+09:00",
+          "latest": "2027-01-01T23:42:37+09:00",
+          "mention_count": 1,
+          "sources": [
+            "코스인코리아닷컴"
+          ],
+          "summary": "2026년 화장품 주가는 수출 호황에도 제조사는 활짝 웃고, 브랜드와 원료사는 웃지 못했다. 2026년 1월 2일부터 12월 30일까지 코스피는 20.1 상승한 반면 코스닥은 17.6 하락했다. 코스인 선정 화장품 30개사의 평균 주가는 2.4 하락했다. 코스인 선정…"
+        },
+        {
+          "title": "워너 인수가는 주가의 2.5배, YTN은 4.1배",
+          "link": "https://www.kentertechhub.com/warner-ytn-premium/",
+          "source": "K-EnterTech Hub",
+          "published": "2027-01-01T22:43:25+09:00",
+          "latest": "2027-01-01T22:43:25+09:00",
+          "mention_count": 1,
+          "sources": [
+            "K-EnterTech Hub"
+          ],
+          "summary": "워너와 YTN의 새 주인은 모두 당시 주가를 크게 웃도는 값을 치렀다. 스카이댄스는 870억달러의 빚을 안고 콘텐츠로 돈을 벌어야 한다. 유진은 정부가 내준 승인이 2년 10개월 만에 취소되면서 경영권부터 다투게 됐다. 정부의 승인을 어디까지 믿을 수 있는지가 다음 방…"
+        },
+        {
+          "title": "InvestingPro 적정가치 분석, 신대양제지 주가 65% 상승 By Investing.com",
+          "link": "https://kr.investing.com/news/investment-ideas/article-93CH-2222018",
+          "source": "Investing.com 한국어",
+          "published": "2027-01-01T20:54:00+09:00",
+          "latest": "2027-01-01T20:54:00+09:00",
+          "mention_count": 1,
+          "sources": [
+            "Investing.com 한국어"
+          ]
+        },
+        {
+          "title": "마이크로스트래티지, 새 금융 실험…MSTR 주가 주목",
+          "link": "https://kr.beincrypto.com/microstrategy-daily-dividends-2027-mstr-stock/",
+          "source": "BeInCrypto",
+          "published": "2027-01-01T20:50:24+09:00",
+          "latest": "2027-01-01T20:50:24+09:00",
+          "mention_count": 1,
+          "sources": [
+            "BeInCrypto"
+          ]
+        },
+        {
+          "title": "ELS(주가연계증권), 수익 구조와 원금 손실 조건 총정리",
+          "link": "https://www.mydailybyte.com/post/els-%EC%A3%BC%EA%B0%80%EC%97%B0%EA%B3%84%EC%A6%9D%EA%B6%8C-%EA%B5%AC%EC%A1%B0-%EC%9B%90%EA%B8%88%EC%86%90%EC%8B%A4",
+          "source": "데일리바이트",
+          "published": "2027-01-01T16:00:00+09:00",
+          "latest": "2027-01-01T16:00:00+09:00",
+          "mention_count": 1,
+          "sources": [
+            "데일리바이트"
+          ]
+        },
+        {
+          "title": "부동산/주가조작 엄단 비정상의 정상화 선언",
+          "link": "https://dailyan.com/mobile/article.html?no=788987",
+          "source": "데일리연합",
+          "published": "2027-01-01T15:40:04+09:00",
+          "latest": "2027-01-01T15:40:04+09:00",
+          "mention_count": 1,
+          "sources": [
+            "데일리연합"
+          ],
+          "summary": "데일리연합 (Daily Union I SNSJTV) 김민제 기자 | 부동산과 주가조작으로 내 집 마련의 꿈이 흔들리고 계신가요? 비정상의 정상화를 선언하며 불법 투기와 시장 질서를 바로잡을 강력한 개혁 의지를 확인해보세요. #부동산 #주가조작 #비정상의정상화 #공정사회…"
+        },
+        {
+          "title": "뉴욕 금융당국, 스테이블코인 자체 상장 허용",
+          "link": "https://bloomingbit.io/feed/news/127804",
+          "source": "블루밍비트",
+          "published": "2027-01-01T13:29:50+09:00",
+          "latest": "2027-01-01T13:29:50+09:00",
+          "mention_count": 1,
+          "sources": [
+            "블루밍비트"
+          ],
+          "summary": "뉴욕주 금융당국이 가상자산(암호화폐) 거래소의 스테이블코인 자체 상장을 허용하는 방향으로 2023년 이후 유지해온 규제를 완화한다. 31일(현지시간) 크립토슬레이트에 따르면 뉴욕주 금융서비스국(NYDFS)은 지난달 30일 개정 상장 가이드라인을 발표했다. 이에 따라 당"
+        },
+        {
+          "title": "주가 44% 빠진 엔비디아에 무슨 배짱…월가가 찍은 목표가 '223달러'",
+          "link": "https://www.asiae.co.kr/article/2027010111331742428",
+          "source": "아시아경제",
+          "published": "2027-01-01T11:33:17+09:00",
+          "latest": "2027-01-01T11:33:17+09:00",
+          "mention_count": 1,
+          "sources": [
+            "아시아경제"
+          ],
+          "summary": "엔비디아 주가가 지난해 30% 가까이 급락하며 2022년 이후 최악의 한 해를 보냈지만, 미국 월가는 올해 주가 반등에 ."
+        },
+        {
+          "title": "내가 청약할 공모주는 어떻게 만들어질까?",
+          "link": "https://story.pay.naver.com/content/4253_1_C1",
+          "source": "네이버페이 머니스토리",
+          "published": "2027-01-01T10:51:19+09:00",
+          "latest": "2027-01-01T10:51:19+09:00",
+          "mention_count": 1,
+          "sources": [
+            "네이버페이 머니스토리"
+          ]
+        },
+        {
+          "title": "삼성전자 주가 '53만 VS 27만'…과연 어떻게 될까",
+          "link": "https://www.hankyung.com/article/202612313642i",
+          "source": "한국경제",
+          "published": "2027-01-01T10:00:02+09:00",
+          "latest": "2027-01-01T10:00:02+09:00",
+          "mention_count": 1,
+          "sources": [
+            "한국경제"
+          ],
+          "summary": "삼성전자 주가 '53만 VS 27만'…과연 어떻게 될까, 내년 삼성전자 매출 1000조 육박 전망 영업이익은 600조 예상 증권사 목표주가도 제각각 \"장기계약으로 메모리 피크아웃 없고 역대급 주주환원으로 재평가\" 기대 다만 \"범용 메모리 수요 둔화\" 우려 여전"
+        },
+        {
+          "title": "iHeartMedia, 주가 1달러 미달로 Nasdaq 상장폐지 가능성 통보",
+          "link": "https://kr.investing.com/news/sec-filings/article-93CH-2221910",
+          "source": "Investing.com 한국어",
+          "published": "2027-01-01T07:24:00+09:00",
+          "latest": "2027-01-01T07:24:00+09:00",
+          "mention_count": 1,
+          "sources": [
+            "Investing.com 한국어"
+          ]
+        },
+        {
+          "title": "“AI 주가 변동성 일시적…올해는 美주식·금·원자재〔AB 분석〕",
+          "link": "https://www.hankyung.com/article/202612252479i",
+          "source": "한국경제",
+          "published": "2027-01-01T07:00:02+09:00",
+          "latest": "2027-01-01T07:00:02+09:00",
+          "mention_count": 1,
+          "sources": [
+            "한국경제"
+          ],
+          "summary": "“AI 주가 변동성 일시적…올해는 美주식·금·원자재〔AB 분석〕, 장기 국채&middot;사모주식 비중 축소&hellip;실물자산 중심 재편 AI 투자 공백기엔 변동 커&hellip;헬스케어&middot;에너지&middot;금 주목"
+        },
+        {
+          "title": "CEO 사생활 논란에 무너진 기업 신뢰… 주가 4%↓, 평판 손실 1억 달러",
+          "link": "https://www.kdi.re.kr/share/pressContriView?bd_no=53848&pp=10&year=&bd_nm=&pg=1",
+          "source": "KDI 한국개발연구원",
+          "published": "2027-01-01T06:31:53+09:00",
+          "latest": "2027-01-01T06:31:53+09:00",
+          "mention_count": 1,
+          "sources": [
+            "KDI 한국개발연구원"
+          ],
+          "summary": "美기업 임원 일탈 219건 분석하니 직접 비용보다 평판 손실이 막대해 새 고객 확보-합작투자 기회 줄어 불륜사이트 유료 결제자 분석 결과 이용 경찰의 직무 비위율 2배 이상 CEO 이용 시 기업 비리 위험도 2배 잰슨 황 《리더 일탈은 조직 문제가 될까, 인공지능(AI…"
+        },
+        {
+          "title": "[美특징주]엔비디아, 올해 주가 28% 하락…시총 1조3000억달러 증발",
+          "link": "https://www.edaily.co.kr/News/Read?newsId=01653126648593456&mediaCodeNo=257",
+          "source": "이데일리",
+          "published": "2027-01-01T06:30:53+09:00",
+          "latest": "2027-01-01T06:30:53+09:00",
+          "mention_count": 1,
+          "sources": [
+            "이데일리"
+          ],
+          "summary": "인공지능(AI) 반도체업체 엔비디아(NVDA)가 올해 마지막 거래일에도 하락하며 지난 2022년 이후 가장 부진한 연간 수익률을 기록했다. 31일(현지시간) 인베스팅닷컴에 따르면 엔비디아의 올해 주가는 약 28% 하락했다. 연초 약 4조5000억달러였던 시가총액은 ..…"
+        },
+        {
+          "title": "로빈후드, 가상자산 거래량 부진에 실적 전망 하향…주가 약보합",
+          "link": "https://marketin.edaily.co.kr/News/ReadE?newsId=01646566648593456",
+          "source": "마켓인",
+          "published": "2027-01-01T06:29:35+09:00",
+          "latest": "2027-01-01T06:29:35+09:00",
+          "mention_count": 1,
+          "sources": [
+            "마켓인"
+          ],
+          "summary": "온라인 증권거래 플랫폼업체 로빈후드(HOOD)가 가상자산 거래량 부진에 따른 4분기 실적 전망 하향 여파로 약보합 마감했다.31일(현지시간) 야후파이낸스에 따르면 골드만삭스는 로빈후드의 4분기 주당순이익(EPS) 전망치를 4% 낮췄다. 투자의견 ‘매수’와 목표가 97달…"
+        }
+      ]
+    },
+    {
+      "name": "기타",
+      "articles": [
+        {
+          "title": "삼전닉스 물린 개미들…“새해 1월 저평가주 반등” 20년 데이터 나왔다",
+          "link": "https://www.etnews.com/20270101000092",
+          "source": "전자신문",
+          "published": "2027-01-01T15:39:32+09:00",
+          "latest": "2027-01-01T18:57:02+09:00",
+          "mention_count": 2,
+          "sources": [
+            "전자신문",
+            "경기일보"
+          ],
+          "summary": "국내 증시에서 밸류에이션이 낮은 기업들이 연초 상대적으로 높은 수익률을 기록하는 경향이 있다는 분석이 나왔다. 삼성전자와 SK하이닉스의 12개월 예상 주가수익비율(PER)이 각각 2배대로 떨어진 가운데, 실적 둔화 우려가 주가에 상당 부분 반영됐다는 점에서 반등 가능성…"
+        },
+        {
+          "title": "빅테크 한해 성적…애플·아마존 선전, 엔비디아 최악",
+          "link": "https://www.yna.co.kr/view/AKR20270101021800009",
+          "source": "연합뉴스",
+          "published": "2027-01-01T08:42:36+09:00",
+          "latest": "2027-01-01T08:51:00+09:00",
+          "mention_count": 2,
+          "sources": [
+            "연합뉴스",
+            "SBS Biz"
+          ],
+          "summary": "미국 증시를 이끌어온 대형 기술주 7개 종목인 이른바 '매그니피센트7'(M7)이 지난해 평균 0.1% 오르는 ..."
+        },
+        {
+          "title": "[저녁판] 미장 휴장 뒤 고용 예상 7만 건…FOMC 인상 갈림길",
+          "link": "https://www.coinreaders.com/282516",
+          "source": "코인리더스",
+          "published": "2027-01-01T21:47:45+09:00",
+          "latest": "2027-01-01T21:47:45+09:00",
+          "mention_count": 1,
+          "sources": [
+            "코인리더스"
+          ],
+          "summary": "신정 휴장으로 미국 증시가 멈춘 사이, 다음 주 공급관리협회(ISM) 지표와 12월 고용보고서가 금리 인상 여부를 가를 변수로 떠올랐다. 뉴욕증권거래소(N"
+        },
+        {
+          "title": "새해 '삼전·닉스'는 과연?‥\"AI '묻지마 투자'는 끝\"",
+          "link": "https://imnews.imbc.com/replay/2027/nwdesk/article/10004738_37004.html",
+          "source": "MBC 뉴스",
+          "published": "2027-01-01T20:24:57+09:00",
+          "latest": "2027-01-01T20:24:57+09:00",
+          "mention_count": 1,
+          "sources": [
+            "MBC 뉴스"
+          ],
+          "summary": "롤러코스터 같던 증시가 새해엔 좀 달라질지, 또 반도체주 관련주는 어떻게 해야 할지 고민인 분들 많으시죠. 그런데 개미들만 그런 건 아닌가 봅니다. 증권사별 목표 주가도, 전망치도..."
+        },
+        {
+          "title": "40% 빠진 인기주, 이익 전망 오른 곳이 더 빠졌습니다",
+          "link": "https://contents.premium.naver.com/answerindata/answerindatalab/contents/270101173810712oi",
+          "source": "네이버 프리미엄콘텐츠",
+          "published": "2027-01-01T17:38:00+09:00",
+          "latest": "2027-01-01T17:38:00+09:00",
+          "mention_count": 1,
+          "sources": [
+            "네이버 프리미엄콘텐츠"
+          ],
+          "summary": "<시장 정보이며 매수·매도 권유가 아닙니다. 투자 판단과 책임은 본인에게 있습니다> 이익 전망이 오른 일곱 곳의 최근 90일 주가는 평균 35% 빠졌습니다. 전망이 제자리였던 다섯 곳보다 더 많이 내렸어요. 회사가 벌 돈의 예상은 올라가는데 주가는 반대로 갔습니다. 저"
+        },
+        {
+          "title": "'-30% 엔비디아' 사방서 곡소리인데...\"더 사라\"는 이유",
+          "link": "https://www.edaily.co.kr/News/Read?newsId=02214006648593456&mediaCodeNo=257",
+          "source": "이데일리",
+          "published": "2027-01-01T16:06:48+09:00",
+          "latest": "2027-01-01T16:06:48+09:00",
+          "mention_count": 1,
+          "sources": [
+            "이데일리"
+          ],
+          "summary": "엔비디아 주가가 지난해 30% 가까이 하락해 2022년 이후 최악의 연간 수익률을 기록했음에도 월가에서는 올해 반등을 기대하는 시각이 우세한 것으로 나타났다. 엔비디아 담당 애널리스트 72명 중 56명(78%)이 '매수' 의견을 유지했다. (사진=로이터 연합뉴스)1..…"
+        },
+        {
+          "title": "\"타임폴리오 미국 대표지수 ETF 2종, 4년 연속 비교지수 웃돌아\"",
+          "link": "http://www.bizwnews.com/news/articleView.html?idxno=157194",
+          "source": "비즈월드",
+          "published": "2027-01-01T14:26:00+09:00",
+          "latest": "2027-01-01T14:26:00+09:00",
+          "mention_count": 1,
+          "sources": [
+            "비즈월드"
+          ]
+        },
+        {
+          "title": "고점 대비 반토막에도 작년 승자는 메모리? 엔비디아 울고 애플 웃었다",
+          "link": "https://www.chosun.com/economy/tech_it/2027/01/01/YG4FQSEPLRGTVDHMCVMQGTTHKE/",
+          "source": "조선일보",
+          "published": "2027-01-01T13:36:43+09:00",
+          "latest": "2027-01-01T13:36:43+09:00",
+          "mention_count": 1,
+          "sources": [
+            "조선일보"
+          ],
+          "summary": "지난해 글로벌 테크 시장은 AI 열풍 속에서 산업별 주가 희비가 엇갈렸음. 메모리 반도체와 반도체 장비 업체들은 성장세를 보였으나 엔비디아 등 일부 기업은 하락함. 특히 AI 인프라 투자 규모에 따라 빅테크 간 성과 차이가 극명하게 나타났으며 중국 테크 기업들은 내수…"
+        },
+        {
+          "title": "‘시총 미달’ 상폐 유예 종목들, 4일부터 거래 재개…주의할 점은 [코주부]",
+          "link": "https://www.sedaily.com/article/20133371",
+          "source": "서울경제",
+          "published": "2027-01-01T13:00:05+09:00",
+          "latest": "2027-01-01T13:00:05+09:00",
+          "mention_count": 1,
+          "sources": [
+            "서울경제"
+          ],
+          "summary": "시총 미달로 상장폐지 위기에 처했던 상장사 7곳이 오는 4일부터 다시 증시에서 거래된다. 상장폐지 규정 완화로 기사회생의 기회를 얻었지만 퇴출 위험은 여전하다. 일부 기업은 시총 기준을 충족하려면 주가가 정리매매 직전 가격의 6배 안팎까지 뛰어야 하는 만큼 투자자들의"
+        },
+        {
+          "title": "머스크 세계 부호 1위···이재용, 58계단 올라 95위",
+          "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=426164",
+          "source": "시사저널e",
+          "published": "2027-01-01T10:43:33+09:00",
+          "latest": "2027-01-01T10:43:33+09:00",
+          "mention_count": 1,
+          "sources": [
+            "시사저널e"
+          ],
+          "summary": "작년 일론 머스크 테슬라 최고경영자(CEO)와 이재용 삼성전자 회장의 순자산이 각각 52%, 48% 늘었다. 머스크는 세계 최고 부자"
+        },
+        {
+          "title": "美 빅테크 M7 독주 약화…지난해 평균 상승률 0.1% 그쳐",
+          "link": "https://www.sankyungtoday.com/news/articleView.html?idxno=65173",
+          "source": "산경투데이",
+          "published": "2027-01-01T10:31:01+09:00",
+          "latest": "2027-01-01T10:31:01+09:00",
+          "mention_count": 1,
+          "sources": [
+            "산경투데이"
+          ],
+          "summary": "미국 증시의 상승장을 주도해 온 대형 기술주 ‘매그니피센트7(M7)’의 지난해 투자 성과가 시장 평균을 크게 밑돈 것으로 나타났다.인공지능(AI) 투자 확대에도 수익성에 대한 우려가 커지면서 종목별 주가 차별화가 뚜렷해졌다.지난해 12월 31일(현지시간)"
+        },
+        {
+          "title": "미국 구리 관세 15%, 가격도 그만큼 오를까요?",
+          "link": "https://contents.premium.naver.com/onedollardive/corporation/contents/270101094509172ih",
+          "source": "네이버 프리미엄콘텐츠",
+          "published": "2027-01-01T09:45:00+09:00",
+          "latest": "2027-01-01T09:45:00+09:00",
+          "mention_count": 1,
+          "sources": [
+            "네이버 프리미엄콘텐츠"
+          ],
+          "summary": "미국이 현지 새해 첫날부터 정련 구리와 일부 구리 합금에 추가 관세를 매깁니다. 세율은 올해 15%, 내년 30%입니다. 발표 이후 마지막 정규장에서 미국 증시는 하락했지만 구리 관련주는 올랐습니다. 같은 뉴스가 구리를 파는 회사와 사는 회사에 다른 의미를 갖는다는 점"
+        },
+        {
+          "title": "1조 클럽 ETF, 1년새 19개 늘었다…이 펀드 담았다면 수익률 84%",
+          "link": "https://www.mk.co.kr/news/stock/12247586",
+          "source": "매일경제",
+          "published": "2027-01-01T06:51:02+09:00",
+          "latest": "2027-01-01T06:51:02+09:00",
+          "mention_count": 1,
+          "sources": [
+            "매일경제"
+          ],
+          "summary": "대장ETF, 66개서 85개로 늘어나 순자산규모 20조 넘는 상품도 2종 조선·방산·中 전기차는 타이틀 반납 HANARO Fn K-반도체 수익률 1위"
+        }
+      ]
+    }
+  ],
+  "total_articles": 143,
+  "total_issues": 113,
+  "raw": [
+    {
+      "title": "[증시 PICK] AI 거품론에도 2190조원 투자 전망…삼성전자·SK하이닉스, 주주환원 284조원 시대 열까",
+      "link": "https://www.daily25news.com/news/articleView.html?idxno=11186",
+      "source": "데일리25",
+      "published": "2027-01-02T00:37:58+09:00",
+      "summary": "인공지능(AI) 산업을 둘러싼 거품 논란에도 글로벌 기술기업들의 대규모 투자가 올해 더욱 확대될 것이라는 전망이 나왔다. 주요 AI 관련 기업의 자본지출 규모가"
+    },
+    {
+      "title": "외국인 없이 코스피 6000 갈까…'최대 75조' 삼성전자 주주환원에 쏠린 눈",
+      "link": "https://www.theguru.co.kr/news/article.html?no=111704",
+      "source": "더구루",
+      "published": "2027-01-02T00:00:51+09:00",
+      "summary": "국내외 증권사들이 올해 코스피 전망치를 잇따라 하향 조정하고 있다. 외국인 매수세가 부진한 상황에서 삼성전자와 SK하이닉스의 주주환원이 상반기 6000선 회복을 이끌 것이라는 분석이 나온다. 2일 금융권에 따르면 현대차증권은 지난달 28일"
+    },
+    {
+      "title": "[2026 화장품 주가 결산] K-뷰티 수출 호황에도 30개사 중 17개사 주가 하락",
+      "link": "https://www.cosinkorea.com/news/article.html?no=59040",
+      "source": "코스인코리아닷컴",
+      "published": "2027-01-01T23:42:37+09:00",
+      "summary": "2026년 화장품 주가는 수출 호황에도 제조사는 활짝 웃고, 브랜드와 원료사는 웃지 못했다. 2026년 1월 2일부터 12월 30일까지 코스피는 20.1 상승한 반면 코스닥은 17.6 하락했다. 코스인 선정 화장품 30개사의 평균 주가는 2.4 하락했다. 코스인 선정…"
+    },
+    {
+      "title": "워너 인수가는 주가의 2.5배, YTN은 4.1배",
+      "link": "https://www.kentertechhub.com/warner-ytn-premium/",
+      "source": "K-EnterTech Hub",
+      "published": "2027-01-01T22:43:25+09:00",
+      "summary": "워너와 YTN의 새 주인은 모두 당시 주가를 크게 웃도는 값을 치렀다. 스카이댄스는 870억달러의 빚을 안고 콘텐츠로 돈을 벌어야 한다. 유진은 정부가 내준 승인이 2년 10개월 만에 취소되면서 경영권부터 다투게 됐다. 정부의 승인을 어디까지 믿을 수 있는지가 다음 방…"
+    },
+    {
+      "title": "[증시분석] 2027년 증시 개막…코스피 9,000 시대 열릴까, 다시 4,000대로 밀릴까",
+      "link": "https://www.gangneungnews.kr/news/articleView.html?idxno=71662",
+      "source": "강릉뉴스",
+      "published": "2027-01-01T21:58:21+09:00"
+    },
+    {
+      "title": "[저녁판] 미장 휴장 뒤 고용 예상 7만 건…FOMC 인상 갈림길",
+      "link": "https://www.coinreaders.com/282516",
+      "source": "코인리더스",
+      "published": "2027-01-01T21:47:45+09:00",
+      "summary": "신정 휴장으로 미국 증시가 멈춘 사이, 다음 주 공급관리협회(ISM) 지표와 12월 고용보고서가 금리 인상 여부를 가를 변수로 떠올랐다. 뉴욕증권거래소(N"
+    },
+    {
+      "title": "클로드 만든 앤트로픽 5.7% 급락, 주가를 움직일 숫자 3개",
+      "link": "https://contents.premium.naver.com/answerindata/answerindatalab/contents/270101212947364zc",
+      "source": "네이버 프리미엄콘텐츠",
+      "published": "2027-01-01T21:29:00+09:00",
+      "summary": "<시장 정보이며 매수·매도 권유가 아닙니다. 투자 판단과 책임은 본인에게 있습니다> 앤트로픽이 앞으로 쓰기로 이미 약속한 서버 값은 9,009억 달러입니다. 지금 매출 속도로 13년 치예요. 하루 5.7% 급락보다 이 숫자가 주가에는 더 오래 남는다고 봅니다. 그래서"
+    },
+    {
+      "title": "미국 증시, 2027년 세 위험 속 낙관론 유지",
+      "link": "https://www.tokenpost.kr/news/market/463629",
+      "source": "토큰포스트",
+      "published": "2027-01-01T21:23:29+09:00"
+    },
+    {
+      "title": "InvestingPro 적정가치 분석, 신대양제지 주가 65% 상승 By Investing.com",
+      "link": "https://kr.investing.com/news/investment-ideas/article-93CH-2222018",
+      "source": "Investing.com 한국어",
+      "published": "2027-01-01T20:54:00+09:00"
+    },
+    {
+      "title": "마이크로스트래티지, 새 금융 실험…MSTR 주가 주목",
+      "link": "https://kr.beincrypto.com/microstrategy-daily-dividends-2027-mstr-stock/",
+      "source": "BeInCrypto",
+      "published": "2027-01-01T20:50:24+09:00"
+    },
+    {
+      "title": "새해 '삼전·닉스'는 과연?‥\"AI '묻지마 투자'는 끝\"",
+      "link": "https://imnews.imbc.com/replay/2027/nwdesk/article/10004738_37004.html",
+      "source": "MBC 뉴스",
+      "published": "2027-01-01T20:24:57+09:00",
+      "summary": "롤러코스터 같던 증시가 새해엔 좀 달라질지, 또 반도체주 관련주는 어떻게 해야 할지 고민인 분들 많으시죠. 그런데 개미들만 그런 건 아닌가 봅니다. 증권사별 목표 주가도, 전망치도..."
+    },
+    {
+      "title": "지난해 외국인 코스피 232조 순매도…연말엔 매도세 주춤",
+      "link": "https://www.gokorea.kr/news/articleView.html?idxno=891235",
+      "source": "공감신문",
+      "published": "2027-01-01T19:49:43+09:00"
+    },
+    {
+      "title": "9천피 다시 갈까…반도체·금리가 가를 새해 증시",
+      "link": "https://www.yonhapnewstv.co.kr/news/MYH20270101194742WjH",
+      "source": "연합뉴스TV",
+      "published": "2027-01-01T19:47:00+09:00",
+      "summary": "지난해 사상 처음 9,000선을 돌파한 코스피가 하반기 급락해 5,100선에서 한 해를 마무리했습니다. 증권가에서는 새해 반도체 실적 개선과 금리 부담 완화에 상승을 기대하면서도, 인공지능(AI) 투자 수익성과 외국인 수급을 변수로 꼽고 있습니다. 김채영 기자"
+    },
+    {
+      "title": "유럽증시, 2년 연속 뉴욕증시 추월",
+      "link": "https://www.econovill.com/news/articleView.html?idxno=763152",
+      "source": "ER 이코노믹리뷰",
+      "published": "2027-01-01T19:17:09+09:00"
+    },
+    {
+      "title": "코스피, AI, 시국선언… 격랑의 2026년 결산 토론(1)",
+      "link": "https://contents.premium.naver.com/toron/haja/contents/270101190559887vh",
+      "source": "네이버 프리미엄콘텐츠",
+      "published": "2027-01-01T19:05:00+09:00",
+      "summary": "\"뭘 바꿀 수 있다는 생각보다, 최소한 세상이 나를 바꾸지 않도록\" - 장혜영 \"폭주는 AI가 하는 게 아니라 오픈AI와 앤트로픽, 조만장자들이 하는 것\" - 신혜림 \"경제성장률은 높아지는데 실제 사람들의 삶은 떨어지고 있는 이 차이는 뭘까\" - 강남규 \"기계가 책을"
+    },
+    {
+      "title": "새해 삼성닉스 반등 온다?…물린 개미들 주목할 분석 나왔다",
+      "link": "https://www.kyeonggi.com/article/20270101580113",
+      "source": "경기일보",
+      "published": "2027-01-01T18:57:02+09:00"
+    },
+    {
+      "title": "월가 2027｜산타 실종·데드크로스…새해 뉴욕증시 가시밭길",
+      "link": "https://www.theonetv.kr/news/articleView.html?idxno=258846",
+      "source": "OBC 뉴스",
+      "published": "2027-01-01T18:54:03+09:00",
+      "summary": "미국 뉴욕증시가 연말 산타클로스 랠리 실종과 대표적인 기술적 약세 신호인 데드크로스(죽음의 십자가)라는 이중 부담을 안고 2027년 첫 거래 주간에 돌입합니다. 미국 경제매체 CNBC는 현지시각 지난달 31일 오후 2시 5분 발행하고 오후 4시 3분 최종 업데이트한"
+    },
+    {
+      "title": "미국 투자자, 2026 유럽 증시 랠리 놓치다",
+      "link": "https://kr.beincrypto.com/american-investors-miss-europe-stock-rally/",
+      "source": "BeInCrypto",
+      "published": "2027-01-01T18:22:16+09:00"
+    },
+    {
+      "title": "[마켓] 2027 코스피 열쇠 쥔 외국인…2분기가 분수령",
+      "link": "https://www.jabon.co.kr/news/articleView.html?idxno=10925",
+      "source": "자본시장뉴스",
+      "published": "2027-01-01T18:00:00+09:00"
+    },
+    {
+      "title": "40% 빠진 인기주, 이익 전망 오른 곳이 더 빠졌습니다",
+      "link": "https://contents.premium.naver.com/answerindata/answerindatalab/contents/270101173810712oi",
+      "source": "네이버 프리미엄콘텐츠",
+      "published": "2027-01-01T17:38:00+09:00",
+      "summary": "<시장 정보이며 매수·매도 권유가 아닙니다. 투자 판단과 책임은 본인에게 있습니다> 이익 전망이 오른 일곱 곳의 최근 90일 주가는 평균 35% 빠졌습니다. 전망이 제자리였던 다섯 곳보다 더 많이 내렸어요. 회사가 벌 돈의 예상은 올라가는데 주가는 반대로 갔습니다. 저"
+    },
+    {
+      "title": "M7 성적표 열어보니...애플 24% 오를 때 엔비디아 28% 급락",
+      "link": "https://www.hankyung.com/article/202701014911i",
+      "source": "한국경제",
+      "published": "2027-01-01T17:24:23+09:00"
+    },
+    {
+      "title": "200조원으로도 못 살린 증시…‘2026년 대표 패자’ 된 중국",
+      "link": "https://www.joongang.co.kr/article/25492686",
+      "source": "중앙일보",
+      "published": "2027-01-01T17:16:09+09:00"
+    },
+    {
+      "title": "새해 코스피 4300에서 9000…증권사 분할 매수 주문",
+      "link": "https://www.jabon.co.kr/news/articleView.html?idxno=10923",
+      "source": "자본시장뉴스",
+      "published": "2027-01-01T17:00:00+09:00"
+    },
+    {
+      "title": "유럽 증시, 2년 연속 뉴욕증시 눌렀다…\"AI 영향 덜 받아\"",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919634",
+      "source": "SBS 뉴스",
+      "published": "2027-01-01T16:41:47+09:00"
+    },
+    {
+      "title": "미국 반도체지수 1.60% 하락…국내 반도체·전력기기 보유자, 4일 개장 전 수급 확인을",
+      "link": "https://www.newscenterkorea.com/news/articleView.html?idxno=3740",
+      "source": "https://www.newscenterkorea.com/",
+      "published": "2027-01-01T16:08:25+09:00"
+    },
+    {
+      "title": "'-30% 엔비디아' 사방서 곡소리인데...\"더 사라\"는 이유",
+      "link": "https://www.edaily.co.kr/News/Read?newsId=02214006648593456&mediaCodeNo=257",
+      "source": "이데일리",
+      "published": "2027-01-01T16:06:48+09:00",
+      "summary": "엔비디아 주가가 지난해 30% 가까이 하락해 2022년 이후 최악의 연간 수익률을 기록했음에도 월가에서는 올해 반등을 기대하는 시각이 우세한 것으로 나타났다. 엔비디아 담당 애널리스트 72명 중 56명(78%)이 '매수' 의견을 유지했다. (사진=로이터 연합뉴스)1..…"
+    },
+    {
+      "title": "2027년 달라지는 국내 자본시장…상폐 기준 개편·코스닥 승강제·배당 세제 확대",
+      "link": "https://www.stvnews.kr/news/articleView.html?idxno=17052",
+      "source": "서울STV뉴스",
+      "published": "2027-01-01T16:05:57+09:00"
+    },
+    {
+      "title": "ELS(주가연계증권), 수익 구조와 원금 손실 조건 총정리",
+      "link": "https://www.mydailybyte.com/post/els-%EC%A3%BC%EA%B0%80%EC%97%B0%EA%B3%84%EC%A6%9D%EA%B6%8C-%EA%B5%AC%EC%A1%B0-%EC%9B%90%EA%B8%88%EC%86%90%EC%8B%A4",
+      "source": "데일리바이트",
+      "published": "2027-01-01T16:00:00+09:00"
+    },
+    {
+      "title": "지난해 증시, 누가 가장 잘 맞췄나...'증시 족집게'가 본 올해 전망은",
+      "link": "https://www.hankyung.com/article/202701014872i",
+      "source": "한국경제",
+      "published": "2027-01-01T15:51:22+09:00"
+    },
+    {
+      "title": "인플레이션 우려가 ‘산타 랠리’를 꺾었다! 미국 증시 연말 4거래일 연속 하락, 1996년 이후 최악의 연말 마감 기록할 뻔했다",
+      "link": "https://www.chaincatcher.com/ko/article/2316710",
+      "source": "ChainCatcher",
+      "published": "2027-01-01T15:47:00+09:00"
+    },
+    {
+      "title": "외국인 232조원 매도에도 수급 변화…매도세 완화에 코스피 반등 기대",
+      "link": "https://www.sankyungtoday.com/news/articleView.html?idxno=65184",
+      "source": "산경투데이",
+      "published": "2027-01-01T15:43:09+09:00",
+      "summary": "지난해 국내 증시에서 232조원 이상을 순매도한 외국인 투자자들의 매도 압력이 최근 들어 완화되고 있다.증권가에서는 외국인 수급 개선 여부가 올해 코스피 반등의 핵심 변수로 작용할 것으로 보고 있다.1일 한국거래소와 연합인포맥스에 따르면 지난해 외국인은 유"
+    },
+    {
+      "title": "부동산/주가조작 엄단 비정상의 정상화 선언",
+      "link": "https://dailyan.com/mobile/article.html?no=788987",
+      "source": "데일리연합",
+      "published": "2027-01-01T15:40:04+09:00",
+      "summary": "데일리연합 (Daily Union I SNSJTV) 김민제 기자 | 부동산과 주가조작으로 내 집 마련의 꿈이 흔들리고 계신가요? 비정상의 정상화를 선언하며 불법 투기와 시장 질서를 바로잡을 강력한 개혁 의지를 확인해보세요. #부동산 #주가조작 #비정상의정상화 #공정사회…"
+    },
+    {
+      "title": "삼전닉스 물린 개미들…“새해 1월 저평가주 반등” 20년 데이터 나왔다",
+      "link": "https://www.etnews.com/20270101000092",
+      "source": "전자신문",
+      "published": "2027-01-01T15:39:32+09:00",
+      "summary": "국내 증시에서 밸류에이션이 낮은 기업들이 연초 상대적으로 높은 수익률을 기록하는 경향이 있다는 분석이 나왔다. 삼성전자와 SK하이닉스의 12개월 예상 주가수익비율(PER)이 각각 2배대로 떨어진 가운데, 실적 둔화 우려가 주가에 상당 부분 반영됐다는 점에서 반등 가능성…"
+    },
+    {
+      "title": "[데스크 칼럼] 상처뿐인 영광, G20 증시 상승률 1위",
+      "link": "https://www.seoulfn.com/news/articleView.html?idxno=647348",
+      "source": "서울파이낸스",
+      "published": "2027-01-01T15:30:00+09:00"
+    },
+    {
+      "title": "롤러코스터 韓증시…올해 증권사 순익 24% 급감 전망",
+      "link": "https://biz.sbs.co.kr/article/20000356245",
+      "source": "SBS Biz",
+      "published": "2027-01-01T15:04:00+09:00"
+    },
+    {
+      "title": "소변 대신 손가락으로 마약 검사…美바이오업체 주가 장중 40% 급등",
+      "link": "https://www.hankyung.com/article/202701015057i",
+      "source": "한국경제",
+      "published": "2027-01-01T14:56:02+09:00"
+    },
+    {
+      "title": "코스피, 지난해 23% 올랐는데 못 웃었다",
+      "link": "https://bloomingbit.io/feed/news/127805",
+      "source": "블루밍비트",
+      "published": "2027-01-01T14:48:49+09:00"
+    },
+    {
+      "title": "\"타임폴리오 미국 대표지수 ETF 2종, 4년 연속 비교지수 웃돌아\"",
+      "link": "http://www.bizwnews.com/news/articleView.html?idxno=157194",
+      "source": "비즈월드",
+      "published": "2027-01-01T14:26:00+09:00"
+    },
+    {
+      "title": "“코스피 1만 시대 꿈꿨는데”…5100선으로 밀린 코스피, 올해는 웃을까",
+      "link": "https://stock.mk.co.kr/news/view/1226603",
+      "source": "매일경제 마켓",
+      "published": "2027-01-01T14:08:15+09:00"
+    },
+    {
+      "title": "“코스피 1만 시대 꿈꿨는데”…5100선으로 밀린 코스피, 올해는 웃을까",
+      "link": "https://www.mk.co.kr/news/stock/12247696",
+      "source": "매일경제",
+      "published": "2027-01-01T14:08:15+09:00"
+    },
+    {
+      "title": "새해 세계 경제도 ’트럼프 변수’…유가·증시 출렁",
+      "link": "https://www.yonhapnewstv.co.kr/news/MYH20270101133725NOF",
+      "source": "연합뉴스TV",
+      "published": "2027-01-01T13:37:00+09:00"
+    },
+    {
+      "title": "고점 대비 반토막에도 작년 승자는 메모리? 엔비디아 울고 애플 웃었다",
+      "link": "https://www.chosun.com/economy/tech_it/2027/01/01/YG4FQSEPLRGTVDHMCVMQGTTHKE/",
+      "source": "조선일보",
+      "published": "2027-01-01T13:36:43+09:00",
+      "summary": "지난해 글로벌 테크 시장은 AI 열풍 속에서 산업별 주가 희비가 엇갈렸음. 메모리 반도체와 반도체 장비 업체들은 성장세를 보였으나 엔비디아 등 일부 기업은 하락함. 특히 AI 인프라 투자 규모에 따라 빅테크 간 성과 차이가 극명하게 나타났으며 중국 테크 기업들은 내수…"
+    },
+    {
+      "title": "뉴욕증시, 연말 마지막 거래일 일제히 하락...이란·관세·금리 ‘삼중고’",
+      "link": "https://www.m-economynews.com/news/article.html?no=75038",
+      "source": "M이코노미뉴스",
+      "published": "2027-01-01T13:33:57+09:00"
+    },
+    {
+      "title": "뉴욕 금융당국, 스테이블코인 자체 상장 허용",
+      "link": "https://bloomingbit.io/feed/news/127804",
+      "source": "블루밍비트",
+      "published": "2027-01-01T13:29:50+09:00",
+      "summary": "뉴욕주 금융당국이 가상자산(암호화폐) 거래소의 스테이블코인 자체 상장을 허용하는 방향으로 2023년 이후 유지해온 규제를 완화한다. 31일(현지시간) 크립토슬레이트에 따르면 뉴욕주 금융서비스국(NYDFS)은 지난달 30일 개정 상장 가이드라인을 발표했다. 이에 따라 당"
+    },
+    {
+      "title": "엔비디아 주가 지난해 27.7% 급락...월가는 올해 66% 반등 기대",
+      "link": "https://www.m-economynews.com/news/article.html?no=75037",
+      "source": "M이코노미뉴스",
+      "published": "2027-01-01T13:28:19+09:00"
+    },
+    {
+      "title": "4000피까지 떨어졌던 코스피… 조선일보·한겨레, 정부 비판",
+      "link": "https://www.mediatoday.co.kr/news/articleView.html?idxno=339475",
+      "source": "미디어오늘",
+      "published": "2027-01-01T13:10:00+09:00"
+    },
+    {
+      "title": "‘시총 미달’ 상폐 유예 종목들, 4일부터 거래 재개…주의할 점은 [코주부]",
+      "link": "https://www.sedaily.com/article/20133371",
+      "source": "서울경제",
+      "published": "2027-01-01T13:00:05+09:00",
+      "summary": "시총 미달로 상장폐지 위기에 처했던 상장사 7곳이 오는 4일부터 다시 증시에서 거래된다. 상장폐지 규정 완화로 기사회생의 기회를 얻었지만 퇴출 위험은 여전하다. 일부 기업은 시총 기준을 충족하려면 주가가 정리매매 직전 가격의 6배 안팎까지 뛰어야 하는 만큼 투자자들의"
+    },
+    {
+      "title": "[마켓펄스] ‘산타랠리 없었다’···뉴욕증시 2026년 거래 마감",
+      "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=132125",
+      "source": "투데이신문",
+      "published": "2027-01-01T12:54:29+09:00"
+    },
+    {
+      "title": "'4300선 추락' vs '9000선 회복'…새해 코스피 전망 '극과 극'",
+      "link": "https://www.newsfc.co.kr/news/articleView.html?idxno=83574",
+      "source": "금융소비자뉴스",
+      "published": "2027-01-01T12:45:00+09:00"
+    },
+    {
+      "title": "미국 증시 새해에도 달릴까? S&P500 최대 9000포인트 전망",
+      "link": "https://www.blockmedia.co.kr/archives/1185898",
+      "source": "블록미디어",
+      "published": "2027-01-01T12:38:53+09:00"
+    },
+    {
+      "title": "[2026년 금융시장 결산] 코스피 1년간 22.87% 올랐는데…고점 투자자는 43% 손실",
+      "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045793",
+      "source": "기호일보",
+      "published": "2027-01-01T12:15:05+09:00"
+    },
+    {
+      "title": "“막판에 트럼프가 망쳤네”…美 증시, 85년 만에 이런 일이 [머니+]",
+      "link": "https://m.ekn.kr/view.php?key=20270101023070418",
+      "source": "에너지경제신문",
+      "published": "2027-01-01T12:10:55+09:00"
+    },
+    {
+      "title": "주가 44% 빠진 엔비디아에 무슨 배짱…월가가 찍은 목표가 '223달러'",
+      "link": "https://www.asiae.co.kr/article/2027010111331742428",
+      "source": "아시아경제",
+      "published": "2027-01-01T11:33:17+09:00",
+      "summary": "엔비디아 주가가 지난해 30% 가까이 급락하며 2022년 이후 최악의 한 해를 보냈지만, 미국 월가는 올해 주가 반등에 ."
+    },
+    {
+      "title": "미국장 개장 브리핑(12/30): 연준 의사록 공개를 앞두고 미국 3대 지수가 혼조세로 출발한 뒤 보합권에서 움직였습니다",
+      "link": "https://contents.premium.naver.com/investmentsight/investmentsightkr/contents/270101112627018bw",
+      "source": "네이버 프리미엄콘텐츠",
+      "published": "2027-01-01T11:26:00+09:00"
+    },
+    {
+      "title": "택시 시장 뒤흔들었던 우버...로보택시 공세에 주가 29% 급락",
+      "link": "https://www.hankyung.com/article/202701014830i",
+      "source": "한국경제",
+      "published": "2027-01-01T11:19:32+09:00"
+    },
+    {
+      "title": "경제 헤드라인(12/30): 코스피가 1.16% 내린 채 올해 거래를 마쳤지만 연간으로는 G20 1위를 기록했고, 공정위는 네이버파이낸셜의 두나무 인수를 불허했습니다",
+      "link": "https://contents.premium.naver.com/investmentsight/investmentsightkr/contents/270101111904452vo",
+      "source": "네이버 프리미엄콘텐츠",
+      "published": "2027-01-01T11:19:00+09:00"
+    },
+    {
+      "title": "긴축·AI 수익성에 갈린 월가…美 증시 전망 ‘극과 극’",
+      "link": "https://www.mk.co.kr/news/world/12247666",
+      "source": "매일경제",
+      "published": "2027-01-01T11:16:47+09:00"
+    },
+    {
+      "title": "2027년 코스피, 4000까지 밀리나 vs 9000 회복하나…‘극과 극’ 갈린 증권가 전망",
+      "link": "https://www.khan.co.kr/article/202701011116011",
+      "source": "경향신문",
+      "published": "2027-01-01T11:16:00+09:00",
+      "summary": "국내 대표 증권사들은 2027년 코스피가 8000~9000선까지 반등할 여지가 있다고 봤다. 다올투자증권도 코스피가 하반기에 회복할 것으로 점쳤지만, 제시한 상단은 8곳 중 가장 낮았다. 다올투자증권은 상반기에는 코스피가 프랑스 대통령선거와 미국 부채한도 협상 등을 거…"
+    },
+    {
+      "title": "산타랠리 놓친 韓 증시…코스닥 ‘1월 효과’ 기대감",
+      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=900457",
+      "source": "한스경제",
+      "published": "2027-01-01T11:00:00+09:00"
+    },
+    {
+      "title": "내가 청약할 공모주는 어떻게 만들어질까?",
+      "link": "https://story.pay.naver.com/content/4253_1_C1",
+      "source": "네이버페이 머니스토리",
+      "published": "2027-01-01T10:51:19+09:00"
+    },
+    {
+      "title": "유럽증시, 2년 연속 뉴욕 눌렀다…\"AI 영향 덜 받아\"",
+      "link": "https://www.yna.co.kr/view/AKR20270101033500009",
+      "source": "연합뉴스",
+      "published": "2027-01-01T10:46:18+09:00",
+      "summary": "지난해 유럽 증시가 채권시장 불안과 에너지 가격 급등, 지정학적 긴장 속에서도 인공지능(AI) 비중이 작다는 ..."
+    },
+    {
+      "title": "뉴욕증시, 나흘 연속 하락…’산타’ 없이 마무리",
+      "link": "https://www.yonhapnewstv.co.kr/news/MYH20270101104636wIG",
+      "source": "연합뉴스TV",
+      "published": "2027-01-01T10:46:00+09:00"
+    },
+    {
+      "title": "IBM, 연말 뉴욕증시 약세에 주가 하락…AI 투자 수익성에 쏠린 관심",
+      "link": "https://www.jemin.com/news/articleView.html?idxno=856717",
+      "source": "제민일보",
+      "published": "2027-01-01T10:44:30+09:00"
+    },
+    {
+      "title": "머스크 세계 부호 1위···이재용, 58계단 올라 95위",
+      "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=426164",
+      "source": "시사저널e",
+      "published": "2027-01-01T10:43:33+09:00",
+      "summary": "작년 일론 머스크 테슬라 최고경영자(CEO)와 이재용 삼성전자 회장의 순자산이 각각 52%, 48% 늘었다. 머스크는 세계 최고 부자"
+    },
+    {
+      "title": "버핏 떠난 버크셔, 16% 질주…S&P 500 압도",
+      "link": "https://www.theonetv.kr/news/articleView.html?idxno=258820",
+      "source": "OBC 뉴스",
+      "published": "2027-01-01T10:37:42+09:00"
+    },
+    {
+      "title": "미국 증시, 2026년 마지막 거래일 하락 마감…S&P500 상승률 3년 만에 최저",
+      "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=414024",
+      "source": "파이낸스투데이",
+      "published": "2027-01-01T10:31:56+09:00"
+    },
+    {
+      "title": "美 빅테크 M7 독주 약화…지난해 평균 상승률 0.1% 그쳐",
+      "link": "https://www.sankyungtoday.com/news/articleView.html?idxno=65173",
+      "source": "산경투데이",
+      "published": "2027-01-01T10:31:01+09:00",
+      "summary": "미국 증시의 상승장을 주도해 온 대형 기술주 ‘매그니피센트7(M7)’의 지난해 투자 성과가 시장 평균을 크게 밑돈 것으로 나타났다.인공지능(AI) 투자 확대에도 수익성에 대한 우려가 커지면서 종목별 주가 차별화가 뚜렷해졌다.지난해 12월 31일(현지시간)"
+    },
+    {
+      "title": "美 뉴욕증시, 폐장날까지 나흘연속 하락 마감",
+      "link": "https://www.etnews.com/20270101000053",
+      "source": "전자신문",
+      "published": "2027-01-01T10:29:02+09:00"
+    },
+    {
+      "title": "코스피, 대외 악재속 보합권서 등락…코스닥 2%대 상승",
+      "link": "https://stock.mk.co.kr/news/view/1159405",
+      "source": "매일경제 마켓",
+      "published": "2027-01-01T10:25:26+09:00"
+    },
+    {
+      "title": "[미국증시] 연준에 달린 새해 증시…월가 8325 제시",
+      "link": "https://www.jabon.co.kr/news/articleView.html?idxno=10918",
+      "source": "자본시장뉴스",
+      "published": "2027-01-01T10:10:00+09:00"
+    },
+    {
+      "title": "[해외시황] 뉴욕증시, 이란·관세·고금리 '겹악재'에 2026년 하락 마감…나스닥 0.96%↓",
+      "link": "https://m.newsprime.co.kr/section_view.html?no=761491&menu=1",
+      "source": "프라임경제",
+      "published": "2027-01-01T10:05:16+09:00"
+    },
+    {
+      "title": "삼성전자 주가 '53만 VS 27만'…과연 어떻게 될까",
+      "link": "https://www.hankyung.com/article/202612313642i",
+      "source": "한국경제",
+      "published": "2027-01-01T10:00:02+09:00",
+      "summary": "삼성전자 주가 '53만 VS 27만'…과연 어떻게 될까, 내년 삼성전자 매출 1000조 육박 전망 영업이익은 600조 예상 증권사 목표주가도 제각각 \"장기계약으로 메모리 피크아웃 없고 역대급 주주환원으로 재평가\" 기대 다만 \"범용 메모리 수요 둔화\" 우려 여전"
+    },
+    {
+      "title": "‘만년 저평가’ 코스닥 체질 개선…부실 털고 기업가치 제고 가속 페달",
+      "link": "https://www.m-i.kr/news/articleView.html?idxno=2035111",
+      "source": "매일일보",
+      "published": "2027-01-01T10:00:00+09:00"
+    },
+    {
+      "title": "산타 없이 끝난 2026년 뉴욕증시…3대 지수 나흘째↓ [뉴욕증시]",
+      "link": "https://www.mk.co.kr/news/world/12247640",
+      "source": "매일경제",
+      "published": "2027-01-01T09:57:22+09:00"
+    },
+    {
+      "title": "1월 1일 모닝브리프｜뉴욕증시 하락·유가 급등과 새해 전망",
+      "link": "https://media1.or.kr/2027/01/mediaone-morning-brief-2027-01-01/",
+      "source": "미디어원",
+      "published": "2027-01-01T09:51:56+09:00"
+    },
+    {
+      "title": "미국 구리 관세 15%, 가격도 그만큼 오를까요?",
+      "link": "https://contents.premium.naver.com/onedollardive/corporation/contents/270101094509172ih",
+      "source": "네이버 프리미엄콘텐츠",
+      "published": "2027-01-01T09:45:00+09:00",
+      "summary": "미국이 현지 새해 첫날부터 정련 구리와 일부 구리 합금에 추가 관세를 매깁니다. 세율은 올해 15%, 내년 30%입니다. 발표 이후 마지막 정규장에서 미국 증시는 하락했지만 구리 관련주는 올랐습니다. 같은 뉴스가 구리를 파는 회사와 사는 회사에 다른 의미를 갖는다는 점"
+    },
+    {
+      "title": "외국인 ‘팔자’ 잦아든 코스피…올해는 돌아올까",
+      "link": "https://www.busan.com/view/busan/view.php?code=2027010109355560541",
+      "source": "부산일보",
+      "published": "2027-01-01T09:36:06+09:00"
+    },
+    {
+      "title": "뉴욕증시, 나흘 연속 하락 마감…나스닥 1.0%↓",
+      "link": "https://biz.sbs.co.kr/article/20000356211",
+      "source": "SBS Biz",
+      "published": "2027-01-01T09:30:00+09:00"
+    },
+    {
+      "title": "[뉴욕증시] 다우지수 4거래일째 약세…유가·금리 급등 탓",
+      "link": "https://www.jabon.co.kr/news/articleView.html?idxno=10914",
+      "source": "자본시장뉴스",
+      "published": "2027-01-01T09:22:00+09:00"
+    },
+    {
+      "title": "롤러코스터 코스피에 5대 증권사 순익 ‘반토막’…올해도 24% 추가 급감 전망",
+      "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=70616",
+      "source": "뉴스로드",
+      "published": "2027-01-01T09:20:00+09:00"
+    },
+    {
+      "title": "뉴욕증시, 중동·관세·고금리 악재에 30년 만에 최악 연말 마감",
+      "link": "https://www.sankyungtoday.com/news/articleView.html?idxno=65170",
+      "source": "산경투데이",
+      "published": "2027-01-01T09:08:25+09:00",
+      "summary": "미국 뉴욕증시가 2026년 마지막 거래일인 31일(현지시간) 중동발 지정학적 불안과 관세 충격, 국채금리 상승 여파로 4거래일 연속 하락했다.이날 뉴욕증시에서 다우존스30산업평균지수는 전 거래일보다 441.73포인트(0.88%) 하락한 49,520.78에"
+    },
+    {
+      "title": "[2027년 증시] 코스피, 4300~9000 전망...외인은 2분기 이후 돌아올듯",
+      "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=149020",
+      "source": "오피니언뉴스",
+      "published": "2027-01-01T09:00:00+09:00"
+    },
+    {
+      "title": "“12월 코스피 내리면 1월 코스닥 평균 7.9% 상승”…새해에도 통할까 [증시레이더]",
+      "link": "https://m.ddaily.co.kr/page/view/2026123016433259590",
+      "source": "디지털데일리",
+      "published": "2027-01-01T09:00:00+09:00"
+    },
+    {
+      "title": "코스닥 AI·방산·우주 상장 2년 새 2.7배…공모액도 바이오 앞서",
+      "link": "https://www.etoday.co.kr/news/view/2667330",
+      "source": "이투데이",
+      "published": "2027-01-01T09:00:00+09:00"
+    },
+    {
+      "title": "[미국증시] 1월 1일 미국주식 휴장일, 왜?…한국 주식시장도 문 닫는다",
+      "link": "https://www.cbci.co.kr/news/articleView.html?idxno=639970",
+      "source": "CBC뉴스",
+      "published": "2027-01-01T09:00:00+09:00"
+    },
+    {
+      "title": "뉴욕증시,이란 공습 우려에 유가 급등…나흘째 하락",
+      "link": "https://www.speconomy.com/news/articleView.html?idxno=421463",
+      "source": "스페셜경제",
+      "published": "2027-01-01T08:54:10+09:00"
+    },
+    {
+      "title": "美 증시 1년 성적표는?…애플·아마존 선전, 엔비디아 최악",
+      "link": "https://biz.sbs.co.kr/article/20000356215",
+      "source": "SBS Biz",
+      "published": "2027-01-01T08:51:00+09:00"
+    },
+    {
+      "title": "빅테크 한해 성적…애플·아마존 선전, 엔비디아 최악",
+      "link": "https://www.yna.co.kr/view/AKR20270101021800009",
+      "source": "연합뉴스",
+      "published": "2027-01-01T08:42:36+09:00",
+      "summary": "미국 증시를 이끌어온 대형 기술주 7개 종목인 이른바 '매그니피센트7'(M7)이 지난해 평균 0.1% 오르는 ..."
+    },
+    {
+      "title": "2026년 뒤흔든 '증시 파탄'…국민의힘, 새해엔 특검·국조 관철할 수 있을까",
+      "link": "https://www.dailian.co.kr/news/view/1734601/2026%EB%85%84-%EB%92%A4%ED%9D%94%EB%93%A0-%EC%A6%9D%EC%8B%9C-%ED%8C%8C%ED%83%84%EA%B5%AD%EB%AF%BC%EC%9D%98%ED%9E%98-2027",
+      "source": "데일리안",
+      "published": "2027-01-01T08:40:00+09:00"
+    },
+    {
+      "title": "’연말 산타랠리 없었다’…뉴욕증시 나흘 연속 하락",
+      "link": "https://www.yonhapnewstv.co.kr/news/AKR20270101084043LCM",
+      "source": "연합뉴스TV",
+      "published": "2027-01-01T08:40:00+09:00"
+    },
+    {
+      "title": "2027년 상반기 코스피 전망 소장님이 한 번 맞춰보시죠",
+      "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452170",
+      "source": "연합인포맥스",
+      "published": "2027-01-01T08:36:41+09:00"
+    },
+    {
+      "title": "테슬라, 뉴욕증시 약세에도 이틀 연속 상승…389.99달러 마감",
+      "link": "https://www.jemin.com/news/articleView.html?idxno=856681",
+      "source": "제민일보",
+      "published": "2027-01-01T08:36:33+09:00"
+    },
+    {
+      "title": "뉴욕증시, 연말 산타랠리 실종…3대 지수 나흘 연속 하락",
+      "link": "https://www.sentv.co.kr/article/view/sentv202701010003",
+      "source": "서울경제TV",
+      "published": "2027-01-01T08:23:48+09:00"
+    },
+    {
+      "title": "뉴욕 증시, 산타 없이 마감…나흘 연속 ‘하락’",
+      "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8753783",
+      "source": "KBS 뉴스",
+      "published": "2027-01-01T08:11:00+09:00"
+    },
+    {
+      "title": "“내 주식은 2부 리그?” 코스닥 승강제에 낙인 우려도",
+      "link": "https://economist.co.kr/article/view/ecn202612310033",
+      "source": "이코노미스트",
+      "published": "2027-01-01T08:04:37+09:00"
+    },
+    {
+      "title": "뉴욕증시, 새해 앞두고 나흘 연속 하락… 유가·금리 급등",
+      "link": "https://biz.chosun.com/stock/overseas_stock/2027/01/01/TEFJQCCDEND2PEOASJL7PKQM3U/",
+      "source": "Chosunbiz",
+      "published": "2027-01-01T08:00:00+09:00"
+    },
+    {
+      "title": "코스피 22.9% 상승한 5177선 마감…코스닥은 15.8% 하락",
+      "link": "https://www.fetv.co.kr/news/articleView.html?idxno=316256",
+      "source": "FETV",
+      "published": "2027-01-01T08:00:00+09:00"
+    },
+    {
+      "title": "코스닥 새내기주 25곳 '반토막'…공모 흥행도 무색",
+      "link": "https://dealsite.co.kr/articles/175680",
+      "source": "딜사이트",
+      "published": "2027-01-01T08:00:00+09:00"
+    },
+    {
+      "title": "올해 한국 증시를 가를 변수는…반도체 쥐고 코스닥 보라[주末머니]",
+      "link": "https://www.asiae.co.kr/article/2026123017393009874",
+      "source": "아시아경제",
+      "published": "2027-01-01T07:45:00+09:00"
+    },
+    {
+      "title": "미국증시 나흘째 하락, 유가 7% 급등…반도체 ETF 4.86%↓",
+      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16315743",
+      "source": "톱스타뉴스",
+      "published": "2027-01-01T07:43:07+09:00"
+    },
+    {
+      "title": "[글로벌 마켓시황] 미 증시 일제히 하락…WTI 6% 가까이 급등",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918984",
+      "source": "SBS 뉴스",
+      "published": "2027-01-01T07:42:12+09:00"
+    },
+    {
+      "title": "산타 없이 끝난 올해 뉴욕증시…나흘연속 하락(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20270101011651072",
+      "source": "연합뉴스",
+      "published": "2027-01-01T07:29:47+09:00",
+      "summary": "김연숙 특파원 = 올해 마지막 거래일인 31일(현지시간) 미국 뉴욕증시 주요 지수가 4거래일 연속 하락 마감했다."
+    },
+    {
+      "title": "합동대응단, 코스닥 바이오사 압수수색…미공개정보 부당이득",
+      "link": "https://stock.mk.co.kr/news/view/1159351",
+      "source": "매일경제 마켓",
+      "published": "2027-01-01T07:29:30+09:00"
+    },
+    {
+      "title": "미래대응기금 운용 개시···코스닥에도 온기 돌까",
+      "link": "https://www.newsway.co.kr/news/view?ud=2026122917005181938",
+      "source": "뉴스웨이",
+      "published": "2027-01-01T07:24:28+09:00"
+    },
+    {
+      "title": "iHeartMedia, 주가 1달러 미달로 Nasdaq 상장폐지 가능성 통보",
+      "link": "https://kr.investing.com/news/sec-filings/article-93CH-2221910",
+      "source": "Investing.com 한국어",
+      "published": "2027-01-01T07:24:00+09:00"
+    },
+    {
+      "title": "美 증시 4년 연속 상승…2027년 ‘AI 거품론’ 시험대",
+      "link": "https://www.kbmaeil.com/article/20270101500032",
+      "source": "경북매일",
+      "published": "2027-01-01T07:09:00+09:00"
+    },
+    {
+      "title": "새해 달라지는 증시 룰… 상폐 기준 개편·코스닥 승강제·배당 세제 손질",
+      "link": "https://biz.chosun.com/stock/stock_general/2027/01/01/CNXQPMWSDNHTDPB2E7BI7GXRFE/",
+      "source": "Chosunbiz",
+      "published": "2027-01-01T07:07:00+09:00",
+      "summary": "새해 달라지는 증시 룰 상폐 기준 개편·코스닥 승강제·배당 세제 손질 흑자기업 상폐 부담 완화 시총 기준 상향 연기 코스닥 우량·일반기업, 세그먼트별 승강제 도입 자사주 소각도 주주환원 인정ISA·BDC 세제 혜택도"
+    },
+    {
+      "title": "S&P 500이 올랐는데 원화로는 왜 손실일까?",
+      "link": "https://contents.premium.naver.com/onedollardive/corporation/contents/270101070321065hj",
+      "source": "네이버 프리미엄콘텐츠",
+      "published": "2027-01-01T07:03:00+09:00"
+    },
+    {
+      "title": "“AI 주가 변동성 일시적…올해는 美주식·금·원자재〔AB 분석〕",
+      "link": "https://www.hankyung.com/article/202612252479i",
+      "source": "한국경제",
+      "published": "2027-01-01T07:00:02+09:00",
+      "summary": "“AI 주가 변동성 일시적…올해는 美주식·금·원자재〔AB 분석〕, 장기 국채&middot;사모주식 비중 축소&hellip;실물자산 중심 재편 AI 투자 공백기엔 변동 커&hellip;헬스케어&middot;에너지&middot;금 주목"
+    },
+    {
+      "title": "뉴욕증시 4일 연속 하락…이란 긴장에 다우 441P↓",
+      "link": "https://www.kbmaeil.com/article/20270101500030",
+      "source": "경북매일",
+      "published": "2027-01-01T07:00:00+09:00"
+    },
+    {
+      "title": "[증시 헤드라인] 새해 벽두부터 증시 비상등…美 이란 재공습 우려에 유가 7% 급등·국채금리 5.2%",
+      "link": "https://www.daily25news.com/news/articleView.html?idxno=11153",
+      "source": "데일리25",
+      "published": "2027-01-01T06:54:25+09:00",
+      "summary": "2027년 새해부터 글로벌 금융시장을 둘러싼 불확실성이 커지고 있다. 미국의 이란 추가 공습 가능성이 제기되면서 국제유가가 급등하고 미국 국채금리까지 치솟았다.뉴"
+    },
+    {
+      "title": "고용 지표가 2027년 초 미국 증시에 활력을 불어넣을 수 있다",
+      "link": "https://es.tradingview.com/news/reuters.com,2026:newsml_L4N4860YC:0/",
+      "source": "TradingView",
+      "published": "2027-01-01T06:53:16+09:00",
+      "summary": "Lewis Krauskopf미국 주식 투자자들은 노동 시장에 주목하며 새해를 맞이할 전망이다. 최신 고용 보고서는 경제 건전성에대한 근거를 제시할 뿐만 아니라 연방준비제도(Fed)의 금리 정책에도 영향을 미칠 가능성이 있다.지난주, 미국 주식시장에 있어 격동의 한 해가…"
+    },
+    {
+      "title": "뉴욕증시, 4일 연속 하락 마감…2022년 이후 최저 상승률",
+      "link": "https://www.fnnews.com/news/202701010651095032",
+      "source": "파이낸셜뉴스",
+      "published": "2027-01-01T06:52:41+09:00"
+    },
+    {
+      "title": "1조 클럽 ETF, 1년새 19개 늘었다…이 펀드 담았다면 수익률 84%",
+      "link": "https://www.mk.co.kr/news/stock/12247586",
+      "source": "매일경제",
+      "published": "2027-01-01T06:51:02+09:00",
+      "summary": "대장ETF, 66개서 85개로 늘어나 순자산규모 20조 넘는 상품도 2종 조선·방산·中 전기차는 타이틀 반납 HANARO Fn K-반도체 수익률 1위"
+    },
+    {
+      "title": "[새해 증시 대전망①] 코스피, 다시 9000피 갈까…NH證 목표치 9200",
+      "link": "https://www.newsian.co.kr/news/articleView.html?idxno=104269",
+      "source": "뉴시안",
+      "published": "2027-01-01T06:45:51+09:00"
+    },
+    {
+      "title": "CEO 사생활 논란에 무너진 기업 신뢰… 주가 4%↓, 평판 손실 1억 달러",
+      "link": "https://www.kdi.re.kr/share/pressContriView?bd_no=53848&pp=10&year=&bd_nm=&pg=1",
+      "source": "KDI 한국개발연구원",
+      "published": "2027-01-01T06:31:53+09:00",
+      "summary": "美기업 임원 일탈 219건 분석하니 직접 비용보다 평판 손실이 막대해 새 고객 확보-합작투자 기회 줄어 불륜사이트 유료 결제자 분석 결과 이용 경찰의 직무 비위율 2배 이상 CEO 이용 시 기업 비리 위험도 2배 잰슨 황 《리더 일탈은 조직 문제가 될까, 인공지능(AI…"
+    },
+    {
+      "title": "[美특징주]엔비디아, 올해 주가 28% 하락…시총 1조3000억달러 증발",
+      "link": "https://www.edaily.co.kr/News/Read?newsId=01653126648593456&mediaCodeNo=257",
+      "source": "이데일리",
+      "published": "2027-01-01T06:30:53+09:00",
+      "summary": "인공지능(AI) 반도체업체 엔비디아(NVDA)가 올해 마지막 거래일에도 하락하며 지난 2022년 이후 가장 부진한 연간 수익률을 기록했다. 31일(현지시간) 인베스팅닷컴에 따르면 엔비디아의 올해 주가는 약 28% 하락했다. 연초 약 4조5000억달러였던 시가총액은 ..…"
+    },
+    {
+      "title": "로빈후드, 가상자산 거래량 부진에 실적 전망 하향…주가 약보합",
+      "link": "https://marketin.edaily.co.kr/News/ReadE?newsId=01646566648593456",
+      "source": "마켓인",
+      "published": "2027-01-01T06:29:35+09:00",
+      "summary": "온라인 증권거래 플랫폼업체 로빈후드(HOOD)가 가상자산 거래량 부진에 따른 4분기 실적 전망 하향 여파로 약보합 마감했다.31일(현지시간) 야후파이낸스에 따르면 골드만삭스는 로빈후드의 4분기 주당순이익(EPS) 전망치를 4% 낮췄다. 투자의견 ‘매수’와 목표가 97달…"
+    },
+    {
+      "title": "[뉴욕증시] 트럼프 머리에 들어간 이란 공격…3대 지수 나흘째↓",
+      "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452163",
+      "source": "연합인포맥스",
+      "published": "2027-01-01T06:27:40+09:00"
+    },
+    {
+      "title": "뉴욕증시, 4일 연속 내림세로 2026년 마감…연간 성적 2022년 이후 가장 부진",
+      "link": "https://www.newspim.com/news/view/20270101000045",
+      "source": "뉴스핌",
+      "published": "2027-01-01T06:22:00+09:00",
+      "summary": "김민정 특파원 = 미국 뉴욕증시에서 주요 지수가 2026년 마지막 거래일에 일제히 하락하며 한 해를 마쳤다. 인공지능(AI) 투자를 둘러싼 불확실성과 미 연방준비제도(Fed)의 긴축으로 요동친 한 해였다. 3대 지수의 연간 상승률은 2022년 이후 가장"
+    },
+    {
+      "title": "AMD, AI 반도체 경쟁 속 기업가치 재평가…엔비디아와 엇갈린 주가 흐름",
+      "link": "https://www.jemin.com/news/articleView.html?idxno=856655",
+      "source": "제민일보",
+      "published": "2027-01-01T06:20:42+09:00"
+    },
+    {
+      "title": "뉴욕증시, 2026년 마지막 거래일 일제히 하락…AI 투자 우려에 기술주 휘청",
+      "link": "https://www.jemin.com/news/articleView.html?idxno=856652",
+      "source": "제민일보",
+      "published": "2027-01-01T06:13:05+09:00",
+      "summary": "미국 뉴욕증시가 2026년 마지막 거래일을 하락세로 마무리했다. 인공지능(AI) 산업의 투자비용 증가와 통화긴축 장기화에 대한 경계심이 확산된 가운데 중동 지역의 지정학적 불확실성까지 겹치면서 위험자산 선호 심리가 위축됐다.31일 마켓워치가 공개한 팩트셋의 잠정 마감…"
+    },
+    {
+      "title": "한미 증시 함께 쉬는 날, 올해는 1월 1일 단 하루",
+      "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=426115",
+      "source": "시사저널e",
+      "published": "2027-01-01T06:10:00+09:00"
+    },
+    {
+      "title": "롤러코스피에 증권사 실적도 '출렁'…올해도 순익 24% 급감 전망",
+      "link": "https://stock.mk.co.kr/news/view/1226486",
+      "source": "매일경제 마켓",
+      "published": "2027-01-01T06:10:00+09:00"
+    },
+    {
+      "title": "롤러코스피에 증권사 실적도 '출렁'…올해도 순익 24% 급감 전망",
+      "link": "https://www.yna.co.kr/view/AKR20261231077600008",
+      "source": "연합뉴스",
+      "published": "2027-01-01T06:10:00+09:00"
+    },
+    {
+      "title": "[5대 금융회장 전망] ① \"4% 성장, AI 투자에 달렸다…코스피 최고 9,000대\"",
+      "link": "https://www.yna.co.kr/view/AKR20261231112600002",
+      "source": "연합뉴스",
+      "published": "2027-01-01T06:01:01+09:00"
+    },
+    {
+      "title": "올해 증시도 외국인 손에…연말 매도세 주춤, '사자' 전환 언제쯤?",
+      "link": "https://www.yna.co.kr/view/AKR20261229128700008",
+      "source": "연합뉴스",
+      "published": "2027-01-01T06:00:16+09:00"
+    },
+    {
+      "title": "코스피 4000이냐 9300이냐....2027년 증시 향방은?",
+      "link": "https://m.joseilbo.com/news/view.htm?newsid=582969",
+      "source": "조세일보",
+      "published": "2027-01-01T06:00:00+09:00"
+    },
+    {
+      "title": "반도체, 코스피 방향성 좌우…\"외국인 수급 韓 증시에 관건\" [2027 증시 전망- 국내]",
+      "link": "https://www.fntimes.com/html/view.php?ud=202612311904262524179ad43907_18",
+      "source": "한국금융신문",
+      "published": "2027-01-01T06:00:00+09:00"
+    },
+    {
+      "title": "AI, 글로벌 증시 키 플레이어…\"투자 경쟁에서 수익 증명으로\" [2027 증시 전망- 해외]",
+      "link": "https://www.fntimes.com/html/view.php?ud=202612312159593638179ad43907_18",
+      "source": "한국금융신문",
+      "published": "2027-01-01T06:00:00+09:00"
+    },
+    {
+      "title": "2026년 코스피 올랐어도 가계 자산 좌우한 건 여전히 집값? 모의계산 해보니",
+      "link": "https://www.khan.co.kr/article/202701010600051",
+      "source": "경향신문",
+      "published": "2027-01-01T06:00:00+09:00"
+    },
+    {
+      "title": "‘주가 누르기 방지법’에 상장사 971곳 사정권⋯‘증여 러시’ 온다",
+      "link": "https://www.etoday.co.kr/news/view/2667409",
+      "source": "이투데이",
+      "published": "2027-01-01T06:00:00+09:00"
+    },
+    {
+      "title": "한올바이오파마ㆍ셀트리온, 유가증권시장 2026년 주가상승률 Top100",
+      "link": "http://www.newsmp.com/news/articleView.html?idxno=260291",
+      "source": "의약뉴스",
+      "published": "2027-01-01T06:00:00+09:00"
+    },
+    {
+      "title": "[0101주요일정] 한국거래소, 상장폐지 기준 완화 시행 등",
+      "link": "https://www.infostockdaily.co.kr/news/articleView.html?idxno=219690",
+      "source": "인포스탁데일리",
+      "published": "2027-01-01T06:00:00+09:00"
+    },
+    {
+      "title": "엔비디아, AI 투자 열풍 속 주가 조정…2027년 실적 성장 시험대",
+      "link": "https://www.jemin.com/news/articleView.html?idxno=856648",
+      "source": "제민일보",
+      "published": "2027-01-01T05:56:12+09:00"
+    },
+    {
+      "title": "애널로그디바이시스, 美 반도체 생산시설 인수에도 주가 하락",
+      "link": "https://marketin.edaily.co.kr/News/ReadE?newsId=01505526648593456",
+      "source": "마켓인",
+      "published": "2027-01-01T05:44:41+09:00"
+    },
+    {
+      "title": "앤스로픽, 클로드 개인정보 수집 관련 피소…주가 급락",
+      "link": "https://marketin.edaily.co.kr/News/ReadE?newsId=01495686648593456",
+      "source": "마켓인",
+      "published": "2027-01-01T05:36:43+09:00"
+    },
+    {
+      "title": "[신년특집] 코스피 9300 다시 갈까…2027년 한국 증시를 좌우할 6대 핵심 변수",
+      "link": "https://www.daily25news.com/news/articleView.html?idxno=11145",
+      "source": "데일리25",
+      "published": "2027-01-01T05:13:44+09:00",
+      "summary": "2027년 새해가 밝았다. 사상 처음 코스피 9000시대를 열었다가 반년 만에 5000선까지 밀려난 한국 증시는 올해 다시 상승 동력을 확보할 수 있을까.지난해"
+    },
+    {
+      "title": "데이터도그, 내부 시스템 해킹에 고객 정보 유출 우려…주가 하락",
+      "link": "https://marketin.edaily.co.kr/News/ReadE?newsId=01387446648593456",
+      "source": "마켓인",
+      "published": "2027-01-01T04:57:36+09:00"
+    },
+    {
+      "title": "앤트로픽, 상장 28일 만에 37%↑…미 대형 IPO 최고 기록",
+      "link": "https://www.blockmedia.co.kr/archives/1185828",
+      "source": "블록미디어",
+      "published": "2027-01-01T04:38:41+09:00"
+    },
+    {
+      "title": "'어게인 9000피'? 코스피 새해 전망 보니… \"반도체 품고 코스닥 보세요\"",
+      "link": "https://www.hankookilbo.com/news/article/A2026122415120003873",
+      "source": "한국일보",
+      "published": "2027-01-01T04:30:00+09:00"
+    },
+    {
+      "title": "데이터독 주가가 하락한 이유는?",
+      "link": "https://kr.investing.com/news/stock-market-news/article-93CH-2221819",
+      "source": "Investing.com 한국어",
+      "published": "2027-01-01T04:20:00+09:00"
+    },
+    {
+      "title": "프론티어 주가가 이날 급락한 이유는?",
+      "link": "https://kr.investing.com/news/stock-market-news/article-93CH-2221811",
+      "source": "Investing.com 한국어",
+      "published": "2027-01-01T04:12:00+09:00"
+    }
+  ],
+  "intl": {
+    "title": "해외 주식·증시 스크랩",
+    "top_issues": [
+      {
+        "title": "2027년 주택 시장 예측: 모기지 금리, 주택 가격 및 AI 와일드카드",
+        "link": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html",
+        "source": "CNBC",
+        "published": "2027-01-01T03:06:35+09:00",
+        "latest": "2027-01-02T02:37:00+09:00",
+        "mention_count": 17,
+        "sources": [
+          "CNBC",
+          "The Motley Fool",
+          "MarketWatch",
+          "Nasdaq",
+          "Yahoo Finance",
+          "AOL.com",
+          "The Defiant",
+          "U.S. News - Money",
+          "WSJ",
+          "Business Insider",
+          "Bloomberg",
+          "Barron's"
+        ],
+        "title_en": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card"
+      },
+      {
+        "title": "월스트리트는 AI 집중으로 인해 양방향으로 감소함에 따라 2027년 S&P 500 지수가 6~23% 상승할 것으로 예상합니다.",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPSVZsbDQxQUlnUFM4VUJab0lOX1cyd0F6MkZUeTdKSHA5Nl9hMEI0bVJmR0hyMXNWaVVNc0Fwdk1POHB2YmF4bFhNaUJiV0tGQlNRbllBUU96ZHA2eWNVdGhqU250c3JNODJPeUpES0FHdjlsLVE?oc=5",
+        "source": "BigGo Finance",
+        "published": "2027-01-01T04:05:00+09:00",
+        "latest": "2027-01-02T02:15:06+09:00",
+        "mention_count": 15,
+        "sources": [
+          "BigGo Finance",
+          "Nasdaq",
+          "The Motley Fool",
+          "Yahoo Finance",
+          "thebusinessjournal.com",
+          "Reuters",
+          "TheGrio",
+          "Kansas City Star",
+          "Bloomberg.com",
+          "The Bismarck Tribune",
+          "MenaFN",
+          "24/7 Wall St."
+        ],
+        "title_en": "Wall Street Sees 6% to 23% S&P 500 Gains in 2027 as AI Concentration Cuts Both Ways"
+      },
+      {
+        "title": "SpaceX 주식은 2027년 매수인가요?",
+        "link": "https://www.nasdaq.com/articles/spacex-stock-buy-2027",
+        "source": "Nasdaq",
+        "published": "2027-01-01T03:42:00+09:00",
+        "latest": "2027-01-02T03:01:00+09:00",
+        "mention_count": 8,
+        "sources": [
+          "Nasdaq",
+          "Reuters",
+          "The Motley Fool",
+          "Yahoo Finance",
+          "Investing.com",
+          "Investor's Business Daily",
+          "NDTV Profit",
+          "24/7 Wall St."
+        ],
+        "title_en": "Is SpaceX Stock a Buy for 2027?"
+      },
+      {
+        "title": "2026년 마지막 날 밀 가격 하락",
+        "link": "https://www.nasdaq.com/articles/wheat-slipping-lower-final-day-2026",
+        "source": "Nasdaq",
+        "published": "2027-01-01T04:37:00+09:00",
+        "latest": "2027-01-02T02:22:00+09:00",
+        "mention_count": 8,
+        "sources": [
+          "Nasdaq",
+          "Kiplinger",
+          "MarketWatch",
+          "Investor's Business Daily",
+          "Yahoo Finance",
+          "The Motley Fool",
+          "CNN",
+          "24/7 Wall St."
+        ],
+        "title_en": "Wheat Slipping Lower on the Final Day of 2026"
+      },
+      {
+        "title": "원유 강세와 치솟는 국채 수익률에 대한 달러 랠리",
+        "link": "https://www.nasdaq.com/articles/dollar-rallies-crude-oil-strength-and-soaring-t-note-yields",
+        "source": "Nasdaq",
+        "published": "2027-01-01T06:57:00+09:00",
+        "latest": "2027-01-02T02:12:49+09:00",
+        "mention_count": 8,
+        "sources": [
+          "Nasdaq",
+          "Bloomberg",
+          "La Voce di New York",
+          "Investing.com",
+          "24/7 Wall St.",
+          "The Motley Fool",
+          "PrimeXBT",
+          "Traders Union"
+        ],
+        "title_en": "Dollar Rallies on Crude Oil Strength and Soaring T-Note Yields"
+      }
+    ],
+    "sections": [
+      {
+        "name": "시황",
+        "articles": [
+          {
+            "title": "올해 상위 및 하위 3개 주식 — 그리고 후발주가 다시 정상 궤도에 오르기 위해 필요한 것",
+            "link": "https://www.cnbc.com/investingclub/2026/12/31/our-top-and-bottom-3-stocks-this-year-and-what-the-laggards-need-to-get-back-on-track.html",
+            "source": "CNBC",
+            "published": "2027-01-01T04:29:07+09:00",
+            "latest": "2027-01-02T02:45:01+09:00",
+            "mention_count": 5,
+            "sources": [
+              "CNBC",
+              "WSJ",
+              "Bloomberg.com",
+              "Nasdaq",
+              "The Motley Fool"
+            ],
+            "title_en": "Our top and bottom 3 stocks this year — and what the laggards need to get back on track"
+          },
+          {
+            "title": "글로벌 시장은 문을 닫았고, 새해를 맞아 다음 주에 다시 열릴 예정입니다.",
+            "link": "https://apnews.com/article/stock-markets-holiday-trump-dollar-inflation-336451e25b4884a601ec0e85366b7543",
+            "source": "AP News",
+            "published": "2027-01-01T17:11:00+09:00",
+            "latest": "2027-01-02T02:00:00+09:00",
+            "mention_count": 5,
+            "sources": [
+              "AP News",
+              "Cincinnati Enquirer",
+              "Naples Daily News",
+              "AgroLatam",
+              "MarketWatch"
+            ],
+            "title_en": "Global markets are closed, set to reopen next week for the new year"
+          },
+          {
+            "title": "연말 퀀텀 랠리에서 Bitcoin Pares 이익",
+            "link": "https://www.wsj.com/finance/currencies/bitcoin-stages-year-end-rally-on-quantum-consensus-hopes-876a9993",
+            "source": "WSJ",
+            "published": "2027-01-01T04:17:00+09:00",
+            "latest": "2027-01-01T20:36:19+09:00",
+            "mention_count": 5,
+            "sources": [
+              "WSJ",
+              "Nasdaq",
+              "CNBC",
+              "Business Insider",
+              "Investing.com"
+            ],
+            "title_en": "Bitcoin Pares Gains From Year-End Quantum Rally"
+          },
+          {
+            "title": "컴포트 시스템(FIX)이 오늘날 더 넓은 시장보다 더 하락한 이유",
+            "link": "https://www.nasdaq.com/articles/why-comfort-systems-fix-dipped-more-broader-market-today-0",
+            "source": "Nasdaq",
+            "published": "2027-01-01T06:50:00+09:00",
+            "latest": "2027-01-02T02:45:02+09:00",
+            "mention_count": 2,
+            "sources": [
+              "Nasdaq",
+              "The Motley Fool"
+            ],
+            "title_en": "Why Comfort Systems (FIX) Dipped More Than Broader Market Today"
+          },
+          {
+            "title": "IDEAYA Biosciences, Nasdaq 상장 규정 5635(c)(4)에 따른 유도 보조금 발표",
+            "link": "https://www.morningstar.com/news/pr-newswire/20270101sf28510/ideaya-biosciences-announces-inducement-grants-under-nasdaq-listing-rule-5635c4",
+            "source": "Morningstar",
+            "published": "2027-01-01T20:00:00+09:00",
+            "latest": "2027-01-02T00:53:00+09:00",
+            "mention_count": 2,
+            "sources": [
+              "Morningstar",
+              "Nasdaq"
+            ],
+            "title_en": "IDEAYA Biosciences Announces Inducement Grants under Nasdaq Listing Rule 5635(c)(4)"
+          },
+          {
+            "title": "오늘, 12월 31일 주식 시장: 석유 스파이크로 인해 항공사 마진이 압박됨에 따라 JetBlue 주가 13% 하락",
+            "link": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-jetblue-falls-13-as-oil-spike-squeezes-airline-margins/",
+            "source": "The Motley Fool",
+            "published": "2027-01-01T08:03:53+09:00",
+            "latest": "2027-01-01T10:30:00+09:00",
+            "mention_count": 2,
+            "sources": [
+              "The Motley Fool",
+              "Nasdaq"
+            ],
+            "title_en": "Stock Market Today, Dec. 31: JetBlue Falls 13% as Oil Spike Squeezes Airline Margins"
+          },
+          {
+            "title": "오늘의 주식 시장: S&P 500 SPX 7,266, Nasdaq IXIC 24,493, Dow DJI 49,521; FCX +12.5%, 7,477 상승 목표",
+            "link": "https://www.tradingnews.com/news/stock-market-today-sp-500-spx-eyes-7477-target-dow-dji-nasdaq-ixic-end-2026-lower-jblu-falls-13",
+            "source": "TradingNEWS",
+            "published": "2027-01-02T02:03:58+09:00",
+            "latest": "2027-01-02T02:03:58+09:00",
+            "mention_count": 1,
+            "sources": [
+              "TradingNEWS"
+            ],
+            "title_en": "Stock Market Today: S&P 500 SPX 7,266, Nasdaq IXIC 24,493, Dow DJI 49,521; FCX +12.5%, 7,477 Upside Target"
+          },
+          {
+            "title": "이스라엘 주식은 거래 마감시 하락합니다. TA 35 0.09% 감소",
+            "link": "https://www.investing.com/news/stock-market-news/israel-stocks-lower-at-close-of-trade-ta-35-down-009-5109703",
+            "source": "Investing.com",
+            "published": "2027-01-02T00:55:02+09:00",
+            "latest": "2027-01-02T00:55:02+09:00",
+            "mention_count": 1,
+            "sources": [
+              "Investing.com"
+            ],
+            "title_en": "Israel stocks lower at close of trade; TA 35 down 0.09%"
+          },
+          {
+            "title": "합쳐서 100달러 미만으로 구매할 수 있는 금융주 4개",
+            "link": "https://www.nasdaq.com/articles/4-financial-stocks-buy-cost-less-100-combined",
+            "source": "Nasdaq",
+            "published": "2027-01-01T19:46:00+09:00",
+            "latest": "2027-01-01T19:46:00+09:00",
+            "mention_count": 1,
+            "sources": [
+              "Nasdaq"
+            ],
+            "title_en": "4 Financial Stocks to Buy That Cost Less Than $100 Combined"
+          }
+        ]
+      },
+      {
+        "name": "연준·경제",
+        "articles": [
+          {
+            "title": "트레이더들은 인플레이션 위험이 높아지면서 6월까지 연준이 세 차례 금리를 인상할 것으로 예상하고 있습니다.",
+            "link": "https://www.reuters.com/business/traders-expect-three-fed-rate-hikes-by-june-inflation-risks-rise-2026-12-31/",
+            "source": "Reuters",
+            "published": "2027-01-01T04:20:48+09:00",
+            "latest": "2027-01-02T02:22:10+09:00",
+            "mention_count": 5,
+            "sources": [
+              "Reuters",
+              "Moomoo",
+              "Nasdaq",
+              "Investing.com",
+              "CNBC"
+            ],
+            "title_en": "Traders expect three Fed rate hikes by June as inflation risks rise"
+          },
+          {
+            "title": "트럼프, 캐나다 자동차 관세 35%로 인상",
+            "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+            "source": "CNBC",
+            "published": "2027-01-01T08:22:08+09:00",
+            "latest": "2027-01-02T02:05:00+09:00",
+            "mention_count": 4,
+            "sources": [
+              "CNBC",
+              "FXEmpire",
+              "The Motley Fool",
+              "Nasdaq"
+            ],
+            "title_en": "Trump hikes Canada auto tariffs to 35%"
+          },
+          {
+            "title": "미국 경제는 탄탄한 기반을 갖추고 있지만 새로운 위험으로 인해 2027년에 진입합니다.",
+            "link": "https://www.japantimes.co.jp/business/2027/01/01/economy/us-economy-2027-solid-footing-new-risks/",
+            "source": "The Japan Times",
+            "published": "2027-01-01T11:10:00+09:00",
+            "latest": "2027-01-02T01:26:02+09:00",
+            "mention_count": 4,
+            "sources": [
+              "The Japan Times",
+              "The Motley Fool",
+              "Nasdaq",
+              "Yahoo Finance"
+            ],
+            "title_en": "The U.S. economy enters 2027 on solid footing but with new risks"
+          },
+          {
+            "title": "연준, 연말 앞두고 레포 시설에 205억 달러 투입",
+            "link": "https://www.reuters.com/legal/transactional/fed-injects-205b-repo-facility-ahead-year-end-2026-12-31/",
+            "source": "Reuters",
+            "published": "2027-01-01T05:06:49+09:00",
+            "latest": "2027-01-01T17:05:30+09:00",
+            "mention_count": 3,
+            "sources": [
+              "Reuters",
+              "The Guardian",
+              "CNBC"
+            ],
+            "title_en": "Fed injects $20.5 billion in repo facility ahead of year-end"
+          },
+          {
+            "title": "미국이 새로운 관세를 부과한 후 구리 가격 상승",
+            "link": "https://www.wsj.com/finance/commodities-futures/copper-jumps-after-u-s-imposes-new-tariff-ac47ca50",
+            "source": "WSJ",
+            "published": "2027-01-01T05:02:00+09:00",
+            "latest": "2027-01-01T15:11:00+09:00",
+            "mention_count": 2,
+            "sources": [
+              "WSJ",
+              "Nasdaq"
+            ],
+            "title_en": "Copper Jumps After U.S. Imposes New Tariff"
+          }
+        ]
+      },
+      {
+        "name": "기타",
+        "articles": [
+          {
+            "title": "엔비디아는 여전히 소유하기에 가장 좋은 AI 주식인가요?",
+            "link": "https://www.nasdaq.com/articles/nvidia-still-best-ai-stock-own",
+            "source": "Nasdaq",
+            "published": "2027-01-01T03:55:00+09:00",
+            "latest": "2027-01-02T03:00:00+09:00",
+            "mention_count": 7,
+            "sources": [
+              "Nasdaq",
+              "The New York Times",
+              "The Motley Fool",
+              "Yahoo Finance",
+              "Investing.com",
+              "MarketWatch",
+              "TipRanks"
+            ],
+            "title_en": "Is Nvidia Still the Best AI Stock to Own?"
+          },
+          {
+            "title": "투자자들은 알파벳에 대해 걱정해야 할까요?",
+            "link": "https://www.nasdaq.com/articles/should-investors-be-worried-about-alphabet",
+            "source": "Nasdaq",
+            "published": "2027-01-01T03:27:00+09:00",
+            "latest": "2027-01-02T01:41:21+09:00",
+            "mention_count": 7,
+            "sources": [
+              "Nasdaq",
+              "Benzinga",
+              "This is Money",
+              "The Business Journals",
+              "Yahoo Finance",
+              "MarketWatch",
+              "WFAA"
+            ],
+            "title_en": "Should Investors Be Worried About Alphabet?"
+          },
+          {
+            "title": "옥수수는 정오에 약간의 새해 전야 손실을 기록했습니다.",
+            "link": "https://www.nasdaq.com/articles/corn-posting-slight-new-years-eve-losses-midday",
+            "source": "Nasdaq",
+            "published": "2027-01-01T04:37:00+09:00",
+            "latest": "2027-01-02T02:45:00+09:00",
+            "mention_count": 6,
+            "sources": [
+              "Nasdaq",
+              "www.stonex.com",
+              "Investing.com",
+              "24/7 Wall St.",
+              "Yahoo Finance",
+              "MarketWatch"
+            ],
+            "title_en": "Corn Posting Slight New Years Eve Losses at Midday"
+          },
+          {
+            "title": "워렌 버핏이 말년에 죽음을 직면하는 법을 배운 방법",
+            "link": "https://www.wsj.com/business/how-warren-buffett-learned-to-face-death-in-his-final-years-c881f20d",
+            "source": "WSJ",
+            "published": "2027-01-01T10:00:00+09:00",
+            "latest": "2027-01-02T02:15:00+09:00",
+            "mention_count": 5,
+            "sources": [
+              "WSJ",
+              "Fortune",
+              "24/7 Wall St.",
+              "MarketWatch",
+              "The Motley Fool"
+            ],
+            "title_en": "How Warren Buffett Learned to Face Death in His Final Years"
+          },
+          {
+            "title": "Hycroft Mining Stock이 목요일에 이익을 낸 이유",
+            "link": "https://www.nasdaq.com/articles/why-hycroft-mining-stock-eked-out-gain-thursday",
+            "source": "Nasdaq",
+            "published": "2027-01-01T10:08:00+09:00",
+            "latest": "2027-01-02T01:03:26+09:00",
+            "mention_count": 4,
+            "sources": [
+              "Nasdaq",
+              "BeInCrypto",
+              "The Motley Fool",
+              "Yahoo Finance"
+            ],
+            "title_en": "Why Hycroft Mining Stock Eked out a Gain on Thursday"
+          },
+          {
+            "title": "비트코인이 $49,300라는 가격을 무시하기에는 너무 저렴합니까?",
+            "link": "https://www.nasdaq.com/articles/bitcoin-too-cheap-ignore-49300",
+            "source": "Nasdaq",
+            "published": "2027-01-01T12:53:00+09:00",
+            "latest": "2027-01-02T02:04:26+09:00",
+            "mention_count": 3,
+            "sources": [
+              "Nasdaq",
+              "The Motley Fool",
+              "Yahoo Finance"
+            ],
+            "title_en": "Is Bitcoin Too Cheap to Ignore at $49,300?"
+          },
+          {
+            "title": "독점 | FAA, AI 기술 계약업체 지분 거래 체결",
+            "link": "https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411",
+            "source": "WSJ",
+            "published": "2027-01-01T04:00:00+09:00",
+            "latest": "2027-01-01T06:18:13+09:00",
+            "mention_count": 3,
+            "sources": [
+              "WSJ",
+              "Nasdaq",
+              "CNBC"
+            ],
+            "title_en": "Exclusive | FAA Inks Deal for Stake in AI Technology Contractor"
+          },
+          {
+            "title": "휴머노이드는 잊어버리세요. 실제 로봇 혁명은 52톤의 건설 근육입니다.",
+            "link": "https://www.wsj.com/tech/ai/construction-industry-autonomous-excavator-bba3937b",
+            "source": "WSJ",
+            "published": "2027-01-01T19:30:00+09:00",
+            "latest": "2027-01-02T01:04:28+09:00",
+            "mention_count": 2,
+            "sources": [
+              "WSJ",
+              "Yahoo Finance"
+            ],
+            "title_en": "Forget Humanoids. The Real Robot Revolution Is 52 Tons of Construction Muscle."
+          },
+          {
+            "title": "SpaceX의 가치는 2조 1천억 달러입니까? 그 이유 1가지.",
+            "link": "https://www.nasdaq.com/articles/spacex-worth-21-trillion-1-reason-why-it",
+            "source": "Nasdaq",
+            "published": "2027-01-01T16:20:00+09:00",
+            "latest": "2027-01-02T00:45:00+09:00",
+            "mention_count": 2,
+            "sources": [
+              "Nasdaq",
+              "MarketWatch"
+            ],
+            "title_en": "Is SpaceX Worth $2.1 Trillion? 1 Reason Why It Is."
+          },
+          {
+            "title": "미국과 캐나다의 싸움에서 놀라운 승자가 나왔습니다: 중국",
+            "link": "https://www.wsj.com/world/china-winner-carney-trade-fight-ac4dd8b0",
+            "source": "WSJ",
+            "published": "2027-01-01T12:01:25+09:00",
+            "latest": "2027-01-01T22:55:00+09:00",
+            "mention_count": 2,
+            "sources": [
+              "WSJ",
+              "Nasdaq"
+            ],
+            "title_en": "America’s Fight With Canada Has a Surprise Winner: China"
+          },
+          {
+            "title": "오늘의 곰: PulteGroup(PHM)",
+            "link": "https://www.nasdaq.com/articles/bear-day-pultegroup-phm-0",
+            "source": "Nasdaq",
+            "published": "2027-01-01T17:30:00+09:00",
+            "latest": "2027-01-01T22:36:38+09:00",
+            "mention_count": 2,
+            "sources": [
+              "Nasdaq",
+              "Baltimore Sun"
+            ],
+            "title_en": "Bear of the Day: PulteGroup (PHM)"
+          },
+          {
+            "title": "트럼프의 2026년 최고 대형주 매입액은 거의 3배로 증가",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/trump-best-big-stock-buy-174349925.html",
+            "source": "Yahoo Finance",
+            "published": "2027-01-02T02:43:49+09:00",
+            "latest": "2027-01-02T02:43:49+09:00",
+            "mention_count": 1,
+            "sources": [
+              "Yahoo Finance"
+            ],
+            "title_en": "Trump’s Best Big Stock Buy of 2026 Nearly Tripled"
+          },
+          {
+            "title": "지금 MediaAlpha (MAX) 주식이 저평가되어 있나요?",
+            "link": "https://www.nasdaq.com/articles/mediaalpha-max-stock-undervalued-right-now-0",
+            "source": "Nasdaq",
+            "published": "2027-01-01T22:40:00+09:00",
+            "latest": "2027-01-01T22:40:00+09:00",
+            "mention_count": 1,
+            "sources": [
+              "Nasdaq"
+            ],
+            "title_en": "Is MediaAlpha (MAX) Stock Undervalued Right Now?"
+          },
+          {
+            "title": "새해 세일: 1월의 AI 주식 추천이 실시간으로 공개됩니다. 55% 할인된 가격으로 잠금 해제하세요",
+            "link": "https://www.investing.com/news/stock-market-news/new-year-sale-januarys-ai-stock-picks-are-live-unlock-them-with-55-off-5109672",
+            "source": "Investing.com",
+            "published": "2027-01-01T20:00:16+09:00",
+            "latest": "2027-01-01T20:00:16+09:00",
+            "mention_count": 1,
+            "sources": [
+              "Investing.com"
+            ],
+            "title_en": "NEW YEAR SALE: January’s AI stock picks are LIVE. Unlock them with 55% off"
+          },
+          {
+            "title": "TotalEnergies, Adani Green JV에 1억 6,600만 달러 추가 투자",
+            "link": "https://www.investing.com/news/stock-market-news/totalenergies-to-invest-166-mln-more-in-adani-green-jv-93CH-5109644",
+            "source": "Investing.com",
+            "published": "2027-01-01T18:03:53+09:00",
+            "latest": "2027-01-01T18:03:53+09:00",
+            "mention_count": 1,
+            "sources": [
+              "Investing.com"
+            ],
+            "title_en": "TotalEnergies to invest $166 mln more in Adani Green JV"
+          }
+        ]
+      }
+    ],
+    "total_articles": 236,
+    "total_issues": 36,
+    "raw": [
+      {
+        "title": "단 4개의 월별 배당주로 2027년에 $5,000의 수동 소득을 창출하세요",
+        "link": "https://247wallst.com/investing/2027/01/01/make-5000-in-passive-income-in-2027-with-just-4-monthly-dividend-stocks/",
+        "source": "24/7 Wall St.",
+        "published": "2027-01-02T03:01:00+09:00",
+        "title_en": "Make $5,000 in Passive Income in 2027 With Just 4 Monthly Dividend Stocks"
+      },
+      {
+        "title": "'8년의 고문이었다': 내 여동생이 부모님의 재산 180만 달러를 비웠다. 그녀는 그것을 아주 쉽게 해냈습니다.",
+        "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2027-01-02T03:00:00+09:00",
+        "title_en": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily."
+      },
+      {
+        "title": "Cisco는 2026년 Dow 30 주식 중 가장 좋은 성적을 거뒀고 Nike는 최악이었습니다.",
+        "link": "https://www.investing.com/news/stock-market-news/cisco-best-performing-dow-30-stock-of-2026-while-nike-is-the-worst-5109708",
+        "source": "Investing.com",
+        "published": "2027-01-02T02:54:10+09:00",
+        "title_en": "Cisco best performing Dow 30 stock of 2026, while Nike is the worst"
+      },
+      {
+        "title": "시장이 과대평가되어 있다고 걱정하시나요? 역사는 이것이 가장 현명한 장기적 조치라고 말합니다.",
+        "link": "https://www.fool.com/investing/2027/01/01/worried-that-the-market-is-overvalued-history-says-this-is-the-smartest-long-term-move/",
+        "source": "The Motley Fool",
+        "published": "2027-01-02T02:45:02+09:00",
+        "title_en": "Worried That the Market Is Overvalued? History Says This Is the Smartest Long-Term Move."
+      },
+      {
+        "title": "이번 주 Arqit Quantum 주식이 21% 급등한 이유",
+        "link": "https://www.fool.com/coverage/market-movers/2027/01/01/why-arqit-quantum-stock-surged-21-this-week/",
+        "source": "The Motley Fool",
+        "published": "2027-01-02T02:45:01+09:00",
+        "title_en": "Why Arqit Quantum Stock Surged 21% This Week"
+      },
+      {
+        "title": "'이것 때문에 밤에 잠이 안 온다': 악성 AI 에이전트가 내 은행 계좌와 저축한 돈을 탕진할 수 있을까?",
+        "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2027-01-02T02:45:00+09:00",
+        "title_en": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?"
+      },
+      {
+        "title": "트럼프의 2026년 최고 대형주 매입액은 거의 3배로 증가",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/trump-best-big-stock-buy-174349925.html",
+        "source": "Yahoo Finance",
+        "published": "2027-01-02T02:43:49+09:00",
+        "title_en": "Trump’s Best Big Stock Buy of 2026 Nearly Tripled"
+      },
+      {
+        "title": "월스트리트는 5년 연속 GameStop을 조롱했습니다. 조용한 대차대조표 변화로 인해 계속 구매하게 되었습니다",
+        "link": "https://247wallst.com/investing/2027/01/01/wall-street-mocked-gamestop-for-five-straight-years-the-quiet-balance-sheet-shift-keeping-me-buying/",
+        "source": "24/7 Wall St.",
+        "published": "2027-01-02T02:37:00+09:00",
+        "title_en": "Wall Street Mocked GameStop for Five Straight Years—The Quiet Balance-Sheet Shift Keeping Me Buying"
+      },
+      {
+        "title": "2027년에 경기 침체가 다가온다면 역사에 따르면 인내심 있는 투자자들에게는 희망이 있습니다",
+        "link": "https://www.nasdaq.com/articles/if-recession-coming-2027-history-says-theres-silver-lining-patient-investors",
+        "source": "Nasdaq",
+        "published": "2027-01-02T02:35:00+09:00",
+        "title_en": "If a Recession Is Coming in 2027, History Says There's a Silver Lining for Patient Investors"
+      },
+      {
+        "title": "Tesla는 지난 3년 동안 하지 않았던 일을 하려고 합니다. 주식은 매수인가?",
+        "link": "https://www.fool.com/investing/2027/01/01/tesla-is-about-to-do-something-it-hasn-t-done-in-3-years-is-the-stock-a-buy/",
+        "source": "The Motley Fool",
+        "published": "2027-01-02T02:30:02+09:00",
+        "title_en": "Tesla Is About to Do Something It Hasn't Done in 3 Years. Is the Stock a Buy?"
+      },
+      {
+        "title": "OpenAI, Anthropic, Google, Meta 및 기타 AI 회사는 1월 1일부터 발효되는 뉴욕의 RAISE Act에 따라 규제됩니다.",
+        "link": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+        "source": "CNBC",
+        "published": "2027-01-02T02:22:10+09:00",
+        "title_en": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1"
+      },
+      {
+        "title": "'나는 이 기회를 날려버리고 싶지 않다': 나는 $850,000 IRA를 상속받았다. 저는 300,000달러의 모기지를 5%로 갖고 있습니다. 내가 갚아줄까?",
+        "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2027-01-02T02:22:00+09:00",
+        "title_en": "‘I don’t want to blow this opportunity’: I inherited an $850,000 IRA. I have a $300,000 mortgage at 5%. Do I pay it off?"
+      },
+      {
+        "title": "월스트리트 분석가들은 2027년에 S&P 500이 반등할 것으로 예상하지만, 상황은 험난해 보입니다.",
+        "link": "https://www.benzinga.com/markets/market-summary/26/01/64548176/wall-street-analysts-see-the-sp-500-rallying-in-2027-but-the-road-looks-rocky",
+        "source": "Benzinga",
+        "published": "2027-01-02T02:15:06+09:00",
+        "title_en": "Wall Street Analysts See the S&P 500 Rallying in 2027, but the Road Looks Rocky"
+      },
+      {
+        "title": "2027년에 경기 침체가 다가온다면 역사에 따르면 인내심 있는 투자자들에게는 희망이 있습니다",
+        "link": "https://www.fool.com/investing/2027/01/01/if-a-recession-is-coming-in-2027-history-says-theres-a-silver-lining-for-patient-investors/",
+        "source": "The Motley Fool",
+        "published": "2027-01-02T02:15:02+09:00",
+        "title_en": "If a Recession Is Coming in 2027, History Says There's a Silver Lining for Patient Investors"
+      },
+      {
+        "title": "워렌 버핏은 부를 늘릴 수 있는 3가지 '마법의 콩'을 발견했습니다. 나는 그것들이 매우 귀중하다고 생각합니다.",
+        "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2027-01-02T02:15:00+09:00",
+        "title_en": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable."
+      },
+      {
+        "title": "미국 연방준비제도(Fed)의 매파적인 기조와 달러 강세에 초점이 맞춰지면서 금 가장자리가 하락했습니다.",
+        "link": "https://tradersunion.com/news/commodities/show/4934477-gold-pressured-by-us-federal/",
+        "source": "Traders Union",
+        "published": "2027-01-02T02:12:49+09:00",
+        "title_en": "Gold edges lower as hawkish US Federal Reserve tone and strong dollar remain in focus"
+      },
+      {
+        "title": "2027년에 약세장이 닥친다면 비용이 많이 드는 실수를 피하십시오",
+        "link": "https://www.nasdaq.com/articles/if-bear-market-strikes-2027-avoid-making-costly-mistake",
+        "source": "Nasdaq",
+        "published": "2027-01-02T02:05:00+09:00",
+        "title_en": "If a Bear Market Strikes in 2027, Avoid Making This Costly Mistake"
+      },
+      {
+        "title": "COIN 주식은 더 큰 암호화폐 시장 이야기의 중심에 있습니다",
+        "link": "https://finance.yahoo.com/markets/crypto/articles/coin-stock-center-bigger-crypto-170426419.html",
+        "source": "Yahoo Finance",
+        "published": "2027-01-02T02:04:26+09:00",
+        "title_en": "COIN Stock Is at the Center of a Bigger Crypto Market Story"
+      },
+      {
+        "title": "오늘의 주식 시장: S&P 500 SPX 7,266, Nasdaq IXIC 24,493, Dow DJI 49,521; FCX +12.5%, 7,477 상승 목표",
+        "link": "https://www.tradingnews.com/news/stock-market-today-sp-500-spx-eyes-7477-target-dow-dji-nasdaq-ixic-end-2026-lower-jblu-falls-13",
+        "source": "TradingNEWS",
+        "published": "2027-01-02T02:03:58+09:00",
+        "title_en": "Stock Market Today: S&P 500 SPX 7,266, Nasdaq IXIC 24,493, Dow DJI 49,521; FCX +12.5%, 7,477 Upside Target"
+      },
+      {
+        "title": "올해 가장 인기 있는 머니스트 편지는 70대 월마트 직원이 쓴 편지입니다.",
+        "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2027-01-02T02:00:00+09:00",
+        "title_en": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s"
+      },
+      {
+        "title": "월스트리트는 2026년 최악의 주식 중 하나인 ServiceNow의 84% 상승 여력을 확인했습니다.",
+        "link": "https://247wallst.com/investing/2027/01/01/wall-street-sees-84-upside-in-servicenow-one-of-2026s-worst-stocks/",
+        "source": "24/7 Wall St.",
+        "published": "2027-01-02T01:57:00+09:00",
+        "title_en": "Wall Street Sees 84% Upside in ServiceNow, One of 2026’s Worst Stocks"
+      },
+      {
+        "title": "오늘 주식시장이 열리나요? 2027년 설날 거래시간 및 재개장",
+        "link": "https://www.agrolatam.com/usa/general-news/is-the-stock-market-open-today-january-1-2027-hours/",
+        "source": "AgroLatam",
+        "published": "2027-01-02T01:45:38+09:00",
+        "title_en": "Is the stock market open today? New Year's Day 2027 trading hours and reopening"
+      },
+      {
+        "title": "2027년에 약세장이 닥친다면 비용이 많이 드는 실수를 피하십시오",
+        "link": "https://www.fool.com/investing/2027/01/01/if-a-bear-market-strikes-in-2027-avoid-making-this-costly-mistake/",
+        "source": "The Motley Fool",
+        "published": "2027-01-02T01:45:01+09:00",
+        "title_en": "If a Bear Market Strikes in 2027, Avoid Making This Costly Mistake"
+      },
+      {
+        "title": "BYD, 2026년 브라질 4위 자동차 제조사로 마감, 시장 점유율 거의 2배 증가",
+        "link": "https://www.investing.com/news/stock-market-news/byd-ends-2026-as-brazils-fourthlargest-automaker-nearly-doubling-market-share-5109707",
+        "source": "Investing.com",
+        "published": "2027-01-02T01:42:19+09:00",
+        "title_en": "BYD ends 2026 as Brazil’s fourth-largest automaker, nearly doubling market share"
+      },
+      {
+        "title": "DFW의 2026년 최고 및 최악의 주식 시장 실적 공개",
+        "link": "https://www.wfaa.com/article/money/business/dfws-best-and-worst-stock-market-performances-of-2026-revealed/287-2f80b5c7-c608-4751-8372-986a5f9c3d3c",
+        "source": "WFAA",
+        "published": "2027-01-02T01:41:21+09:00",
+        "title_en": "DFW's best — and worst — stock market performances of 2026 revealed"
+      },
+      {
+        "title": "Palantir 주식 가치 5000억 달러 달성 - 2027년으로 향하는 PLTR의 소유자는 누구입니까?",
+        "link": "https://www.tipranks.com/news/palantir-stock-hits-500b-valuation-who-owns-pltr-heading-into-2027",
+        "source": "TipRanks",
+        "published": "2027-01-02T01:37:27+09:00",
+        "title_en": "Palantir Stock Hits $500B Valuation – Who Owns PLTR Heading Into 2027?"
+      },
+      {
+        "title": "Moderna는 2026년 최고의 S&P 500 주식 성과자, Fair Isaac은 패자 1위를 차지했습니다.",
+        "link": "https://www.investing.com/news/stock-market-news/moderna-easily-the-best-sp-500-stock-performer-of-2026-fair-isaac-tops-losers-5109706",
+        "source": "Investing.com",
+        "published": "2027-01-02T01:36:14+09:00",
+        "title_en": "Moderna easily the best S&P 500 stock performer of 2026, Fair Isaac tops losers"
+      },
+      {
+        "title": "저는 2027년 모든 부문에서 최고의 주식을 고르고 있습니다. 여기 내 최고 통신 서비스 주식이 있습니다.",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/im-picking-best-stock-every-163502395.html",
+        "source": "Yahoo Finance",
+        "published": "2027-01-02T01:35:02+09:00",
+        "title_en": "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Communications Services Stock."
+      },
+      {
+        "title": "저는 2027년 모든 부문에서 최고의 주식을 고르고 있습니다. 여기 내 최고 통신 서비스 주식이 있습니다.",
+        "link": "https://www.nasdaq.com/articles/im-picking-best-stock-every-sector-2027-heres-my-top-communications-services-stock",
+        "source": "Nasdaq",
+        "published": "2027-01-02T01:35:00+09:00",
+        "title_en": "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Communications Services Stock."
+      },
+      {
+        "title": "S&P 500 목표 2027: 월스트리트는 8,050에서 8,900으로 분할됩니다. 여기에 모든 주요 예측이 있습니다.",
+        "link": "https://www.ndtvprofit.com/markets/s-p-500-target-2027-wall-street-is-split-from-8-050-to-8-900-heres-every-major-forecast-12539647",
+        "source": "NDTV Profit",
+        "published": "2027-01-02T01:26:24+09:00",
+        "title_en": "S&P 500 Target 2027: Wall Street Is Split From 8,050 To 8,900. Here's Every Major Forecast"
+      },
+      {
+        "title": "월스트리트는 1조 5천억 달러의 버블(AI 아님)과 함께 2027년을 맞이하고 있습니다. 아마도 우리 눈앞에서 터질 것입니다.",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-entering-2027-1-162602112.html",
+        "source": "Yahoo Finance",
+        "published": "2027-01-02T01:26:02+09:00",
+        "title_en": "Wall Street Is Entering 2027 With a $1.5 Trillion Bubble (No, Not AI) Possibly Bursting Before Our Eyes"
+      },
+      {
+        "title": "월스트리트는 1조 5천억 달러의 버블(AI 아님)과 함께 2027년을 맞이하고 있습니다. 아마도 우리 눈앞에서 터질 것입니다.",
+        "link": "https://www.nasdaq.com/articles/wall-street-entering-2027-15-trillion-bubble-no-not-ai-possibly-bursting-our-eyes",
+        "source": "Nasdaq",
+        "published": "2027-01-02T01:26:00+09:00",
+        "title_en": "Wall Street Is Entering 2027 With a $1.5 Trillion Bubble (No, Not AI) Possibly Bursting Before Our Eyes"
+      },
+      {
+        "title": "월스트리트에서는 2026년이 맞다고 생각하지만... 실제로는 그렇지 않습니다 🤨",
+        "link": "https://www.tker.co/p/stock-market-2026-reflection-2027-outlook-podcasts",
+        "source": "TKer by Sam Ro",
+        "published": "2027-01-02T01:24:26+09:00",
+        "title_en": "Wall Street sorta got 2026 right ... but also not really 🤨"
+      },
+      {
+        "title": "Elon Musk는 Nvidia 주식 투자자들에게 환상적인 소식을 전했습니다.",
+        "link": "https://www.nasdaq.com/articles/elon-musk-just-delivered-fantastic-news-nvidia-stock-investors",
+        "source": "Nasdaq",
+        "published": "2027-01-02T01:20:00+09:00",
+        "title_en": "Elon Musk Just Delivered Fantastic News for Nvidia Stock Investors"
+      },
+      {
+        "title": "저는 2027년 모든 부문에서 최고의 주식을 고르고 있습니다. 여기 내 최고 통신 서비스 주식이 있습니다.",
+        "link": "https://www.fool.com/investing/2027/01/01/i-m-picking-the-best-stock-in-every-sector-for-2027-here-s-my-top-communications-services-stock/",
+        "source": "The Motley Fool",
+        "published": "2027-01-02T01:15:02+09:00",
+        "title_en": "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Communications Services Stock."
+      },
+      {
+        "title": "영국의 워렌 버핏(Warren Buffett) 크리스 혼(Chris Hohn)은 어린이 투자 펀드에서 단 12개의 주식을 보유하고 있습니다. 가장 흥미로운 내용은 다음과 같습니다.",
+        "link": "https://www.fool.com/investing/2027/01/01/britains-warren-buffett-chris-hohn-holds-just-12-stocks-in-the-childrens-investment-fund-here-are-the-most-interesting-ones/",
+        "source": "The Motley Fool",
+        "published": "2027-01-02T01:15:02+09:00",
+        "title_en": "Britain's Warren Buffett, Chris Hohn, Holds Just 12 Stocks in The Children's Investment Fund. Here Are the Most Interesting Ones."
+      },
+      {
+        "title": "월스트리트는 1조 5천억 달러의 버블(AI 아님)과 함께 2027년을 맞이하고 있습니다. 아마도 우리 눈앞에서 터질 것입니다.",
+        "link": "https://www.fool.com/investing/2027/01/01/wall-street-entering-2027-with-15-trillion-bubble-not-ai-bursting-before-our-eyes/",
+        "source": "The Motley Fool",
+        "published": "2027-01-02T01:06:02+09:00",
+        "title_en": "Wall Street Is Entering 2027 With a $1.5 Trillion Bubble (No, Not AI) Possibly Bursting Before Our Eyes"
+      },
+      {
+        "title": "Tesla의 유럽 복귀는 또 다른 힘을 얻을 수 있습니다",
+        "link": "https://www.nasdaq.com/articles/teslas-european-comeback-could-get-another-boost",
+        "source": "Nasdaq",
+        "published": "2027-01-02T01:05:00+09:00",
+        "title_en": "Tesla's European Comeback Could Get Another Boost"
+      },
+      {
+        "title": "예측: SMCI 주식은 또 다른 돌파구를 맞이할 수 있습니다",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/prediction-smci-stock-could-another-160428546.html",
+        "source": "Yahoo Finance",
+        "published": "2027-01-02T01:04:28+09:00",
+        "title_en": "Prediction: SMCI Stock Could Have Another Breakout Year"
+      },
+      {
+        "title": "미국인들이 2026년 유럽 주식시장 랠리를 놓친 이유",
+        "link": "https://finance.yahoo.com/markets/currencies/articles/why-americans-missed-european-stock-160326129.html",
+        "source": "Yahoo Finance",
+        "published": "2027-01-02T01:03:26+09:00",
+        "title_en": "Why Americans Missed Out on The European Stock Market Rally in 2026"
+      },
+      {
+        "title": "35년 된 내 친구는 남의 돈에 집착한다. 새해에는 우리 우정을 끝내야 할까요?",
+        "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2027-01-02T01:01:00+09:00",
+        "title_en": "My friend of 35 years is obsessed with other people’s money. Should I end our friendship in the New Year?"
+      },
+      {
+        "title": "'나는 워렌 버핏이 아니다': 나는 방금 부동산을 250만 달러에 팔았습니다. 연간 $150,000의 임대 수입을 어떻게 대체합니까?",
+        "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2027-01-02T01:00:00+09:00",
+        "title_en": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?"
+      },
+      {
+        "title": "이스라엘 주식은 거래 마감시 하락합니다. TA 35 0.09% 감소",
+        "link": "https://www.investing.com/news/stock-market-news/israel-stocks-lower-at-close-of-trade-ta-35-down-009-5109703",
+        "source": "Investing.com",
+        "published": "2027-01-02T00:55:02+09:00",
+        "title_en": "Israel stocks lower at close of trade; TA 35 down 0.09%"
+      },
+      {
+        "title": "퓨처 미네랄(Future Mineral), 데이비드 밀러(David Miller) CFO 임명",
+        "link": "https://www.nasdaq.com/articles/future-mineral-names-david-miller-cfo",
+        "source": "Nasdaq",
+        "published": "2027-01-02T00:53:00+09:00",
+        "title_en": "Future Mineral Names David Miller CFO"
+      },
+      {
+        "title": "퇴직자들은 401(k)가 고갈될까 봐 걱정합니다. 그렇다면 왜 우리 중 나머지 사람들은 월급을 무한하다고 생각합니까?",
+        "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2027-01-02T00:45:00+09:00",
+        "title_en": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?"
+      },
+      {
+        "title": "내 재무 상담사는 60대에 두 자릿수 수익을 목표로 하고 있습니다. 의심해봐야 할까요?",
+        "link": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2027-01-02T00:35:00+09:00",
+        "title_en": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?"
+      },
+      {
+        "title": "내 동생이 아버지를 받아들였지만 지금은 우리 집에서 내 두 자매를 쫓아내고 있습니다. 어떻게 해야 하나요?",
+        "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2027-01-02T00:32:00+09:00",
+        "title_en": "My brother took in our father — but now he’s evicting my two sisters from our family home. What can I do?"
+      },
+      {
+        "title": "지금이 S&P 500에 투자할 \"적기\"입니까? 알아보아야 할 3가지 질문은 다음과 같습니다.",
+        "link": "https://www.fool.com/investing/2027/01/01/is-now-the-right-time-to-invest-in-the-s-and-p-500-here-are-3-questions-to-find-out/",
+        "source": "The Motley Fool",
+        "published": "2027-01-02T00:30:02+09:00",
+        "title_en": "Is Now the \"Right Time\" to Invest in the S&P 500? Here Are 3 Questions to Find Out."
+      },
+      {
+        "title": "이번 주 SentinelOne 주식이 급등한 이유",
+        "link": "https://www.nasdaq.com/articles/why-sentinelone-stock-jumped-week",
+        "source": "Nasdaq",
+        "published": "2027-01-02T00:30:00+09:00",
+        "title_en": "Why SentinelOne Stock Jumped This Week"
+      },
+      {
+        "title": "Nvidia의 불황이 계속된다면 이 3개의 AI 주식은 2027년의 가장 큰 승자가 될 수 있습니다",
+        "link": "https://www.nasdaq.com/articles/these-3-ai-stocks-could-be-2027s-biggest-winners-if-nvidias-woes-continue",
+        "source": "Nasdaq",
+        "published": "2027-01-02T00:20:00+09:00",
+        "title_en": "These 3 AI Stocks Could Be 2027's Biggest Winners If Nvidia's Woes Continue"
+      },
+      {
+        "title": "귀하의 자녀는 이제 SpaceX 주식 2주를 소유하고 있습니다. 그들을 위해 더 구입해야 합니까?",
+        "link": "https://www.nasdaq.com/articles/your-child-now-owns-2-shares-spacex-should-you-buy-more-them",
+        "source": "Nasdaq",
+        "published": "2027-01-02T00:20:00+09:00",
+        "title_en": "Your Child Now Owns 2 Shares of SpaceX. Should You Buy More for Them?"
+      },
+      {
+        "title": "연준이 1월에 다시 금리를 인상한다면, 역사가 말하는 주식 시장에 대한 결과는 다음과 같습니다.",
+        "link": "https://www.fool.com/investing/2027/01/01/if-the-fed-hikes-again-in-january-heres-what-history-says-is-coming-for-the-stock-market/",
+        "source": "The Motley Fool",
+        "published": "2027-01-02T00:15:02+09:00",
+        "title_en": "If the Fed Hikes Again in January, Here's What History Says Is Coming for the Stock Market"
+      },
+      {
+        "title": "이번 주 SentinelOne 주식이 급등한 이유",
+        "link": "https://www.fool.com/coverage/market-movers/2027/01/01/why-sentinelone-stock-jumped-this-week/",
+        "source": "The Motley Fool",
+        "published": "2027-01-02T00:10:24+09:00",
+        "title_en": "Why SentinelOne Stock Jumped This Week"
+      },
+      {
+        "title": "클레오 필즈(Cleo Fields)의 엔비디아 매각, 보고된 주식 거래량 1위",
+        "link": "https://www.investing.com/news/company-news/nvidia-sale-by-cleo-fields-tops-reported-stock-transactions-93CH-5109701",
+        "source": "Investing.com",
+        "published": "2027-01-02T00:07:34+09:00",
+        "title_en": "Nvidia sale by Cleo Fields tops reported stock transactions"
+      },
+      {
+        "title": "금은 2026년에 16% 하락했으며 월스트리트는 단기적인 압박을 느끼지만 나중에는 더 밝은 전망을 보입니다.",
+        "link": "https://primexbt.com/news/gold-fell-16-in-2026-and-wall-street-sees-near-term-pressure-but-brighter-prospects-later",
+        "source": "PrimeXBT",
+        "published": "2027-01-02T00:02:05+09:00",
+        "title_en": "Gold fell 16% in 2026, and Wall Street sees near-term pressure but brighter prospects later"
+      },
+      {
+        "title": "Nvidia의 불황이 계속된다면 이 3개의 AI 주식은 2027년의 가장 큰 승자가 될 수 있습니다",
+        "link": "https://www.fool.com/investing/2027/01/01/these-3-ai-stocks-could-be-2027-s-biggest-winners-if-nvidia-s-woes-continue/",
+        "source": "The Motley Fool",
+        "published": "2027-01-02T00:00:02+09:00",
+        "title_en": "These 3 AI Stocks Could Be 2027's Biggest Winners If Nvidia's Woes Continue"
+      },
+      {
+        "title": "Sandisk 또는 Micron: 메모리 가격이 하락할 경우 더 잘 보호될 수 있다고 생각되는 주식은 다음과 같습니다.",
+        "link": "https://www.nasdaq.com/articles/sandisk-or-micron-heres-stock-i-think-better-protected-if-memory-prices-fall",
+        "source": "Nasdaq",
+        "published": "2027-01-01T23:51:00+09:00",
+        "title_en": "Sandisk or Micron: Here's the Stock I Think Is Better Protected If Memory Prices Fall"
+      },
+      {
+        "title": "다우존스 선물: 주식시장이 주요 수준을 돌파합니다. Meta, SpaceX, Amazon, Tesla는 2027년부터 구매 포인트 근처에 있습니다.",
+        "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-meta-spacex-amazon-tesla-buy-points-2027/",
+        "source": "Investor's Business Daily",
+        "published": "2027-01-01T23:48:00+09:00",
+        "title_en": "Dow Jones Futures: Stock Market Breaks Key Levels; Meta, SpaceX, Amazon, Tesla Near Buy Points To Start 2027"
+      },
+      {
+        "title": "의견: Daniel Newman에 따르면 Nvidia와 Micron은 2027년 이익 성장의 절반을 달성하면서 \"매우 과소평가\"되었습니다.",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRWFzdVYwZEVZbXdnLXBodHR3dnhnOVJZNE9veWNTRUlqY0JuajBsMVlld0d6bnM3V0NFV3pGNVV2V1plc0NKNnk1bDgxMFhoZWVNUlZxanZzVmFmY0pXcmZPRlNGODJaVVcwNlF1dTQwNVl1ZzVsWmIwdnM1dGVhZ2dXRThjVWhUZm9rVkt3bldYWEFiVHBXRmtUZGwyV3ZCckE?oc=5",
+        "source": "Yahoo Finance",
+        "published": "2027-01-01T23:42:33+09:00",
+        "title_en": "Opinion: Nvidia and Micron Are “Grossly Under Appreciated” While Carrying Half of 2027 Profit Growth, per Daniel Newman"
+      },
+      {
+        "title": "Nvidia는 9.3배의 수익을 올리고 있으며 월스트리트는 관심을 잃고 있습니다.",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-9-3-times-forward-143714218.html",
+        "source": "Yahoo Finance",
+        "published": "2027-01-01T23:37:14+09:00",
+        "title_en": "Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest"
+      },
+      {
+        "title": "Nvidia는 9.3배의 수익을 올리고 있으며 월스트리트는 관심을 잃고 있습니다.",
+        "link": "https://247wallst.com/investing/2027/01/01/nvidia-is-at-9-3-times-forward-earnings-and-wall-street-is-losing-interest/",
+        "source": "24/7 Wall St.",
+        "published": "2027-01-01T23:37:00+09:00",
+        "title_en": "Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest"
+      },
+      {
+        "title": "중국에 대한 미국의 칩 규제가 법으로 제정될 예정이며, 무역 긴장이 다시 고조될 위험이 있습니다.",
+        "link": "https://www.investing.com/news/commodities-news/us-chip-curbs-on-china-set-to-become-law-risking-renewed-trade-tensions-5109685",
+        "source": "Investing.com",
+        "published": "2027-01-01T23:36:31+09:00",
+        "title_en": "US chip curbs on China set to become law, risking renewed trade tensions"
+      },
+      {
+        "title": "2027년 인생을 바꾸는 배당금: 최대 16.1%를 지급하는 7개 CEF",
+        "link": "https://www.nasdaq.com/articles/life-changing-dividends-2027-7-cefs-paying-161",
+        "source": "Nasdaq",
+        "published": "2027-01-01T23:30:00+09:00",
+        "title_en": "Life-Changing Dividends for 2027: 7 CEFs Paying Up to 16.1%"
+      },
+      {
+        "title": "그는 62세에 $600,000의 기술주를 매도했으며 매도 시 세금이 전혀 없습니다. IPO 백만장자들은 그가 이미 401(k)에서 얻은 휴식의 대가로 월스트리트에 돈을 지불하고 있습니다.",
+        "link": "https://247wallst.com/personal-finance/2027/01/01/he-sells-600000-of-tech-stocks-at-62-and-owes-zero-tax-on-the-sale-ipo-millionaires-are-paying-wall-street-for-a-break-he-already-had-in-his-401k/",
+        "source": "24/7 Wall St.",
+        "published": "2027-01-01T23:26:00+09:00",
+        "title_en": "He Sells $600,000 of Tech Stocks at 62 and Owes Zero Tax on the Sale. IPO Millionaires Are Paying Wall Street for a Break He Already Had in His 401(k)"
+      },
+      {
+        "title": "3년 전에 이 희토류 주식에 10,000달러를 투자했다면 현재 21,300달러를 갖게 될 것입니다. 다음은 무엇입니까?",
+        "link": "https://www.nasdaq.com/articles/if-youd-invested-10000-rare-earth-stock-3-years-ago-youd-have-21300-today-heres-whats-next",
+        "source": "Nasdaq",
+        "published": "2027-01-01T23:20:00+09:00",
+        "title_en": "If You’d Invested $10,000 in This Rare Earth Stock 3 Years Ago, You’d Have $21,300 Today. Here’s What’s Next."
+      },
+      {
+        "title": "Amazon은 2026년에 Nasdaq-100을 능가한 유일한 하이퍼스케일러 주식이었습니다.",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/amazon-only-hyperscaler-stock-beat-141237164.html",
+        "source": "Yahoo Finance",
+        "published": "2027-01-01T23:12:37+09:00",
+        "title_en": "Amazon Was the Only Hyperscaler Stock to Beat the Nasdaq-100 in 2026"
+      },
+      {
+        "title": "데이터 관행을 감사하는 인류적, 개인 정보 보호 사고 후 공급업체 관계",
+        "link": "https://www.investing.com/news/stock-market-news/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents-5109633",
+        "source": "Investing.com",
+        "published": "2027-01-01T23:12:21+09:00",
+        "title_en": "Anthropic to audit data practices, vendor ties after privacy incidents"
+      },
+      {
+        "title": "Amazon은 2026년에 Nasdaq-100을 능가한 유일한 하이퍼스케일러 주식이었습니다.",
+        "link": "https://247wallst.com/investing/2027/01/01/amazon-was-the-only-hyperscaler-stock-to-beat-the-nasdaq-100-in-2026/",
+        "source": "24/7 Wall St.",
+        "published": "2027-01-01T23:12:00+09:00",
+        "title_en": "Amazon Was the Only Hyperscaler Stock to Beat the Nasdaq-100 in 2026"
+      },
+      {
+        "title": "2027년 도널드 트럼프 대통령 하에서 주식시장이 붕괴될 가능성은 얼마나 됩니까? 역사가 우리에게 알려주는 것은 다음과 같습니다.",
+        "link": "https://www.fool.com/investing/2027/01/01/how-likely-is-it-stock-market-crashes-under-donald-trump-in-2027-heres-what-history-tells-us/",
+        "source": "The Motley Fool",
+        "published": "2027-01-01T23:06:02+09:00",
+        "title_en": "How Likely Is It That the Stock Market Crashes Under President Donald Trump in 2027? Here's What History Tells Us."
+      },
+      {
+        "title": "워렌 버핏의 단순 투자 배팅은 125.8%의 수익을 냈습니다. 월스트리트가 엄선한 펀드 중 1개는 2.8%만 관리",
+        "link": "https://247wallst.com/investing/2027/01/01/warren-buffetts-simple-investing-bet-returned-125-8-1-of-wall-streets-handpicked-funds-managed-just-2-8/",
+        "source": "24/7 Wall St.",
+        "published": "2027-01-01T23:03:00+09:00",
+        "title_en": "Warren Buffett's Simple Investing Bet Returned 125.8%. 1 of Wall Street's Handpicked Funds Managed Just 2.8%"
+      },
+      {
+        "title": "목요일 내부자 매매: 에너지, 생명공학 등",
+        "link": "https://www.investing.com/news/stock-market-news/thursday-insider-buys-and-sells-energy-biotech-and-more-93CH-5109683",
+        "source": "Investing.com",
+        "published": "2027-01-01T23:01:26+09:00",
+        "title_en": "Thursday insider buys and sells: Energy, biotech, and more"
+      },
+      {
+        "title": "월스트리트 분석가들은 IRHYTHM HLDGS(IRTC)가 25.25% 상승할 수 있다고 믿습니다: 거래 방법은 다음과 같습니다.",
+        "link": "https://www.nasdaq.com/articles/wall-street-analysts-believe-irhythm-hldgs-irtc-could-rally-2525-heres-how-trade",
+        "source": "Nasdaq",
+        "published": "2027-01-01T22:55:00+09:00",
+        "title_en": "Wall Street Analysts Believe IRHYTHM HLDGS (IRTC) Could Rally 25.25%: Here's is How to Trade"
+      },
+      {
+        "title": "Horizon Bancorp(HBNC), '해머 차트 패턴' 형성: 바닥 낚시 시간?",
+        "link": "https://www.nasdaq.com/articles/horizon-bancorp-hbnc-forms-hammer-chart-pattern-time-bottom-fishing",
+        "source": "Nasdaq",
+        "published": "2027-01-01T22:55:00+09:00",
+        "title_en": "Horizon Bancorp (HBNC) Forms 'Hammer Chart Pattern': Time for Bottom Fishing?"
+      },
+      {
+        "title": "Bears는 Ralph Lauren (RL)에 대한 통제력을 잃고 있으며 지금 '매수'인 이유는 다음과 같습니다.",
+        "link": "https://www.nasdaq.com/articles/bears-are-losing-control-over-ralph-lauren-rl-heres-why-its-buy-now",
+        "source": "Nasdaq",
+        "published": "2027-01-01T22:55:00+09:00",
+        "title_en": "Bears are Losing Control Over Ralph Lauren (RL), Here's Why It's a 'Buy' Now"
+      },
+      {
+        "title": "뉴로네틱스(STIM)가 바텀 피셔에게 훌륭한 선택이 될 수 있는 이유는 다음과 같습니다.",
+        "link": "https://www.nasdaq.com/articles/heres-why-neuronetics-stim-could-be-great-choice-bottom-fisher",
+        "source": "Nasdaq",
+        "published": "2027-01-01T22:55:00+09:00",
+        "title_en": "Here's Why Neuronetics (STIM) Could be Great Choice for a Bottom Fisher"
+      },
+      {
+        "title": "Stifel은 Epioxa 의사 패널 이후 Glaukos 주식에 대한 매수를 반복합니다.",
+        "link": "https://www.investing.com/news/analyst-ratings/stifel-reiterates-buy-on-glaukos-stock-after-epioxa-physician-panel-93CH-5109682",
+        "source": "Investing.com",
+        "published": "2027-01-01T22:41:03+09:00",
+        "title_en": "Stifel reiterates Buy on Glaukos stock after Epioxa physician panel"
+      },
+      {
+        "title": "주식 시장은 2027년으로 향하는 드문 경고를 보내고 있습니다. 역사가 말하는 다음은 일어날 수 있는 일입니다.",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-flashing-rare-warning-134002951.html",
+        "source": "Yahoo Finance",
+        "published": "2027-01-01T22:40:02+09:00",
+        "title_en": "The Stock Market Is Flashing a Rare Warning Heading Into 2027. Here's What History Says Could Happen Next."
+      },
+      {
+        "title": "Ultrapar Participacoes S.A.(UGP)가 강력한 가치주인 이유는 다음과 같습니다.",
+        "link": "https://www.nasdaq.com/articles/heres-why-ultrapar-participacoes-sa-ugp-strong-value-stock",
+        "source": "Nasdaq",
+        "published": "2027-01-01T22:40:00+09:00",
+        "title_en": "Here's Why Ultrapar Participacoes S.A. (UGP) is a Strong Value Stock"
+      },
+      {
+        "title": "지금 MediaAlpha (MAX) 주식이 저평가되어 있나요?",
+        "link": "https://www.nasdaq.com/articles/mediaalpha-max-stock-undervalued-right-now-0",
+        "source": "Nasdaq",
+        "published": "2027-01-01T22:40:00+09:00",
+        "title_en": "Is MediaAlpha (MAX) Stock Undervalued Right Now?"
+      },
+      {
+        "title": "2026년은 연준에게 다사다난한 해였습니다. 2027년에도 거의 비슷할 수 있다",
+        "link": "https://www.baltimoresun.com/2027/01/01/2026-was-eventful-year-for-federal-reserve-2027-could-be-much-of-the-same/",
+        "source": "Baltimore Sun",
+        "published": "2027-01-01T22:36:38+09:00",
+        "title_en": "2026 was eventful year for Federal Reserve; 2027 could be much of the same"
+      },
+      {
+        "title": "4주 만에 82% 하락, Inventiva(IVA)가 턴어라운드에 적합해 보이는 이유는 다음과 같습니다.",
+        "link": "https://www.nasdaq.com/articles/down-82-4-weeks-heres-why-inventiva-iva-looks-ripe-turnaround",
+        "source": "Nasdaq",
+        "published": "2027-01-01T22:35:00+09:00",
+        "title_en": "Down 82% in 4 Weeks, Here's Why Inventiva (IVA) Looks Ripe for a Turnaround"
+      },
+      {
+        "title": "월스트리트, AI 불안으로 2022년 이후 가장 약한 해로 설정, 금리 인상 무게",
+        "link": "https://energynow.com/2027/01/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-weigh/",
+        "source": "EnergyNow.com",
+        "published": "2027-01-01T22:31:56+09:00",
+        "title_en": "Wall St Set for Weakest Year Since 2022 as AI Jitters, Rate Hikes Weigh"
+      },
+      {
+        "title": "월스트리트 분석가들이 낙관적으로 보이므로 On Holding(ONON)을 매수해야 합니까?",
+        "link": "https://sg.finance.yahoo.com/news/holding-onon-buy-wall-street-133004493.html",
+        "source": "Yahoo Finance Singapore",
+        "published": "2027-01-01T22:30:04+09:00",
+        "title_en": "Is On Holding (ONON) a Buy as Wall Street Analysts Look Optimistic?"
+      },
+      {
+        "title": "월스트리트 분석가들이 낙관적으로 보이므로 Prologis(PLD)를 매수해야 합니까?",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/prologis-pld-buy-wall-street-133003535.html",
+        "source": "Yahoo Finance",
+        "published": "2027-01-01T22:30:03+09:00",
+        "title_en": "Is Prologis (PLD) a Buy as Wall Street Analysts Look Optimistic?"
+      },
+      {
+        "title": "월스트리트의 강세 전망을 바탕으로 스털링 인프라(STRL)에 투자할 가치가 있나요?",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/worth-investing-sterling-infrastructure-strl-133003663.html",
+        "source": "Yahoo Finance",
+        "published": "2027-01-01T22:30:03+09:00",
+        "title_en": "Is It Worth Investing in Sterling Infrastructure (STRL) Based on Wall Street's Bullish Views?"
+      },
+      {
+        "title": "월스트리트 분석가들이 낙관적으로 보이므로 Viking Therapeutics(VKTX)를 매수해야 합니까?",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/viking-therapeutics-vktx-buy-wall-133003982.html",
+        "source": "Yahoo Finance",
+        "published": "2027-01-01T22:30:03+09:00",
+        "title_en": "Is Viking Therapeutics (VKTX) a Buy as Wall Street Analysts Look Optimistic?"
+      },
+      {
+        "title": "월스트리트 분석가들이 낙관적으로 보이므로 Analog Devices(ADI)를 매수해야 합니까?",
+        "link": "https://www.nasdaq.com/articles/analog-devices-adi-buy-wall-street-analysts-look-optimistic-1",
+        "source": "Nasdaq",
+        "published": "2027-01-01T22:30:00+09:00",
+        "title_en": "Is Analog Devices (ADI) a Buy as Wall Street Analysts Look Optimistic?"
+      },
+      {
+        "title": "Lamb Weston(LW)의 2분기 실적: 주요 지표에 대한 월스트리트의 통찰",
+        "link": "https://www.nasdaq.com/articles/stay-ahead-game-lamb-weston-lw-q2-earnings-wall-streets-insights-key-metrics",
+        "source": "Nasdaq",
+        "published": "2027-01-01T22:15:00+09:00",
+        "title_en": "Stay Ahead of the Game With Lamb Weston (LW) Q2 Earnings: Wall Street's Insights on Key Metrics"
+      },
+      {
+        "title": "Acuity (AYI) 1분기 수익 전망: 주요 성과 지표에 대한 분석가의 통찰력",
+        "link": "https://www.nasdaq.com/articles/acuity-ayi-q1-earnings-horizon-analysts-insights-key-performance-measures",
+        "source": "Nasdaq",
+        "published": "2027-01-01T22:15:00+09:00",
+        "title_en": "Acuity (AYI) Q1 Earnings on the Horizon: Analysts' Insights on Key Performance Measures"
+      },
+      {
+        "title": "주식 시장은 연평균 8%에 이를 수 있으며 은퇴 후 자금이 부족할 수 있습니다. 여기 수학이 있습니다",
+        "link": "https://247wallst.com/personal-finance/2027/01/01/the-stock-market-could-average-8-a-year-and-you-could-still-run-out-of-money-in-retirement-heres-the-math/",
+        "source": "24/7 Wall St.",
+        "published": "2027-01-01T22:03:00+09:00",
+        "title_en": "The Stock Market Could Average 8% a Year and You Could Still Run Out of Money in Retirement. Here's the Math"
+      },
+      {
+        "title": "DFW의 2026년 최고 및 최악의 주식 시장 실적 공개",
+        "link": "https://www.bizjournals.com/dallas/news/2027/01/01/dallas-fort-worth-best-worst-stocks-of-2026.html",
+        "source": "The Business Journals",
+        "published": "2027-01-01T21:53:00+09:00",
+        "title_en": "DFW's best — and worst — stock market performances of 2026 revealed"
+      },
+      {
+        "title": "포트폴리오의 44.8%가 Apple, Nvidia 및 Microsoft에 편입된 멈출 수 없는 Vanguard ETF를 만나보세요",
+        "link": "https://www.nasdaq.com/articles/meet-unstoppable-vanguard-etf-448-its-portfolio-parked-apple-nvidia-and-microsoft",
+        "source": "Nasdaq",
+        "published": "2027-01-01T21:51:00+09:00",
+        "title_en": "Meet the Unstoppable Vanguard ETF With 44.8% of Its Portfolio Parked in Apple, Nvidia, and Microsoft"
+      },
+      {
+        "title": "AMD의 2027년 황소 사례는 466달러부터 시작됩니다. 월스트리트의 최고 목표는 훨씬 더 높습니다.",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/amd-2027-bull-case-starts-124912180.html",
+        "source": "Yahoo Finance",
+        "published": "2027-01-01T21:49:12+09:00",
+        "title_en": "AMD’s 2027 Bull Case Starts at $466—With Wall Street’s Top Target Sitting Much Higher"
+      },
+      {
+        "title": "AMD의 2027년 황소 사례는 466달러부터 시작됩니다. 월스트리트의 최고 목표는 훨씬 더 높습니다.",
+        "link": "https://247wallst.com/investing/2027/01/01/amds-2027-bull-case-starts-at-466-with-wall-streets-top-target-sitting-much-higher/",
+        "source": "24/7 Wall St.",
+        "published": "2027-01-01T21:49:00+09:00",
+        "title_en": "AMD’s 2027 Bull Case Starts at $466—With Wall Street’s Top Target Sitting Much Higher"
+      },
+      {
+        "title": "불길한 주식시장 '데드크로스' 신호에 대처해야 할 것",
+        "link": "https://www.thisismoney.co.uk/money/investing/article-16405517/stock-market-index-death-cross-signal.html",
+        "source": "This is Money",
+        "published": "2027-01-01T21:25:16+09:00",
+        "title_en": "What you should do about ominous stock market 'death cross' signal"
+      },
+      {
+        "title": "Travala, 호텔 및 크리에이터 챌린지 최대 60% 할인과 함께 2027년 실제 여행 세일 출시",
+        "link": "https://www.investing.com/news/cryptocurrency-news/travala-launches-2027-real-world-travel-sale-with-up-to-60-off-hotels--creator-challenge-5109679",
+        "source": "Investing.com",
+        "published": "2027-01-01T21:13:25+09:00",
+        "title_en": "Travala Launches 2027 Real World Travel Sale with up to 60% off Hotels & Creator Challenge"
+      },
+      {
+        "title": "알파벳은 내년에 Nvidia만큼 많은 AI 칩을 만들 수 있습니다. 2027년 Nvidia 주식에 대한 의미는 다음과 같습니다.",
+        "link": "https://www.nasdaq.com/articles/alphabet-could-make-many-ai-chips-nvidia-next-year-heres-what-could-mean-nvidia-stock-2027",
+        "source": "Nasdaq",
+        "published": "2027-01-01T21:08:00+09:00",
+        "title_en": "Alphabet Could Make as Many AI Chips as Nvidia Next Year. Here's What That Could Mean for Nvidia Stock in 2027."
+      },
+      {
+        "title": "스포츠 카드 거인의 IPO 힌트가 월스트리트의 어려운 순간에 나타납니다.",
+        "link": "https://www.sportico.com/business/finance/2027/collectors-holdings-psa-ipo-stock-sports-cards-1234961945/",
+        "source": "Sportico.com",
+        "published": "2027-01-01T21:04:09+09:00",
+        "title_en": "Sports Card Giant’s IPO Hint Comes at Fraught Moment for Wall Street"
+      },
+      {
+        "title": "Visa 주가는 올해 27% 급등했습니다. 2027년에는 뛸 여지가 더 있나요?",
+        "link": "https://www.nasdaq.com/articles/visa-stock-has-soared-27-year-there-more-room-run-2027",
+        "source": "Nasdaq",
+        "published": "2027-01-01T20:56:00+09:00",
+        "title_en": "Visa Stock Has Soared 27% This Year. Is There More Room to Run in 2027?"
+      },
+      {
+        "title": "BYD, 경쟁 심화로 6년 만에 가장 낮은 매출 성장 기록",
+        "link": "https://www.investing.com/news/stock-market-news/byd-sells-46-million-vehicles-in-2026-as-growth-stays-flat-5109669",
+        "source": "Investing.com",
+        "published": "2027-01-01T20:36:19+09:00",
+        "title_en": "BYD posts weakest sales growth in six years as competition intensifies"
+      },
+      {
+        "title": "2027년 주식 시장 예측 10가지",
+        "link": "https://www.fool.com/investing/2027/01/01/10-stock-market-predictions-for-2027/",
+        "source": "The Motley Fool",
+        "published": "2027-01-01T20:31:02+09:00",
+        "title_en": "10 Stock Market Predictions for 2027"
+      },
+      {
+        "title": "뉴욕의 AI 안전법이 발효되어 개발자는 심각한 사고를 72시간 이내에 보고해야 합니다.",
+        "link": "https://www.investing.com/news/stock-market-news/new-yorks-ai-safety-law-takes-effect-requiring-developers-to-report-critical-incidents-within-72-hours-5109675",
+        "source": "Investing.com",
+        "published": "2027-01-01T20:30:21+09:00",
+        "title_en": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours"
+      },
+      {
+        "title": "미국 시장은 1월 1일에 폐쇄되지만, 이들 거래소는 열려 있습니다.",
+        "link": "https://www.naplesnews.com/story/news/2027/01/01/stock-market-open-closed-new-years-day/93435389007/",
+        "source": "Naples Daily News",
+        "published": "2027-01-01T20:04:00+09:00",
+        "title_en": "U.S. markets are closed Jan. 1, but these exchanges are open"
+      },
+      {
+        "title": "월스트리트는 4개월간 극심한 하락세를 보인 후 소폭의 이익으로 2026년을 마감합니다.",
+        "link": "https://lavocedinewyork.com/en/business/2027/01/01/wall-street-ends-2026-with-modest-gains-after-a-punishing-four-month-slide/",
+        "source": "La Voce di New York",
+        "published": "2027-01-01T20:03:35+09:00",
+        "title_en": "Wall Street Ends 2026 With Modest Gains After a Punishing Four-Month Slide"
+      },
+      {
+        "title": "2027년 설날 주식시장이 열리나요? NYSE 거래 시간 보기",
+        "link": "https://www.cincinnati.com/story/news/2027/01/01/is-the-stock-market-open-on-new-years-day-see-nyse-hours/93347480007/",
+        "source": "Cincinnati Enquirer",
+        "published": "2027-01-01T20:02:00+09:00",
+        "title_en": "Is the stock market open New Year's Day 2027? See NYSE trading hours"
+      },
+      {
+        "title": "새해 세일: 1월의 AI 주식 추천이 실시간으로 공개됩니다. 55% 할인된 가격으로 잠금 해제하세요",
+        "link": "https://www.investing.com/news/stock-market-news/new-year-sale-januarys-ai-stock-picks-are-live-unlock-them-with-55-off-5109672",
+        "source": "Investing.com",
+        "published": "2027-01-01T20:00:16+09:00",
+        "title_en": "NEW YEAR SALE: January’s AI stock picks are LIVE. Unlock them with 55% off"
+      },
+      {
+        "title": "IDEAYA Biosciences, Nasdaq 상장 규정 5635(c)(4)에 따른 유도 보조금 발표",
+        "link": "https://www.morningstar.com/news/pr-newswire/20270101sf28510/ideaya-biosciences-announces-inducement-grants-under-nasdaq-listing-rule-5635c4",
+        "source": "Morningstar",
+        "published": "2027-01-01T20:00:00+09:00",
+        "title_en": "IDEAYA Biosciences Announces Inducement Grants under Nasdaq Listing Rule 5635(c)(4)"
+      },
+      {
+        "title": "Sensex, Nifty Close는 휘발성 세션 이후 약함",
+        "link": "https://www.nasdaq.com/articles/sensex-nifty-close-weak-after-volatile-session",
+        "source": "Nasdaq",
+        "published": "2027-01-01T19:58:00+09:00",
+        "title_en": "Sensex, Nifty Close Weak After Volatile Session"
+      },
+      {
+        "title": "연준 회의록에 따르면 거의 모든 관료들이 2027년에 더 많은 금리 인상을 예상하고 있습니다.",
+        "link": "https://immigration-analytics.com/business-news/fed-minutes-officials-expect-more-rate-hikes-2027/",
+        "source": "immigration-analytics.com",
+        "published": "2027-01-01T19:56:34+09:00",
+        "title_en": "Fed Minutes Show Almost All Officials Expect More Rate Hikes in 2027"
+      },
+      {
+        "title": "합쳐서 100달러 미만으로 구매할 수 있는 금융주 4개",
+        "link": "https://www.nasdaq.com/articles/4-financial-stocks-buy-cost-less-100-combined",
+        "source": "Nasdaq",
+        "published": "2027-01-01T19:46:00+09:00",
+        "title_en": "4 Financial Stocks to Buy That Cost Less Than $100 Combined"
+      },
+      {
+        "title": "부동산 주식이 2026년에 시장을 이겼습니다. 왜 다시 좋은 성과를 낼 수 있을까요?",
+        "link": "https://www.barrons.com/articles/real-estate-stocks-2026-could-outperform-again-7f706ec3",
+        "source": "Barron's",
+        "published": "2027-01-01T19:30:00+09:00",
+        "title_en": "Real Estate Stocks Beat the Market in 2026. Why They Could Outperform Again."
+      },
+      {
+        "title": "휴머노이드는 잊어버리세요. 실제 로봇 혁명은 52톤의 건설 근육입니다.",
+        "link": "https://www.wsj.com/tech/ai/construction-industry-autonomous-excavator-bba3937b",
+        "source": "WSJ",
+        "published": "2027-01-01T19:30:00+09:00",
+        "title_en": "Forget Humanoids. The Real Robot Revolution Is 52 Tons of Construction Muscle."
+      },
+      {
+        "title": "월스트리트, 큰 하락세로 연말 마감",
+        "link": "https://www.bloomberg.com/news/newsletters/2026-12-31/wall-street-ends-year-on-a-down-note-evening-briefing-americas",
+        "source": "Bloomberg",
+        "published": "2027-01-01T19:26:17+09:00",
+        "title_en": "Wall Street Ends Year on a Major Down Note"
+      },
+      {
+        "title": "iTick, 실시간 주식 시장 통합을 위한 통합 글로벌 금융 데이터 API 플랫폼 발표",
+        "link": "https://www.benzinga.com/content/64547522/itick-announces-unified-global-financial-data-api-platform-real-time-stock-market-integration",
+        "source": "Benzinga",
+        "published": "2027-01-01T18:35:19+09:00",
+        "title_en": "iTick Announces Unified Global Financial Data API Platform for Real-Time Stock Market Integration"
+      },
+      {
+        "title": "Anthropic Stock은 170 이하에서 매수할 수 있나요?",
+        "link": "https://www.nasdaq.com/articles/anthropic-stock-buy-below-170",
+        "source": "Nasdaq",
+        "published": "2027-01-01T18:26:00+09:00",
+        "title_en": "Is Anthropic Stock a Buy Below 170?"
+      },
+      {
+        "title": "미국인들이 2026년 유럽 주식시장 랠리를 놓친 이유",
+        "link": "https://beincrypto.com/american-investors-miss-europe-stock-rally/",
+        "source": "BeInCrypto",
+        "published": "2027-01-01T18:22:16+09:00",
+        "title_en": "Why Americans Missed Out on The European Stock Market Rally in 2026"
+      },
+      {
+        "title": "월스트리트 경제학자들은 금리 인상을 예상하는 관료들에도 불구하고 2027년 연방준비제도(Fed) 금리 인하를 예측합니다.",
+        "link": "https://menafn.com/1112186770/Wall-Street-Economists-Predict-Federal-Reserve-Interest-Rate-Cuts-In-2027-Despite-Officials-Expecting-Hikes",
+        "source": "MenaFN",
+        "published": "2027-01-01T18:15:16+09:00",
+        "title_en": "Wall Street Economists Predict Federal Reserve Interest Rate Cuts In 2027 Despite Officials Expecting Hikes"
+      },
+      {
+        "title": "TotalEnergies, Adani Green JV에 1억 6,600만 달러 추가 투자",
+        "link": "https://www.investing.com/news/stock-market-news/totalenergies-to-invest-166-mln-more-in-adani-green-jv-93CH-5109644",
+        "source": "Investing.com",
+        "published": "2027-01-01T18:03:53+09:00",
+        "title_en": "TotalEnergies to invest $166 mln more in Adani Green JV"
+      },
+      {
+        "title": "저는 2027년 모든 부문에서 최고의 주식을 고르겠습니다. 여기 제 최고 기술 주식이 있습니다.",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/im-picking-best-stock-every-083501802.html",
+        "source": "Yahoo Finance",
+        "published": "2027-01-01T17:35:01+09:00",
+        "title_en": "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Technology Stock."
+      },
+      {
+        "title": "저는 2027년 모든 부문에서 최고의 주식을 고르겠습니다. 여기 제 최고 기술 주식이 있습니다.",
+        "link": "https://www.nasdaq.com/articles/im-picking-best-stock-every-sector-2027-heres-my-top-technology-stock",
+        "source": "Nasdaq",
+        "published": "2027-01-01T17:35:00+09:00",
+        "title_en": "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Technology Stock."
+      },
+      {
+        "title": "오늘의 곰: PulteGroup(PHM)",
+        "link": "https://www.nasdaq.com/articles/bear-day-pultegroup-phm-0",
+        "source": "Nasdaq",
+        "published": "2027-01-01T17:30:00+09:00",
+        "title_en": "Bear of the Day: PulteGroup (PHM)"
+      },
+      {
+        "title": "글로벌 시장은 문을 닫았고, 새해를 맞아 다음 주에 다시 열릴 예정입니다.",
+        "link": "https://apnews.com/article/stock-markets-holiday-trump-dollar-inflation-336451e25b4884a601ec0e85366b7543",
+        "source": "AP News",
+        "published": "2027-01-01T17:11:00+09:00",
+        "title_en": "Global markets are closed, set to reopen next week for the new year"
+      },
+      {
+        "title": "이란 전쟁은 2027년에 끝날 것인가? 전문가들이 대치 기간이 길어질 것으로 보는 이유",
+        "link": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
+        "source": "CNBC",
+        "published": "2027-01-01T17:05:30+09:00",
+        "title_en": "Will the Iran war end in 2027? Why experts see a prolonged standoff"
+      },
+      {
+        "title": "2026년 월스트리트는 불쾌한 놀라움을 겪었습니다. 경기 침체부터 배럴당 60달러의 유가까지, 분석가들이 앞서 나가기를 원하는 2027년 충격은 다음과 같습니다.",
+        "link": "https://fortune.com/2027/01/01/wall-street-2027-surprise-predictions-oil-recession-fed/",
+        "source": "Fortune",
+        "published": "2027-01-01T17:00:00+09:00",
+        "title_en": "Wall Street suffered some nasty surprises in 2026: From a recession to oil at $60 a barrel, these are the 2027 shocks analysts want to get ahead of"
+      },
+      {
+        "title": "SpaceX의 가치는 2조 1천억 달러입니까? 그 이유 1가지.",
+        "link": "https://www.nasdaq.com/articles/spacex-worth-21-trillion-1-reason-why-it",
+        "source": "Nasdaq",
+        "published": "2027-01-01T16:20:00+09:00",
+        "title_en": "Is SpaceX Worth $2.1 Trillion? 1 Reason Why It Is."
+      },
+      {
+        "title": "트리뷴 구독으로 월스트리트저널을 즐겨보세요",
+        "link": "https://bismarcktribune.com/news/column/article_fe301428-2e6b-4d6e-9762-e842c24310cc.html",
+        "source": "The Bismarck Tribune",
+        "published": "2027-01-01T16:00:00+09:00",
+        "title_en": "Enjoy the Wall Street Journal with a Tribune subscription"
+      },
+      {
+        "title": "2027년에 매수할 상위 5개 주식에는 1개의 기술주만 포함됩니다.",
+        "link": "https://www.fool.com/investing/2027/01/01/my-top-5-stocks-to-buy-for-2027-include-only-1-tech-stock/",
+        "source": "The Motley Fool",
+        "published": "2027-01-01T15:22:02+09:00",
+        "title_en": "My Top 5 Stocks to Buy for 2027 Include Only 1 Tech Stock"
+      },
+      {
+        "title": "S&P 500 예측: 오라클 수익 및 혼합 PPI 데이터 이후 SPX 상승",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZlVCamRQM0I1VkU3S2F3SkJaYnBnZ2VvQncza0F4YjIwWE53UXFIQnU0RlFvOEc4Z1N5MnptNzdRUFVMNWpHWUZDOFZNSVRPWWZIcHdGOUVXUkJ0cXVmOWdVLTdEUEVZMndMNkFSbi1TaFNjWk9wLU9aeVBXQ3FPcEJYMkdFb1cyVUxVSzMwWm1kaWFfemF6bDJhTXhpTG1rMm9VLWw4NlRfWE5SNUYzM0tEU2h3RTJR?oc=5",
+        "source": "www.stonex.com",
+        "published": "2027-01-01T15:19:59+09:00",
+        "title_en": "S&P 500 Forecast: SPX rises after Oracle earnings & mixed PPI data"
+      },
+      {
+        "title": "2027년 월스트리트를 뒤흔들 수 있는 예상치 못한 위험을 살펴보세요",
+        "link": "https://www.bloomberg.com/news/videos/2027-01-01/the-unforeseen-risks-that-could-shake-wall-street-in-2027",
+        "source": "Bloomberg.com",
+        "published": "2027-01-01T15:18:29+09:00",
+        "title_en": "Watch The Unforeseen Risks That Could Shake Wall Street in 2027"
+      },
+      {
+        "title": "월스트리트의 2027년 위험은 AI 혼란부터 부채 위기까지 이어질 전망",
+        "link": "https://www.bloomberg.com/news/articles/2027-01-01/wall-street-2027-risks-span-ai-oil-debt-bonds-trump",
+        "source": "Bloomberg.com",
+        "published": "2027-01-01T15:15:00+09:00",
+        "title_en": "Wall Street’s 2027 Risks to Watch Span AI Chaos to Debt Crisis"
+      },
+      {
+        "title": "Sensex, 급격한 초기 좌절 후 Nifty 회복; 큐피드가 거의 13% 급등",
+        "link": "https://www.nasdaq.com/articles/sensex-nifty-recover-after-sharp-early-setback-cupid-soars-nearly-13",
+        "source": "Nasdaq",
+        "published": "2027-01-01T15:11:00+09:00",
+        "title_en": "Sensex, Nifty Recover After Sharp Early Setback; Cupid Soars Nearly 13%"
+      },
+      {
+        "title": "수십 년 만에 가장 강력한 엘니뇨로 인해 2027년에는 운송 및 식품 가격이 상승할 것으로 예상됩니다.",
+        "link": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
+        "source": "CNBC",
+        "published": "2027-01-01T14:01:01+09:00",
+        "title_en": "The strongest El Niño in decades is set to push up shipping and food prices in 2027"
+      },
+      {
+        "title": "꾸준한 성장인가, 아니면 거친 착륙인가? 시티와 월스트리트 분석가들이 2027년에 예측하는 것",
+        "link": "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy",
+        "source": "The Guardian",
+        "published": "2027-01-01T14:00:00+09:00",
+        "title_en": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027"
+      },
+      {
+        "title": "이란 전쟁 우려로 인한 원유 급등으로 주가 하락",
+        "link": "https://www.nasdaq.com/articles/stocks-settle-lower-crude-oil-surges-iran-war-fears",
+        "source": "Nasdaq",
+        "published": "2027-01-01T13:48:00+09:00",
+        "title_en": "Stocks Settle Lower as Crude Oil Surges on Iran War Fears"
+      },
+      {
+        "title": "Nasdaq 100 및 S&P500: 주식 시장 매도가 심화됨에 따라 선물은 지지를 잃습니다.",
+        "link": "https://www.fxempire.com/forecasts/article/nasdaq-100-and-sp500-futures-break-support-as-stock-market-selloff-deepens-1657176",
+        "source": "FXEmpire",
+        "published": "2027-01-01T13:42:00+09:00",
+        "title_en": "Nasdaq 100 and S&P500: Futures Break Support as Stock Market Selloff Deepens"
+      },
+      {
+        "title": "연준의 금리인상 기대감이 증폭되면서 원유와 구리 가격이 동반 급등! 현재 시장에서는 올해 상반기에 세 차례의 금리 인상이 예상되고 있습니다.",
+        "link": "https://www.moomoo.com/news/post/1008991622/crude-oil-and-copper-prices-surge-in-tandem-as-expectations",
+        "source": "Moomoo",
+        "published": "2027-01-01T13:20:55+09:00",
+        "title_en": "Crude oil and copper prices surge in tandem as expectations of Federal Reserve rate hikes intensify rapidly! The market is now pricing in three rate hikes in the first half of the year."
+      },
+      {
+        "title": "비트코인이 $49,300라는 가격을 무시하기에는 너무 저렴합니까?",
+        "link": "https://www.nasdaq.com/articles/bitcoin-too-cheap-ignore-49300",
+        "source": "Nasdaq",
+        "published": "2027-01-01T12:53:00+09:00",
+        "title_en": "Is Bitcoin Too Cheap to Ignore at $49,300?"
+      },
+      {
+        "title": "인도 주식은 약한 시작을 향하고 있습니다",
+        "link": "https://www.nasdaq.com/articles/indian-shares-look-headed-weak-start",
+        "source": "Nasdaq",
+        "published": "2027-01-01T12:06:00+09:00",
+        "title_en": "Indian Shares Look Headed For Weak Start"
+      },
+      {
+        "title": "미국과 캐나다의 싸움에서 놀라운 승자가 나왔습니다: 중국",
+        "link": "https://www.wsj.com/world/china-winner-carney-trade-fight-ac4dd8b0",
+        "source": "WSJ",
+        "published": "2027-01-01T12:01:25+09:00",
+        "title_en": "America’s Fight With Canada Has a Surprise Winner: China"
+      },
+      {
+        "title": "주식 시장은 거의 한 세기 동안 단 4번만 보여줬던 모습을 보여주고 있습니다. 역사는 주식이 어떻게 거기에서 출발했는지 말해줍니다.",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-showing-something-shown-025702677.html",
+        "source": "Yahoo Finance",
+        "published": "2027-01-01T11:57:00+09:00",
+        "title_en": "The Stock Market Is Showing Something It Has Shown Only 4 Other Times in Almost a Century. History Says How Stocks Fared From There."
+      },
+      {
+        "title": "투자자가 모토로라솔루션 주식에 대해 알아야 할 3가지 주요 사항",
+        "link": "https://www.nasdaq.com/articles/3-key-takeaways-investors-should-know-about-motorola-solutions-stock",
+        "source": "Nasdaq",
+        "published": "2027-01-01T11:48:00+09:00",
+        "title_en": "3 Key Takeaways Investors Should Know About Motorola Solutions Stock"
+      },
+      {
+        "title": "주식 시장은 거의 한 세기 동안 단 4번만 보여줬던 모습을 보여주고 있습니다. 역사는 주식이 어떻게 거기에서 출발했는지 말해줍니다.",
+        "link": "https://www.fool.com/investing/2026/12/31/the-stock-market-is-showing-something-it-has-shown-only-4-other-times-in-almost-a-century-history-says-how-stocks-fared-from-there/",
+        "source": "The Motley Fool",
+        "published": "2027-01-01T11:37:00+09:00",
+        "title_en": "The Stock Market Is Showing Something It Has Shown Only 4 Other Times in Almost a Century. History Says How Stocks Fared From There."
+      },
+      {
+        "title": "투자자가 아이언마운틴 주식에 대해 알아야 할 3가지 주요 사항",
+        "link": "https://www.nasdaq.com/articles/3-key-takeaways-investors-should-know-about-iron-mountain-stock",
+        "source": "Nasdaq",
+        "published": "2027-01-01T11:21:00+09:00",
+        "title_en": "3 Key Takeaways Investors Should Know About Iron Mountain Stock"
+      },
+      {
+        "title": "털사의 블랙 월 스트리트(Black Wall Street)를 국가 기념물로 지정",
+        "link": "https://www.kansascity.com/news/nation-world/national/article318812270.html",
+        "source": "Kansas City Star",
+        "published": "2027-01-01T11:15:23+09:00",
+        "title_en": "Tulsa's Black Wall Street to become national monument"
+      },
+      {
+        "title": "미국 경제는 탄탄한 기반을 갖추고 있지만 새로운 위험으로 인해 2027년에 진입합니다.",
+        "link": "https://www.japantimes.co.jp/business/2027/01/01/economy/us-economy-2027-solid-footing-new-risks/",
+        "source": "The Japan Times",
+        "published": "2027-01-01T11:10:00+09:00",
+        "title_en": "The U.S. economy enters 2027 on solid footing but with new risks"
+      },
+      {
+        "title": "트럼프, 털사의 블랙 월스트리트를 국가 기념물로 만드는 법안에 서명",
+        "link": "https://thegrio.com/2026/12/31/trump-black-wall-street-national-monument/",
+        "source": "TheGrio",
+        "published": "2027-01-01T10:59:11+09:00",
+        "title_en": "Trump signs bill to make Tulsa’s Black Wall Street a national monument"
+      },
+      {
+        "title": "Quanta Services의 637억 달러 백로그 설명",
+        "link": "https://www.nasdaq.com/articles/quanta-services-637-billion-backlog-explained",
+        "source": "Nasdaq",
+        "published": "2027-01-01T10:57:00+09:00",
+        "title_en": "Quanta Services' $63.7 Billion Backlog, Explained"
+      },
+      {
+        "title": "투자자가 U-Haul 주식에 대해 알아야 할 3가지 주요 사항",
+        "link": "https://www.nasdaq.com/articles/3-key-takeaways-investors-should-know-about-u-haul-stock",
+        "source": "Nasdaq",
+        "published": "2027-01-01T10:51:00+09:00",
+        "title_en": "3 Key Takeaways Investors Should Know About U-Haul Stock"
+      },
+      {
+        "title": "옥수수는 2026년 마감으로 사라집니다",
+        "link": "https://www.nasdaq.com/articles/corn-fades-2026-close",
+        "source": "Nasdaq",
+        "published": "2027-01-01T10:51:00+09:00",
+        "title_en": "Corn Fades into the 2026 Close"
+      },
+      {
+        "title": "2026년 마지막 날 밀 가격 하락",
+        "link": "https://www.nasdaq.com/articles/wheat-falls-lower-final-day-2026",
+        "source": "Nasdaq",
+        "published": "2027-01-01T10:51:00+09:00",
+        "title_en": "Wheat Falls Lower on the Final Day of 2026"
+      },
+      {
+        "title": "JetBlue 주식이 오늘 거의 14% 하락한 이유",
+        "link": "https://www.nasdaq.com/articles/why-jetblue-stock-dived-almost-14-today",
+        "source": "Nasdaq",
+        "published": "2027-01-01T10:30:00+09:00",
+        "title_en": "Why JetBlue Stock Dived by Almost 14% Today"
+      },
+      {
+        "title": "면화(Cotton), 혼합 무역으로 연말 마감",
+        "link": "https://www.nasdaq.com/articles/cotton-posts-mixed-trade-close-year",
+        "source": "Nasdaq",
+        "published": "2027-01-01T10:23:00+09:00",
+        "title_en": "Cotton Posts Mixed Trade to Close the Year"
+      },
+      {
+        "title": "이 더럽고 저렴한 $9 우주 주식은 당신을 더러운 부자로 만들 수 있습니다",
+        "link": "https://www.nasdaq.com/articles/dirt-cheap-9-space-stock-could-make-you-filthy-rich",
+        "source": "Nasdaq",
+        "published": "2027-01-01T10:20:00+09:00",
+        "title_en": "This Dirt Cheap $9 Space Stock Could Make You Filthy Rich"
+      },
+      {
+        "title": "루시드에는 돈만으로는 해결할 수 없는 문제가 있습니다",
+        "link": "https://www.nasdaq.com/articles/lucid-has-problem-money-alone-cant-fix",
+        "source": "Nasdaq",
+        "published": "2027-01-01T10:20:00+09:00",
+        "title_en": "Lucid Has a Problem That Money Alone Can't Fix"
+      },
+      {
+        "title": "Hycroft Mining Stock이 목요일에 이익을 낸 이유",
+        "link": "https://www.nasdaq.com/articles/why-hycroft-mining-stock-eked-out-gain-thursday",
+        "source": "Nasdaq",
+        "published": "2027-01-01T10:08:00+09:00",
+        "title_en": "Why Hycroft Mining Stock Eked out a Gain on Thursday"
+      },
+      {
+        "title": "워렌 버핏이 말년에 죽음을 직면하는 법을 배운 방법",
+        "link": "https://www.wsj.com/business/how-warren-buffett-learned-to-face-death-in-his-final-years-c881f20d",
+        "source": "WSJ",
+        "published": "2027-01-01T10:00:00+09:00",
+        "title_en": "How Warren Buffett Learned to Face Death in His Final Years"
+      },
+      {
+        "title": "미국 증시는 4일 연속 하락세를 보이며 2026년 말까지 하락세를 보이고 있습니다.",
+        "link": "https://www.reuters.com/business/wall-st-set-weakest-year-since-2022-ai-jitters-rate-hikes-dent-appetite-2026-12-31/",
+        "source": "Reuters",
+        "published": "2027-01-01T09:46:57+09:00",
+        "title_en": "US stocks stumble to end 2026, down for fourth straight day"
+      },
+      {
+        "title": "오늘 FB 금융주가 폭락한 이유",
+        "link": "https://www.nasdaq.com/articles/why-fb-financial-stock-tumbled-today",
+        "source": "Nasdaq",
+        "published": "2027-01-01T09:43:00+09:00",
+        "title_en": "Why FB Financial Stock Tumbled Today"
+      },
+      {
+        "title": "한 달 간의 주식시장 변동성 이후 투자자들에게 가장 큰 교훈은 이것이다",
+        "link": "https://www.fool.com/investing/2026/12/31/biggest-lesson-for-investors-after-month-of-stock-market-volatility/",
+        "source": "The Motley Fool",
+        "published": "2027-01-01T09:30:00+09:00",
+        "title_en": "This Is the Biggest Lesson for Investors After a Month of Stock Market Volatility"
+      },
+      {
+        "title": "S&P 500은 지난 4개월간 손실에도 불구하고 2026년 상승",
+        "link": "https://www.reuters.com/business/sp-500-advances-2026-despite-losses-final-four-months-2026-12-31/",
+        "source": "Reuters",
+        "published": "2027-01-01T08:47:38+09:00",
+        "title_en": "S&P 500 advances for 2026 despite losses in final four months"
+      },
+      {
+        "title": "치솟는 원유 가격과 채권 수익률로 주가 하락",
+        "link": "https://www.nasdaq.com/articles/stocks-slump-soaring-crude-prices-and-bond-yields",
+        "source": "Nasdaq",
+        "published": "2027-01-01T08:39:00+09:00",
+        "title_en": "Stocks Slump on Soaring Crude Prices and Bond Yields"
+      },
+      {
+        "title": "트럼프, 캐나다 자동차 관세 35%로 인상",
+        "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+        "source": "CNBC",
+        "published": "2027-01-01T08:22:08+09:00",
+        "title_en": "Trump hikes Canada auto tariffs to 35%"
+      },
+      {
+        "title": "원유 가격과 채권 수익률 급등으로 주식 하락",
+        "link": "https://www.nasdaq.com/articles/stocks-retreat-crude-prices-and-bond-yields-jump",
+        "source": "Nasdaq",
+        "published": "2027-01-01T08:22:00+09:00",
+        "title_en": "Stocks Retreat as Crude Prices and Bond Yields Jump"
+      },
+      {
+        "title": "트럼프, 캐나다 자동차 관세 35%로 인상",
+        "link": "https://www.wsj.com/economy/trade/trump-raises-tariffs-on-canadian-autos-to-35-e8df8754",
+        "source": "WSJ",
+        "published": "2027-01-01T08:16:00+09:00",
+        "title_en": "Trump Raises Tariffs on Canadian Autos to 35%"
+      },
+      {
+        "title": "2026년 12월 31일 주식 시장: 투자자들이 유가 및 채권 수익률 급등에 대해 우려하면서 Dow, S&P 500 및 Nasdaq은 2026년 최종 세션에서 하락세로 마감합니다. - 실시간 업데이트",
+        "link": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-sp500-nasdaq-down-hawkish-fed-bond-yields-up-oil-iran",
+        "source": "MarketWatch",
+        "published": "2027-01-01T08:08:00+09:00",
+        "title_en": "Stock Market on Dec. 31, 2026: Dow, S&P 500 and Nasdaq end lower in the final session of 2026 as investors fret over jumps in oil prices and bond yields — live updates"
+      },
+      {
+        "title": "오늘, 12월 31일 주식 시장: 석유 스파이크로 인해 항공사 마진이 압박됨에 따라 JetBlue 주가 13% 하락",
+        "link": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-jetblue-falls-13-as-oil-spike-squeezes-airline-margins/",
+        "source": "The Motley Fool",
+        "published": "2027-01-01T08:03:53+09:00",
+        "title_en": "Stock Market Today, Dec. 31: JetBlue Falls 13% as Oil Spike Squeezes Airline Margins"
+      },
+      {
+        "title": "1987년 주식 시장 붕괴가 어떻게 결혼 제안으로 이어졌는지 시청하세요",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-31/how-the-stock-market-crash-in-87-led-to-a-marriage-proposal",
+        "source": "Bloomberg",
+        "published": "2027-01-01T08:02:56+09:00",
+        "title_en": "Watch How the Stock Market Crash in ’87 Led to a Marriage Proposal"
+      },
+      {
+        "title": "주식시장은 침체된 한 해를 마감한다; 나스닥이 21일 선 아래로 떨어지면서 판매자들은 인류에 타격을 입었습니다.",
+        "link": "https://www.investors.com/market-trend/the-big-picture/stock-market-2026-year-end-sellers-hit-anthropic-nasdaq-21-day-line/",
+        "source": "Investor's Business Daily",
+        "published": "2027-01-01T07:46:00+09:00",
+        "title_en": "Stock Market Ends Year On A Downer; Sellers Hit Anthropic As Nasdaq Slips Below 21-Day Line"
+      },
+      {
+        "title": "오늘, 12월 31일 주식 시장: Nvidia는 AI 칩 조사 낙진으로 인해 2026년 하락세를 마감합니다.",
+        "link": "https://www.nasdaq.com/articles/stock-market-today-dec-31-nvidia-ends-2026-down-amid-ai-chip-probe-fallout",
+        "source": "Nasdaq",
+        "published": "2027-01-01T07:39:00+09:00",
+        "title_en": "Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout"
+      },
+      {
+        "title": "MercadoLibre vs. Shopify: 2027년에는 어떤 주식이 더 나은 구매인가요?",
+        "link": "https://www.nasdaq.com/articles/mercadolibre-vs-shopify-which-stock-better-buy-2027",
+        "source": "Nasdaq",
+        "published": "2027-01-01T07:36:00+09:00",
+        "title_en": "MercadoLibre vs. Shopify: Which Stock Is a Better Buy for 2027?"
+      },
+      {
+        "title": "월스트리트는 2022년 이후 최악의 한 해를 보냈습니다. 하지만 2026년에는 시장 승자가 많았습니다.",
+        "link": "https://www.cnn.com/2026/12/31/investing/us-stock-market-2026",
+        "source": "CNN",
+        "published": "2027-01-01T07:30:00+09:00",
+        "title_en": "Wall Street just had its worst year since 2022. But there were plenty of market winners in 2026"
+      },
+      {
+        "title": "월스트리트, 광범위한 매도세로 2026년 마감",
+        "link": "https://thebusinessjournal.com/wall-street-2026-market-losses/",
+        "source": "thebusinessjournal.com",
+        "published": "2027-01-01T07:26:49+09:00",
+        "title_en": "Wall Street ends 2026 with broad sell-off"
+      },
+      {
+        "title": "오늘, 12월 31일 주식 시장: Nvidia는 AI 칩 조사 낙진으로 인해 2026년 하락세를 마감합니다.",
+        "link": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-nvidia-ends-2026-down-amid-ai-chip-probe-fallout/",
+        "source": "The Motley Fool",
+        "published": "2027-01-01T07:19:21+09:00",
+        "title_en": "Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout"
+      },
+      {
+        "title": "ATI(ATI)가 오늘날 더 넓은 시장보다 더 많이 하락한 이유",
+        "link": "https://www.nasdaq.com/articles/why-ati-ati-dipped-more-broader-market-today",
+        "source": "Nasdaq",
+        "published": "2027-01-01T07:15:00+09:00",
+        "title_en": "Why ATI (ATI) Dipped More Than Broader Market Today"
+      },
+      {
+        "title": "오늘, 12월 31일 암호화폐 시장: 가격이 50,000달러 아래로 떨어지면서 비트코인의 반등이 약해졌습니다. 2027년에 암호화폐가 반등할 수 있을까요?",
+        "link": "https://www.nasdaq.com/articles/crypto-market-today-dec-31-bitcoins-rally-fizzles-prices-slip-below-50000-can-crypto",
+        "source": "Nasdaq",
+        "published": "2027-01-01T07:14:00+09:00",
+        "title_en": "Crypto Market Today, Dec. 31: Bitcoin's Rally Fizzles as Prices Slip Below $50,000. Can Crypto Rebound in 2027?"
+      },
+      {
+        "title": "견고한 저장 공간과 따뜻한 미국 날씨로 천연가스 가격 하락",
+        "link": "https://www.nasdaq.com/articles/robust-storage-and-warm-us-weather-push-nat-gas-prices-lower",
+        "source": "Nasdaq",
+        "published": "2027-01-01T07:08:00+09:00",
+        "title_en": "Robust Storage and Warm US Weather Push Nat-Gas Prices Lower"
+      },
+      {
+        "title": "Anthropic의 개인 정보 보호 문제가 월스트리트를 강타했습니다.",
+        "link": "https://finance.yahoo.com/video/anthropics-privacy-problem-just-hit-wall-street-220729280.html",
+        "source": "Yahoo Finance",
+        "published": "2027-01-01T07:07:29+09:00",
+        "title_en": "Anthropic's privacy problem just hit Wall Street"
+      },
+      {
+        "title": "시장은 새로운 불확실성으로 격동의 한 해를 마무리했습니다.",
+        "link": "https://www.wsj.com/finance/commodities-futures/markets-cap-a-tumultuous-year-with-a-new-bout-of-uncertainty-c137be26",
+        "source": "WSJ",
+        "published": "2027-01-01T07:04:00+09:00",
+        "title_en": "Markets Cap a Tumultuous Year With a New Bout of Uncertainty"
+      },
+      {
+        "title": "오늘 주식 시장, 12월 31일: BlackBerry 주식은 12% 급등 후 오늘 하락했습니다. 2026년 대규모 랠리가 계속될 수 있을까?",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-31-220325968.html",
+        "source": "Yahoo Finance",
+        "published": "2027-01-01T07:03:25+09:00",
+        "title_en": "Stock Market Today, Dec. 31: BlackBerry Stock Slips Today After a 12% Surge. Can Its Massive 2026 Rally Continue?"
+      },
+      {
+        "title": "오늘날 CRH(CRH)가 더 넓은 시장보다 더 많이 하락한 이유",
+        "link": "https://www.nasdaq.com/articles/why-crh-crh-dipped-more-broader-market-today",
+        "source": "Nasdaq",
+        "published": "2027-01-01T07:00:00+09:00",
+        "title_en": "Why CRH (CRH) Dipped More Than Broader Market Today"
+      },
+      {
+        "title": "Bloom Energy(BE)가 더 넓은 시장보다 더 하락한 이유는 다음과 같습니다.",
+        "link": "https://www.nasdaq.com/articles/heres-why-bloom-energy-be-fell-more-broader-market-2",
+        "source": "Nasdaq",
+        "published": "2027-01-01T07:00:00+09:00",
+        "title_en": "Here's Why Bloom Energy (BE) Fell More Than Broader Market"
+      },
+      {
+        "title": "GE Vernova(GEV)가 더 넓은 시장보다 더 하락한 이유는 다음과 같습니다.",
+        "link": "https://www.nasdaq.com/articles/heres-why-ge-vernova-gev-fell-more-broader-market-0",
+        "source": "Nasdaq",
+        "published": "2027-01-01T07:00:00+09:00",
+        "title_en": "Here's Why GE Vernova (GEV) Fell More Than Broader Market"
+      },
+      {
+        "title": "MPLX LP(MPLX)는 더 넓은 시장보다 더 가파르게 하락합니다: 투자자가 알아야 할 사항",
+        "link": "https://www.nasdaq.com/articles/mplx-lp-mplx-falls-more-steeply-broader-market-what-investors-need-know",
+        "source": "Nasdaq",
+        "published": "2027-01-01T07:00:00+09:00",
+        "title_en": "MPLX LP (MPLX) Falls More Steeply Than Broader Market: What Investors Need to Know"
+      },
+      {
+        "title": "원유 강세와 치솟는 국채 수익률에 대한 달러 랠리",
+        "link": "https://www.nasdaq.com/articles/dollar-rallies-crude-oil-strength-and-soaring-t-note-yields",
+        "source": "Nasdaq",
+        "published": "2027-01-01T06:57:00+09:00",
+        "title_en": "Dollar Rallies on Crude Oil Strength and Soaring T-Note Yields"
+      },
+      {
+        "title": "컴포트 시스템(FIX)이 오늘날 더 넓은 시장보다 더 하락한 이유",
+        "link": "https://www.nasdaq.com/articles/why-comfort-systems-fix-dipped-more-broader-market-today-0",
+        "source": "Nasdaq",
+        "published": "2027-01-01T06:50:00+09:00",
+        "title_en": "Why Comfort Systems (FIX) Dipped More Than Broader Market Today"
+      },
+      {
+        "title": "DXP Enterprises(DXPE)는 시장보다 더 큰 하락세를 기록했습니다: 주목해야 할 중요한 사실",
+        "link": "https://www.nasdaq.com/articles/dxp-enterprises-dxpe-registers-bigger-fall-market-important-facts-note",
+        "source": "Nasdaq",
+        "published": "2027-01-01T06:50:00+09:00",
+        "title_en": "DXP Enterprises (DXPE) Registers a Bigger Fall Than the Market: Important Facts to Note"
+      },
+      {
+        "title": "오늘, 12월 31일 주식 시장: 2026년 마지막 거래일에 유가 급등과 구리 관세가 월스트리트를 뒤흔들면서 Dow, S&P 500, Nasdaq 지수가 하락했습니다.",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-31-214941736.html",
+        "source": "Yahoo Finance",
+        "published": "2027-01-01T06:49:41+09:00",
+        "title_en": "Stock Market Today, Dec. 31: Dow, S&P 500, and Nasdaq Tumble as Oil Surges and Copper Tariffs Shake Wall Street on 2026's Final Trading Day"
+      },
+      {
+        "title": "오늘, 12월 31일 주식 시장: 2026년 마지막 거래일에 유가 급등과 구리 관세가 월스트리트를 뒤흔들면서 Dow, S&P 500, Nasdaq 지수가 하락했습니다.",
+        "link": "https://www.nasdaq.com/articles/stock-market-today-dec-31-dow-sp-500-and-nasdaq-tumble-oil-surges-and-copper-tariffs-shake",
+        "source": "Nasdaq",
+        "published": "2027-01-01T06:49:00+09:00",
+        "title_en": "Stock Market Today, Dec. 31: Dow, S&P 500, and Nasdaq Tumble as Oil Surges and Copper Tariffs Shake Wall Street on 2026's Final Trading Day"
+      },
+      {
+        "title": "IBM(IBM)은 시장보다 더 많은 하락세를 보이고 있습니다: 투자자를 위한 일부 정보",
+        "link": "https://www.nasdaq.com/articles/ibm-ibm-declines-more-market-some-information-investors",
+        "source": "Nasdaq",
+        "published": "2027-01-01T06:45:00+09:00",
+        "title_en": "IBM (IBM) Declines More Than Market: Some Information for Investors"
+      },
+      {
+        "title": "Realty Income Corp.(O)이 더 넓은 시장보다 더 하락한 이유는 다음과 같습니다.",
+        "link": "https://www.nasdaq.com/articles/heres-why-realty-income-corp-o-fell-more-broader-market",
+        "source": "Nasdaq",
+        "published": "2027-01-01T06:45:00+09:00",
+        "title_en": "Here's Why Realty Income Corp. (O) Fell More Than Broader Market"
+      },
+      {
+        "title": "Microsoft(MSFT)는 시장보다 더 많은 하락세를 보이고 있습니다: 투자자를 위한 일부 정보",
+        "link": "https://www.nasdaq.com/articles/microsoft-msft-declines-more-market-some-information-investors",
+        "source": "Nasdaq",
+        "published": "2027-01-01T06:45:00+09:00",
+        "title_en": "Microsoft (MSFT) Declines More Than Market: Some Information for Investors"
+      },
+      {
+        "title": "시장 하락으로 쉐브론(CVX) 상승: 알아야 할 사항",
+        "link": "https://www.nasdaq.com/articles/chevron-cvx-gains-market-dips-what-you-should-know",
+        "source": "Nasdaq",
+        "published": "2027-01-01T06:45:00+09:00",
+        "title_en": "Chevron (CVX) Gains As Market Dips: What You Should Know"
+      },
+      {
+        "title": "이란 위험으로 인해 원유 가격이 급등했습니다",
+        "link": "https://www.nasdaq.com/articles/crude-prices-finish-sharply-higher-iran-risks",
+        "source": "Nasdaq",
+        "published": "2027-01-01T06:45:00+09:00",
+        "title_en": "Crude Prices Finish Sharply Higher on Iran Risks"
+      },
+      {
+        "title": "분산 투자로 다시 투자하면 변동성이 큰 해의 주식을 추적할 수 있습니다.",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-31/spread-your-bets-investing-again-trails-stocks-in-volatile-year",
+        "source": "Bloomberg.com",
+        "published": "2027-01-01T06:44:04+09:00",
+        "title_en": "Spread-Your-Bets Investing Again Trails Stocks in Volatile Year"
+      },
+      {
+        "title": "오늘 주식 시장, 12월 31일: BlackBerry 주식은 12% 급등 후 오늘 하락했습니다. 2026년 대규모 랠리가 계속될 수 있을까?",
+        "link": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-blackberry-stock-slips-today-after-a-12-surge-can-its-massive-2026-rally-continue/",
+        "source": "The Motley Fool",
+        "published": "2027-01-01T06:43:25+09:00",
+        "title_en": "Stock Market Today, Dec. 31: BlackBerry Stock Slips Today After a 12% Surge. Can Its Massive 2026 Rally Continue?"
+      },
+      {
+        "title": "오늘, 12월 31일 주식 시장: 2026년 마지막 거래일에 유가 급등과 구리 관세가 월스트리트를 뒤흔들면서 Dow, S&P 500, Nasdaq 지수가 하락했습니다.",
+        "link": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/",
+        "source": "The Motley Fool",
+        "published": "2027-01-01T06:29:41+09:00",
+        "title_en": "Stock Market Today, Dec. 31: Dow, S&P 500, and Nasdaq Tumble as Oil Surges and Copper Tariffs Shake Wall Street on 2026's Final Trading Day"
+      },
+      {
+        "title": "현재 주식 시장: 다우, S&P 500, 나스닥은 연말 부진에도 불구하고 2026년 한 자릿수 상승",
+        "link": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-notch-single-digit-gains-in-2026-despite-late-year-slump-210149147.html",
+        "source": "Yahoo Finance",
+        "published": "2027-01-01T06:24:59+09:00",
+        "title_en": "Stock market today: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump"
+      },
+      {
+        "title": "2027년 주식 시장 전망: 주로 AI, 수익, 인플레이션에 달려 있습니다. 물론 연준도 마찬가지입니다.",
+        "link": "https://www.investors.com/news/stock-market-outlook-2027-ai-earnings-inflation-federal-reserve/",
+        "source": "Investor's Business Daily",
+        "published": "2027-01-01T06:22:00+09:00",
+        "title_en": "2027 Stock Market Outlook: It Rests Largely On AI, Earnings, Inflation — And Of Course, The Fed"
+      },
+      {
+        "title": "Dow, S&P 500, Nasdaq은 하락세로 마감했지만 격동의 4분기에도 불구하고 상승세로 2026년을 마감합니다.",
+        "link": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-sp500-nasdaq-down-hawkish-fed-bond-yields-up-oil-iran/card/dow-s-p-500-nasdaq-close-lower-but-finish-2026-with-gains-despite-turbulent-fourth-quarter-4NsL2Lj25xm1y9CMNdWQ",
+        "source": "MarketWatch",
+        "published": "2027-01-01T06:20:00+09:00",
+        "title_en": "Dow, S&P 500, Nasdaq close lower but finish 2026 with gains despite turbulent fourth quarter"
+      },
+      {
+        "title": "FAA, AI 기업 에어 스페이스 인텔리전스(Air Space Intelligence) 지분 인수 계약 체결",
+        "link": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+        "source": "CNBC",
+        "published": "2027-01-01T06:18:13+09:00",
+        "title_en": "FAA strikes deal for potential stake in AI firm Air Space Intelligence"
+      },
+      {
+        "title": "다우지수, 2026년 마지막 세션에서 441포인트 하락: 오늘의 주식시장",
+        "link": "https://www.kiplinger.com/investing/stocks/dow-slides-441-points-in-final-session-of-2026-stock-market-today",
+        "source": "Kiplinger",
+        "published": "2027-01-01T06:09:15+09:00",
+        "title_en": "Dow Slides 441 Points in Final Session of 2026: Stock Market Today"
+      },
+      {
+        "title": "주식 투자자들은 2026년에도 살아남았지만 초기 가정 중 살아남은 것은 거의 없었습니다.",
+        "link": "https://www.nytimes.com/2026/12/31/business/stock-market-survival-2026-ai.html",
+        "source": "The New York Times",
+        "published": "2027-01-01T06:08:20+09:00",
+        "title_en": "Stock Investors Survived 2026, but Few of Their Early Assumptions Did"
+      },
+      {
+        "title": "S&P 500은 2026년에 6% 상승했습니다. 주식, 달러, 원유, 비트코인, 국채 수익률은 다음과 같습니다.",
+        "link": "https://www.businessinsider.com/stock-market-recap-2026-sp500-dow-dollar-oil-bitcoin-bonds-2026-12",
+        "source": "Business Insider",
+        "published": "2027-01-01T06:01:00+09:00",
+        "title_en": "The S&P 500 gained 6% in 2026. Here's how stocks, the dollar, oil, bitcoin, and Treasury yields fared."
+      },
+      {
+        "title": "나스닥 종합 가격 차트",
+        "link": "https://www.businessinsider.com/markets/indices/nasdaq_composite",
+        "source": "Business Insider",
+        "published": "2027-01-01T06:00:01+09:00",
+        "title_en": "Nasdaq Composite price chart"
+      },
+      {
+        "title": "ICE 재고 감소로 로부스타 커피 반등",
+        "link": "https://www.nasdaq.com/articles/robusta-coffee-rebounds-ice-inventories-fall",
+        "source": "Nasdaq",
+        "published": "2027-01-01T05:51:00+09:00",
+        "title_en": "Robusta Coffee Rebounds as ICE Inventories Fall"
+      },
+      {
+        "title": "공급 우려 완화로 코코아 가격 하락",
+        "link": "https://www.nasdaq.com/articles/easing-supply-concerns-undercut-cocoa-prices",
+        "source": "Nasdaq",
+        "published": "2027-01-01T05:51:00+09:00",
+        "title_en": "Easing Supply Concerns Undercut Cocoa Prices"
+      },
+      {
+        "title": "Palantir 주가 사상 최고치: 탄탄한 사업, 가파른 가격",
+        "link": "https://www.nasdaq.com/articles/palantir-stock-record-high-strong-business-steep-price",
+        "source": "Nasdaq",
+        "published": "2027-01-01T05:47:00+09:00",
+        "title_en": "Palantir Stock at a Record High: Strong Business, Steep Price"
+      },
+      {
+        "title": "트럼프가 이란 공습 재개에 무게를 두면서 유가 반등",
+        "link": "https://www.wsj.com/business/energy-oil/oil-prices-rise-over-4-as-trump-weighs-iran-strikes-1da540d1",
+        "source": "WSJ",
+        "published": "2027-01-01T05:42:00+09:00",
+        "title_en": "Oil Prices Rebound As Trump Weighs Renewed Iran Strikes"
+      },
+      {
+        "title": "석유로 인해 주가 하락, 이란에 대한 공격 전망으로 재무부 수익률 급등",
+        "link": "https://www.wsj.com/finance/commodities-futures/stock-futures-and-treasurys-weaken-as-oil-prices-climb-on-last-day-of-2026-8bb5f36e",
+        "source": "WSJ",
+        "published": "2027-01-01T05:09:00+09:00",
+        "title_en": "Stocks Fall as Oil, Treasury Yields Jump on Prospect of Attack on Iran"
+      },
+      {
+        "title": "트럼프 대통령이 이란 공격 재개에 무게를 두면서 유가는 5년 만에 최대 연간 상승폭을 기록했다.",
+        "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+        "source": "CNBC",
+        "published": "2027-01-01T05:07:56+09:00",
+        "title_en": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes"
+      },
+      {
+        "title": "연준, 연말 앞두고 레포 시설에 205억 달러 투입",
+        "link": "https://www.reuters.com/legal/transactional/fed-injects-205b-repo-facility-ahead-year-end-2026-12-31/",
+        "source": "Reuters",
+        "published": "2027-01-01T05:06:49+09:00",
+        "title_en": "Fed injects $20.5 billion in repo facility ahead of year-end"
+      },
+      {
+        "title": "미국이 새로운 관세를 부과한 후 구리 가격 상승",
+        "link": "https://www.wsj.com/finance/commodities-futures/copper-jumps-after-u-s-imposes-new-tariff-ac47ca50",
+        "source": "WSJ",
+        "published": "2027-01-01T05:02:00+09:00",
+        "title_en": "Copper Jumps After U.S. Imposes New Tariff"
+      },
+      {
+        "title": "2027년 투자 전망: 향후 6개월간 주식 시장 전망 - US News",
+        "link": "https://money.usnews.com/investing/articles/2027-investment-outlook",
+        "source": "U.S. News - Money",
+        "published": "2027-01-01T04:54:00+09:00",
+        "title_en": "Investment Outlook 2027: Stock Market Forecast for the Next 6 Months - U.S. News"
+      },
+      {
+        "title": "12월 31일은 연준의 계정 일시 정지를 종료하는 목표였습니다.",
+        "link": "https://thedefiant.io/converge/regulation/dec-31-was-a-target-for-ending-the-fed-s-account-pause",
+        "source": "The Defiant",
+        "published": "2027-01-01T04:43:47+09:00",
+        "title_en": "Dec. 31 Was a Target for Ending the Fed’s Account Pause"
+      },
+      {
+        "title": "새해 전야 거래에 혼합된 면화 보유",
+        "link": "https://www.nasdaq.com/articles/cotton-holding-mixed-new-years-eve-trade",
+        "source": "Nasdaq",
+        "published": "2027-01-01T04:42:00+09:00",
+        "title_en": "Cotton Holding Mixed on New Years Eve Trade"
+      },
+      {
+        "title": "연말을 맞이하는 소들",
+        "link": "https://www.nasdaq.com/articles/cattle-rallying-year-end",
+        "source": "Nasdaq",
+        "published": "2027-01-01T04:42:00+09:00",
+        "title_en": "Cattle Rallying into Year End"
+      },
+      {
+        "title": "옥수수는 정오에 약간의 새해 전야 손실을 기록했습니다.",
+        "link": "https://www.nasdaq.com/articles/corn-posting-slight-new-years-eve-losses-midday",
+        "source": "Nasdaq",
+        "published": "2027-01-01T04:37:00+09:00",
+        "title_en": "Corn Posting Slight New Years Eve Losses at Midday"
+      },
+      {
+        "title": "2026년 마지막 날 밀 가격 하락",
+        "link": "https://www.nasdaq.com/articles/wheat-slipping-lower-final-day-2026",
+        "source": "Nasdaq",
+        "published": "2027-01-01T04:37:00+09:00",
+        "title_en": "Wheat Slipping Lower on the Final Day of 2026"
+      },
+      {
+        "title": "올해 상위 및 하위 3개 주식 — 그리고 후발주가 다시 정상 궤도에 오르기 위해 필요한 것",
+        "link": "https://www.cnbc.com/investingclub/2026/12/31/our-top-and-bottom-3-stocks-this-year-and-what-the-laggards-need-to-get-back-on-track.html",
+        "source": "CNBC",
+        "published": "2027-01-01T04:29:07+09:00",
+        "title_en": "Our top and bottom 3 stocks this year — and what the laggards need to get back on track"
+      },
+      {
+        "title": "구리 가격은 트럼프의 15% 관세 이후 2025년 7월 이후 가장 많이 급등했습니다.",
+        "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+        "source": "CNBC",
+        "published": "2027-01-01T04:21:31+09:00",
+        "title_en": "Copper prices jump the most since July 2025 after Trump’s 15% tariff"
+      },
+      {
+        "title": "트레이더들은 인플레이션 위험이 높아지면서 6월까지 연준이 세 차례 금리를 인상할 것으로 예상하고 있습니다.",
+        "link": "https://www.reuters.com/business/traders-expect-three-fed-rate-hikes-by-june-inflation-risks-rise-2026-12-31/",
+        "source": "Reuters",
+        "published": "2027-01-01T04:20:48+09:00",
+        "title_en": "Traders expect three Fed rate hikes by June as inflation risks rise"
+      },
+      {
+        "title": "이 두 헬스케어 거대 기업은 2027년에 맞춰 배당금 인상을 선언했습니다.",
+        "link": "https://www.nasdaq.com/articles/these-2-healthcare-giants-declared-dividend-raises-time-2027",
+        "source": "Nasdaq",
+        "published": "2027-01-01T04:20:00+09:00",
+        "title_en": "These 2 Healthcare Giants Declared Dividend Raises in Time for 2027"
+      },
+      {
+        "title": "연말 퀀텀 랠리에서 Bitcoin Pares 이익",
+        "link": "https://www.wsj.com/finance/currencies/bitcoin-stages-year-end-rally-on-quantum-consensus-hopes-876a9993",
+        "source": "WSJ",
+        "published": "2027-01-01T04:17:00+09:00",
+        "title_en": "Bitcoin Pares Gains From Year-End Quantum Rally"
+      },
+      {
+        "title": "Chevron, Palo Alto Networks 및 Intel에 대한 최고 분석가 보고서",
+        "link": "https://www.nasdaq.com/articles/top-analyst-reports-chevron-palo-alto-networks-intel",
+        "source": "Nasdaq",
+        "published": "2027-01-01T04:15:00+09:00",
+        "title_en": "Top Analyst Reports for Chevron, Palo Alto Networks & Intel"
+      },
+      {
+        "title": "주식시장은 27년 동안 볼 수 없었던 패턴을 반복하고 있다. 역사는 이것이 다음에 올 수 있다고 말합니다.",
+        "link": "https://www.aol.com/articles/stock-market-repeats-pattern-not-190701000.html",
+        "source": "AOL.com",
+        "published": "2027-01-01T04:07:01+09:00",
+        "title_en": "The Stock Market Repeats a Pattern Not Seen in 27 Years. History Says This Could Come Next."
+      },
+      {
+        "title": "월스트리트는 AI 집중으로 인해 양방향으로 감소함에 따라 2027년 S&P 500 지수가 6~23% 상승할 것으로 예상합니다.",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPSVZsbDQxQUlnUFM4VUJab0lOX1cyd0F6MkZUeTdKSHA5Nl9hMEI0bVJmR0hyMXNWaVVNc0Fwdk1POHB2YmF4bFhNaUJiV0tGQlNRbllBUU96ZHA2eWNVdGhqU250c3JNODJPeUpES0FHdjlsLVE?oc=5",
+        "source": "BigGo Finance",
+        "published": "2027-01-01T04:05:00+09:00",
+        "title_en": "Wall Street Sees 6% to 23% S&P 500 Gains in 2027 as AI Concentration Cuts Both Ways"
+      },
+      {
+        "title": "독점 | FAA, AI 기술 계약업체 지분 거래 체결",
+        "link": "https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411",
+        "source": "WSJ",
+        "published": "2027-01-01T04:00:00+09:00",
+        "title_en": "Exclusive | FAA Inks Deal for Stake in AI Technology Contractor"
+      },
+      {
+        "title": "엔비디아는 여전히 소유하기에 가장 좋은 AI 주식인가요?",
+        "link": "https://www.nasdaq.com/articles/nvidia-still-best-ai-stock-own",
+        "source": "Nasdaq",
+        "published": "2027-01-01T03:55:00+09:00",
+        "title_en": "Is Nvidia Still the Best AI Stock to Own?"
+      },
+      {
+        "title": "주식시장은 27년 동안 볼 수 없었던 패턴을 반복하고 있다. 역사는 이것이 다음에 올 수 있다고 말합니다.",
+        "link": "https://www.fool.com/investing/2026/12/31/the-stock-market-repeats-a-pattern-not-seen-in-27-years-history-says-this-could-come-next/",
+        "source": "The Motley Fool",
+        "published": "2027-01-01T03:47:01+09:00",
+        "title_en": "The Stock Market Repeats a Pattern Not Seen in 27 Years. History Says This Could Come Next."
+      },
+      {
+        "title": "SpaceX 주식은 2027년 매수인가요?",
+        "link": "https://www.nasdaq.com/articles/spacex-stock-buy-2027",
+        "source": "Nasdaq",
+        "published": "2027-01-01T03:42:00+09:00",
+        "title_en": "Is SpaceX Stock a Buy for 2027?"
+      },
+      {
+        "title": "2027년 주식시장에 투자하시나요? 이것을 먼저 움직여라.",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/investing-stock-market-2027-move-183501577.html",
+        "source": "Yahoo Finance",
+        "published": "2027-01-01T03:35:01+09:00",
+        "title_en": "Investing in the Stock Market in 2027? Make This Move First."
+      },
+      {
+        "title": "2027년 주식시장에 투자하시나요? 이것을 먼저 움직여라.",
+        "link": "https://www.nasdaq.com/articles/investing-stock-market-2027-make-move-first",
+        "source": "Nasdaq",
+        "published": "2027-01-01T03:35:00+09:00",
+        "title_en": "Investing in the Stock Market in 2027? Make This Move First."
+      },
+      {
+        "title": "투자자들은 알파벳에 대해 걱정해야 할까요?",
+        "link": "https://www.nasdaq.com/articles/should-investors-be-worried-about-alphabet",
+        "source": "Nasdaq",
+        "published": "2027-01-01T03:27:00+09:00",
+        "title_en": "Should Investors Be Worried About Alphabet?"
+      },
+      {
+        "title": "2027년을 앞두고 주식시장은 어떻게 변모했나",
+        "link": "https://www.marketwatch.com/story/how-the-stock-market-has-been-transformed-heading-into-2027-f71b8478",
+        "source": "MarketWatch",
+        "published": "2027-01-01T03:16:00+09:00",
+        "title_en": "How the stock market has been transformed heading into 2027"
+      },
+      {
+        "title": "2027년 주식시장에 투자하시나요? 이것을 먼저 움직여라.",
+        "link": "https://www.fool.com/investing/2026/12/31/investing-in-the-stock-market-in-2027-make-this-move-first/",
+        "source": "The Motley Fool",
+        "published": "2027-01-01T03:15:01+09:00",
+        "title_en": "Investing in the Stock Market in 2027? Make This Move First."
+      },
+      {
+        "title": "2027년 주택 시장 예측: 모기지 금리, 주택 가격 및 AI 와일드카드",
+        "link": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html",
+        "source": "CNBC",
+        "published": "2027-01-01T03:06:35+09:00",
+        "title_en": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card"
+      }
+    ]
+  }
+}
